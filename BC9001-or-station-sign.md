@@ -15,3 +15,4 @@ Line #3 : Station name (will be used to make arrival annoucement)
 Line #4 : the address of the station in the form XX.YY.ZZ
 
 ### Example
+![BC9001 usage example](http://img23.imageshack.us/img23/5626/20120421194355.png)
