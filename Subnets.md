@@ -28,7 +28,7 @@ Here are some examples of partitioning:
 * 8-station subnet from 1 to 7 partitioned in two 4-station subnets (Tree subneting)
 * 8-station subnet from 1 to 7 and two 4-station subnets, from 8 to 11 and from 12 to 15, respectively (Mixed subneting)
 
-* Howto
+### Howto
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly on your tracks, you can put a subnet sign to select carts going to these stations and send them to a dedicated circuit where you will select them individually.
 
 Using subnets, you will save travel time since you don't need to have your carts going individually to each stations to check if their destination address matches. The track loop will be optimized to shorten loop travel time, distributing selected traffic to dedicated subnet distribution circuits.
