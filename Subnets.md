@@ -20,3 +20,11 @@ Subnets are aligned with their respective length. For example, a 4-subnet will b
 * from XX.YY.8 to XX.YY.11
 * from XX.YY.12 to XX.YY.15
 
+### Partition
+You may partition your track in different ways, with respect of the design constraints explained above.
+
+Here are some examples of partitionning:
+* 8-station subnet from 1 to 7, and another 8-station subnet from 8 to 15
+* four 4-station subnets as in the example above
+* 8-station subnet from 1 to 7 partitioned in two 4-station subnets (Tree subnetting)
+* 8-station subnet from 1 to 7 and two 4-station subnets from 8 to 11 and from 12 to 15 respectively
