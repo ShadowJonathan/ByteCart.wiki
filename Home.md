@@ -1,1 +1,1 @@
-Welcome to the ByteCart wiki!
+Here you can find all information needed to build and use ByteCart devices.
