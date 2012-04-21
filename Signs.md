@@ -1,1 +1,1 @@
-ByteCart uses mainly 
+ByteCart uses mainly signs to provide its functions.
