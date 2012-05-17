@@ -2,10 +2,10 @@ This howto will guide you to build a 4 tracks intersection where a router must b
 
 ![Router](http://img827.imageshack.us/img827/3765/20120517114516.png)
 
-IMPORTANT : Please note that carts must drive on left on double tracks when entering routers.
+**IMPORTANT : Please note that carts must drive on left on double tracks when entering routers.**
 
 # Step 1:
-Create a 9x9x2 hole and put repeaters and redstone as in the picture below (IMPORTANT : NORTH is upside)
+Create a 3x3x2 hole and put repeaters and redstone as in the picture below (**IMPORTANT : NORTH is upside**)
 
 ![Step 1](http://img443.imageshack.us/img443/1805/20120517112641a.png)
 
