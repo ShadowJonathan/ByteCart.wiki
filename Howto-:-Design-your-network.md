@@ -11,10 +11,10 @@ Step 4a:
 At each intersection, [build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router). Write down the 4 track numbers connected to the intersection and report them on corresponding BC8010 whith the region number chosen. With region number 1, all address should look like 1.YY.0 on BC8010 sign.
 
 Step 4b:
-Build your tracks and connect them to the routers.
+Build your tracks and connect them to the routers. You should build double tracks where carts will drive left. Tracks should end on router or U-turn. 
 
 Step 5:
 Fill the routing tables.
 
 Step 6:
-Place BC90XX signs under the tracks to create stations or subnets.
+Place BC90XX signs under the tracks to create stations or [subnets](https://github.com/catageek/ByteCart/wiki/Subnets). The simplest is to put BC9001 sign to create stations. Remember that you should extract the cart from the main track before stopping it, to avoid to block the traffic.
