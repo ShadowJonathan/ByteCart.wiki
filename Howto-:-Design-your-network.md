@@ -2,7 +2,7 @@ Step 1:
 Make a map of your network. Draw the tracks and the intersections. Forget the stations for the moment, but be aware that each track can contain only 15 stations.
 
 Step 2:
-Number you tracks between each intersection starting from 1. A track must not have the same number after crossing an intersection.
+Number you tracks between each intersection, starting from 1. A track must not have the same number after crossing an intersection.
 
 Step 3:
 Choose a region number for your network from 1 to 53. Let's say 1.
