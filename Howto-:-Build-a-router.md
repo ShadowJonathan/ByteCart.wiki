@@ -56,11 +56,11 @@ Fill the routing table.
 The router provides a busy line to indicate when a cart has entered the router. The busy line is triggered for 2 seconds, which is barely the time taken by a cart to be processed. This busy line can be used to prevent other carts to enter the router while it is busy. For example, carts can be deviated to a delaying loop and come back later.
 
 # Step 9:
-Dig 2 blocks on the right of the BC8010 sign and put a button there Repeat on each 4 sides.
+Dig 2 blocks on the right of the BC8010 sign and put a button there. Repeat on each 4 sides.
 
 ![Step 9](http://img594.imageshack.us/img594/2793/20120517114937.png)
 
 # Step 10:
-The 4 buttons will be activated each time the busy line is activated. Use it to trigger an intersection for example.
+The 4 buttons will be activated simultaneously for 2 seconds each time a cart enters the router. Use them to trigger an intersection, for example, to prevent more carts to enter the router.
 
 ![Step 10](http://img196.imageshack.us/img196/6894/20120517114853.png)
