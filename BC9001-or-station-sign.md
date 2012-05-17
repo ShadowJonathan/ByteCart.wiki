@@ -10,8 +10,11 @@ BC9001 sign must be placed under a rail. At least a button should be present on 
 ### Syntax
 
 Line #1 : Free
+
 Line #2 : [BC9001]
+
 Line #3 : Station name (will be used to make arrival annoucement)
+
 Line #4 : the address of the station in the form XX.YY.ZZ
 
 ### Example
