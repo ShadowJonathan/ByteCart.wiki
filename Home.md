@@ -1,5 +1,8 @@
 Here you can find all information needed to build and use ByteCart devices.
 
+This page gives full details about signs available in ByteCart:
+[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
+***
 # Howto's
 
 This howto will guide you through the creation of a network:
@@ -10,9 +13,3 @@ This howto tries to clarify the concept of subnetting:
 
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
-
-
-***
-
-This page gives full details about signs available in ByteCart:
-[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
