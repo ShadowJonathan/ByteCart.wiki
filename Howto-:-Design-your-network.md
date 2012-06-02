@@ -19,7 +19,7 @@ At each intersection, [build a router](https://github.com/catageek/ByteCart/wiki
 ![Step 4a](http://img839.imageshack.us/img839/1263/networkstep4.png)
 
 Step 5:
-Build your tracks and connect them to the routers. You should build double tracks with carts driving left. Tracks should end on a router or a U-turn.
+Build your tracks and connect them to the routers. You should build double tracks with carts driving left. Tracks should end on a router or a U-turn. The track and all subtracks must form a loop.
 
 Place [BC90XX signs](https://github.com/catageek/ByteCart/wiki/Signs) under the tracks to create stations or [subnets](https://github.com/catageek/ByteCart/wiki/Subnets). The simplest is to put [BC9001 sign](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) to create stations. Remember that you should extract the cart from the main track, using BC90XX sign, before stopping it, to avoid to block the traffic.
 
