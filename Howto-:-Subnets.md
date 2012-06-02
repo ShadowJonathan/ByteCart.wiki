@@ -4,7 +4,7 @@ Subnets are a division of tracks in partitions.
 ### Definition
 Subnets are a way to organize and hierarchize tracks in a tree topology.
 
-To make subnets, you need to partition the 15 stations in subnets using dedicated signs.
+To make subnets, you need to partition the 15 stations address available in a single track in subnets using dedicated signs.
 
 * BC9002 creates a 2-station subnet
 * BC9004 creates a 4-station subnet
