@@ -13,7 +13,10 @@ To make subnets, you need to partition the 15 stations address available in a si
 ### Constraints
 Subnets are composed with consecutive stations address. If you create a 4-station subnet for example, your subnet will include a range of 4 stations with consecutive address.
 
-Subnets are aligned with their respective length. For example, a 4-subnet will be aligned on 0, 4, 8 or 12 station address, giving 4 possible 4-station subnet :
+Subnets are aligned with their respective length.
+
+_example_:
+a 4-subnet will be aligned on 0, 4, 8 or 12 station address, giving 4 possible 4-station subnet :
 * from XX.YY.1 to XX.YY.3
 * from XX.YY.4 to XX.YY.7
 * from XX.YY.8 to XX.YY.11
