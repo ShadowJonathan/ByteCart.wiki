@@ -7,6 +7,7 @@ This page gives full details about signs available in ByteCart:
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
 * [Subnets](https://github.com/catageek/ByteCart/wiki/Howto-:-Subnets)
+
 # Howto's
 
 This howto will guide you through the creation of a network:
