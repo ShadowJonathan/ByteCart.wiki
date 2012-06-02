@@ -11,4 +11,8 @@ This howto tries to clarify the concept of subnetting:
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
 
-* [Signs](https://github.com/catageek/ByteCart/wiki/Signs)
+
+***
+
+This page gives full details about signs available in ByteCart:
+[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
