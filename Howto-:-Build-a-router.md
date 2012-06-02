@@ -20,12 +20,12 @@ Cover the hole with blocks to create a platform where the rails will be put. Put
 ![Step 3](http://img829.imageshack.us/img829/2640/20120517113044.png)
 
 # Step 4:
-Put rails to create the path for carts to get out from the router after processing.
+Put rails to create the path for carts to get out from the router.
 
 ![Step 4](http://img151.imageshack.us/img151/3131/20120517113404.png)
 
 # Step 5a:
-On one side, leave 2 blocks free and dig 2 blocks to put a BC8010. The address on the BC8010 sign must be the address of the track above it.
+On one side, leave 2 blocks free and dig 2 blocks to put a BC8010. The address on the BC8010 sign must be the address of the track above it (ends with ".0").
 
 ![Step 5](http://img801.imageshack.us/img801/8904/20120517113703.png)
 
@@ -35,7 +35,7 @@ Cover the BC8010 sign with block and rail.
 ![Step 5b](http://img19.imageshack.us/img19/2208/20120517113819.png)
 
 # Step 5c:
-Repeat 5a and 5b steps for each side. The router should look like this :
+Repeat 5a and 5b steps for each side (with distinct track address). The router should look like this :
 
 ![Step 5c](http://img109.imageshack.us/img109/760/20120517113919.png)
 
@@ -52,7 +52,7 @@ Put fences to prevent carts from getting out of the rails.
 # Step 8:
 Fill the routing table.
 
-# Optional : Use busy line to trigger something
+# Optional (step 9 and 10) : Use busy line to trigger something
 The router provides a busy line to indicate when a cart has entered the router. The busy line is triggered for 2 seconds, which is barely the time taken by a cart to be processed. This busy line can be used to prevent other carts to enter the router while it is busy. For example, carts can be deviated to a delaying loop and come back later.
 
 # Step 9:
