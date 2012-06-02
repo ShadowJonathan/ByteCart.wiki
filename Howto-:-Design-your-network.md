@@ -11,7 +11,7 @@ Step 4a:
 At each intersection, [build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router). Write down the 4 track numbers connected to the intersection and report them on corresponding BC8010 whith the region number chosen. With region number 1, all address should look like 1.YY.0 on BC8010 sign.
 
 Step 4b:
-Build your tracks and connect them to the routers. You should build double tracks where carts will drive left. Tracks should end on router or U-turn. 
+Build your tracks and connect them to the routers. You should build double tracks with carts driving left. Tracks should end on a router or a U-turn. 
 
 Step 5:
 Fill the routing tables.
