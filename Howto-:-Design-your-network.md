@@ -17,4 +17,4 @@ Step 5:
 Fill the routing tables.
 
 Step 6:
-Place [BC90XX signs](https://github.com/catageek/ByteCart/wiki/Signs) under the tracks to create stations or [subnets](https://github.com/catageek/ByteCart/wiki/Subnets). The simplest is to put [BC9001 sign](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) to create stations. Remember that you should extract the cart from the main track before stopping it, to avoid to block the traffic.
+Place [BC90XX signs](https://github.com/catageek/ByteCart/wiki/Signs) under the tracks to create stations or [subnets](https://github.com/catageek/ByteCart/wiki/Subnets). The simplest is to put [BC9001 sign](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) to create stations. Remember that you should extract the cart from the main track, using BC90XX sign, before stopping it, to avoid to block the traffic.
