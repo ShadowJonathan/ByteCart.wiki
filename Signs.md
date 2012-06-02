@@ -10,3 +10,5 @@ ByteCart uses mainly signs to provide its functions.
 
 [BC9016](https://github.com/catageek/ByteCart/wiki/BC9016)
 
+[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010)
+
