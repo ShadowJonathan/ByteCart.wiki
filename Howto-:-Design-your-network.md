@@ -28,7 +28,11 @@ Here is an example of track:
 ![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
 
 The main track links the left router to the right router. On this main track, from left to right, you have :
-1. a single station
+
+1. a single station with address 1.7.8
+1. a 4-station subnet with address range 1.7.4 to 1.7.7
+1. a 2-station subnet with address range
+
 
 Step 6:
 Fill the routing tables.
