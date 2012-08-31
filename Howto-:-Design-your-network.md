@@ -33,7 +33,7 @@ The main track links the left router to the right router. Note that the main and
 1. a 4-station subnet "1.7.4" with address range 1.7.4 to 1.7.7
 1. a 2-station subnet "1.7.2" with address range 1.7.2 to 1.7.3
 
-The 4-station subnet is subdivided in two 2-station subnets. All stations in subnets have their own BC9001 sign.
+The 4-station subnet is subdivided in two 2-station subnets. All stations in subnets have their own BC9001 sign. Each router have 3 or 4 BC8010, on this example only 1 is shown. Note that the BC8010 sign must have the address of the track (here : 1.7.0) on its 4th line.
 
 Step 6:
 Fill the routing tables.
