@@ -11,3 +11,15 @@ Address are represented by putting the 3 parts together, separated by a dot :
 ### Example
 
 22.7.11 designates station #11 in region #22, track #7.
+
+### Representation of address
+
+Address can be represented in 2 forms :
+* litterally on 4th line of Bytecart signs when applicable
+* in inventories of player or storage cart.
+
+### Address in inventory
+
+An address can be "written" in inventory of player or storage cart by filling slots 0, 1 and 2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game.
+
+For example, to set address 12.25.31 in inventory, we would put 12 cobbles in slot 0, 25 wheat in slot 1 and 31 wood in slot 2. We can also use only cobbles if we want.
