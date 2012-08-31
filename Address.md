@@ -1,9 +1,9 @@
-Address are used by Bytecart to deal with subnets and stations.
+Address are used by Bytecart to identify a specific station in the world.
 
 Address are composed of 3 parts :
 * A region number, between 1 and 63
 * A track number, between 1 and 63
-* A station or subnet number, between 1 and 15
+* A station, between 1 and 15
 
 Address are represented by putting the 3 parts together, separated by a dot :
 **_region.track.station_**
@@ -20,6 +20,10 @@ Address can be represented in 2 forms :
 
 ### Address in inventory
 
+When a player wants to travel to a specific station from any point of the network, he needs to set his destination address in his own inventory before riding a cart.
+
 An address can be "written" in inventory of player or storage cart by filling slots 0, 1 and 2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game.
 
 For example, to set address 12.25.31 in inventory, we would put 12 cobbles in slot 0, 25 wheat in slot 1 and 31 wood in slot 2. We can also use only cobbles if we want.
+
+As such, a player will be driven to station 12.25.31 when passing on Bytecart devices.
