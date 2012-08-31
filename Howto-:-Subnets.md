@@ -27,4 +27,4 @@ Here are some examples of partitioning:
 ### Howto
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly on your main track using several sequential single station sign [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign), you can put a subnet sign to extract carts going to these stations and extract them later individually with single station sign [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
 
-Using subnets, you will save travel time since you don't need to have your carts going individually to each stations to check if their destination address matches. The track loop will be optimized to shorten loop travel time, distributing selected traffic to dedicated subnet distribution circuits.
+Using subnets, you will save travel time since you don't need to have all your carts on the main track to go individually to each station to check if their destination address matches, but instead you will check a wild range of address in a single block and will distribute local traffic to a secondary network.
