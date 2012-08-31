@@ -56,11 +56,11 @@ Fill the routing table.
 The router provides a busy line to indicate when a cart has entered the router. The busy line is triggered for 2 seconds, which is barely the time taken by a cart to be processed. This busy line can be used to prevent other carts to enter the router while it is busy. For example, carts can be deviated to a delaying loop and come back later.
 
 # Step 9:
-Dig 2 blocks on the right of the BC8010 sign and put a button there. Repeat on each 4 sides.
+Dig 2 blocks on the right of the BC8010 sign and put a button there. Repeat on each direction of the router.
 
 ![Step 9](http://img594.imageshack.us/img594/2793/20120517114937.png)
 
 # Step 10:
-The 4 buttons will be activated simultaneously for 2 seconds each time a cart enters the router. Use them to trigger an intersection, for example, to prevent more carts to enter the router.
+The 4 buttons in each direction will be activated simultaneously for 2 seconds each time a cart enters the router, but with a small delay to let one cart enter the router. All the carts behind him will be deviated in a delay loop, for example. Bytecart does not provide a way to delay carts, but provides only a way to avoid several carts entering the router while processing the path determination. Deviated carts can make a loop to try to enter the router later.
 
 ![Step 10](http://img196.imageshack.us/img196/6894/20120517114853.png)
