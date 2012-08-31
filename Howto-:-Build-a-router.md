@@ -25,7 +25,7 @@ Put rails to create the path for carts to get out from the router.
 ![Step 4](http://img151.imageshack.us/img151/3131/20120517113404.png)
 
 # Step 5a:
-On one side, leave 2 blocks free and dig 2 blocks to put a BC8010. The address on the BC8010 sign must be the address of the track above it (ends with ".0"). On the picture, we can see that we are in region #5, and on track #6.
+On one side, leave 2 blocks free and dig 2 blocks to put a BC8010. The address on the BC8010 sign must be the address of the track above it (ends with ".0"). On the picture, we can see that we are in region #5, and on track #1.
 
 ![Step 5](http://img801.imageshack.us/img801/8904/20120517113703.png)
 
