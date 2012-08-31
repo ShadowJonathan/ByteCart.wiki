@@ -1,4 +1,6 @@
 Here you can find all information needed to build and use ByteCart devices.
+# Usage
+Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how you can use Bytecart to improve your travels across your world.
 
 # Definitions
 Here are a few definitions you should know before creating a network.
