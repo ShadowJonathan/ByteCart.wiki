@@ -1,29 +1,22 @@
 ### Abstract
-Subnets are a division of tracks in partitions.
+Subnets are a way to set groups of consecutive address in the same track.
 
 ### Definition
-Subnets are a way to organize and hierarchize tracks in a tree topology.
-
-To make subnets, you need to partition the 15 stations address available in a single track in subnets using dedicated signs.
+To make subnets, you need to choose a group of 2, 4 or 8 consecutive stations using dedicated signs. Subnets are aligned with their respective length, so you must align the first address of the subnet with a multiple of its size.
 
 * BC9002 creates a 2-station subnet
 * BC9004 creates a 4-station subnet
 * BC9008 creates a 8-station subnet
 
-### Constraints
-Subnets are composed with consecutive stations address. If you create a 4-station subnet for example, your subnet will include a range of 4 stations with consecutive address.
-
-Subnets are aligned with their respective length.
-
 _example_:
-a 4-subnet will be aligned on 0, 4, 8 or 12 station address, giving 4 possible 4-station subnet :
-* from XX.YY.1 to XX.YY.3
+a 4-subnet will be aligned on 0, 4, 8 or 12 station address, giving 4 possible 4-station subnet in a single track :
+* from XX.YY.1 to XX.YY.3 (and not XX.YY.0 because XX.YY.0 is not a valid station address)
 * from XX.YY.4 to XX.YY.7
 * from XX.YY.8 to XX.YY.11
 * from XX.YY.12 to XX.YY.15
 
 ### Partition
-You may partition your track in different ways, with respect of the design constraints explained above.
+You may define several subnets of distinct size to create a partition of the track.
 
 Here are some examples of partitioning:
 * 8-station subnet from 1 to 7, and another 8-station subnet from 8 to 15
