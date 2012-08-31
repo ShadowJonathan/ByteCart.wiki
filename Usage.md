@@ -1,6 +1,6 @@
 To understand what Bytecart provides, follow me on a travel across your world.
 
-Enter your main station and look on the right. Here is your destination sign wall. It's really huge. You right-click the sign of your choice, and your destination address is automatically recorded in your inventory.
+Enter your main station and look on your right. Here is your destination sign wall. It's really huge. You right-click the sign of your choice, and your destination address is automatically recorded in your inventory.
 
 You jump into a cart and ride. Quickly you pass through routers that are smart enough to put you on the right track. Soon, you arrive to your destination : your mine.
 
