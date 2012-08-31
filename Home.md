@@ -1,6 +1,6 @@
 Here you can find all information needed to build and use ByteCart devices.
 
-This page gives full details about signs available in ByteCart:
+First see a page giving full details about signs available in ByteCart:
 [Signs](https://github.com/catageek/ByteCart/wiki/Signs)
 
 # Definitions
