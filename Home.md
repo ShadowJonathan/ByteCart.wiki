@@ -1,12 +1,13 @@
 Here you can find all information needed to build and use ByteCart devices.
 
-First see a page giving full details about signs available in ByteCart:
-[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
-
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
 * [Subnets](https://github.com/catageek/ByteCart/wiki/Howto-:-Subnets)
+
+# Signs
+See a page giving full details about signs available in ByteCart:
+[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
 
 # Howto's
 
