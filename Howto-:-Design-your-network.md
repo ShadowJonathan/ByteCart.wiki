@@ -27,5 +27,7 @@ Here is an example of track:
 
 ![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
 
+The main track 
+
 Step 6:
 Fill the routing tables.
