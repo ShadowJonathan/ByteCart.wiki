@@ -9,12 +9,12 @@ Number you tracks between each intersection, starting from 1. A track must not h
 ![step 2](http://img607.imageshack.us/img607/5162/networkstep2.png)
 
 Step 3:
-Choose a region number for your network from 1 to 53. Let's say 1. All tracks have an address of the form 1.XX.0
+Choose a region number for your network from 1 to 53. Let's say 1. In this example, all tracks have an address of the form 1.XX.0
 
 ![step 3](http://img849.imageshack.us/img849/692/networkstep3.png)
 
 Step 4:
-At each intersection, [build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router). Write down the 4 track numbers connected to the intersection and report them on corresponding BC8010 whith the region number chosen. With region number 1, all address should look like 1.YY.0 on BC8010 sign.
+At each intersection, [build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router). With region number 1, all address should look like 1.YY.0 on BC8010 sign.
 
 ![Step 4a](http://img839.imageshack.us/img839/1263/networkstep4.png)
 
