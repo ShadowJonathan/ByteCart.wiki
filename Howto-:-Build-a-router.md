@@ -52,7 +52,7 @@ Put fences to prevent carts from getting out of the rails.
 # Step 8:
 Fill the routing table.
 
-# Optional (step 9 and 10) : Use busy line to trigger something
+# Optional (step 9 and 10) : Build optional congestion-control system
 The router provides a busy line to indicate when a cart has entered the router. The busy line is triggered for 2 seconds, which is barely the time taken by a cart to be processed. This busy line can be used to prevent other carts to enter the router while it is busy. For example, carts can be deviated to a delaying loop and come back later.
 
 # Step 9:
