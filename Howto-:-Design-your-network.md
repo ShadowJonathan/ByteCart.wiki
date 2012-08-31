@@ -27,7 +27,8 @@ Here is an example of track:
 
 ![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
 
-The main track 
+The main track links the left router to the right router. On this main track, from left to right, you have :
+1. a single station
 
 Step 6:
 Fill the routing tables.
