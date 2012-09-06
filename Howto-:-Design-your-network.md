@@ -39,4 +39,4 @@ The main track links the left router to the right router. Note that the main and
 The 4-station subnet is subdivided in two 2-station subnets. All stations in subnets have their own BC9001 sign. Each router have 3 or 4 BC8010, on this example only 1 is shown. Note that the BC8010 sign must have the address of the track (here : 1.7.0) on its 4th line.
 
 Step 7:
-Fill the routing tables.
+[Fill the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table) if it is not done yet.
