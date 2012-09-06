@@ -33,3 +33,6 @@ This howto is a step-by-step guide to build a router:
 
 This howto will tell you how to fill the chests above the routers:
 [Fill the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
+
+This howto will teach you how to build a backbone network:
+[https://github.com/catageek/ByteCart/wiki/Howto-:-Joining-two-or-more-regions-using-a-backbone](Joining two or more regionsusing a backbone)
