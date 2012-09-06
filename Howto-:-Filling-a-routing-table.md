@@ -1,4 +1,4 @@
-In each router you must set a routing table containing the data needed to send each cart in the right direction.
+In each router you must set a routing table containing the data needed to send each cart in the right direction. Filling the routing table may look difficult at first sight, but it is very easy to understand.
 
 The routing table is contained in the double chest placed 3 blocks above the central torch of the router. Each cell of the chest inventory is meaningful for the path determination. In fact, only the quantity of items in each cell is meaningful. You can use any item of the game to fill the routing table, and even use varous types of item in the same routing table.
 
@@ -12,6 +12,8 @@ Please note that quantity in cells are floored to the nearest multiple of 16, so
 
 Let's set the first route to track #1. To fill the routing table, you need to look the network from the point of view of this router. You must ask yourself the question "How to go to track #1 from this router ? North ? East ? South ? West ?".
 Once you have the answer, define the conventional quantity for this direction, using the convention grid above.
-Just fill the cell #1 of the chest with this quantity, using any item. That's all.
+Just fill the cell #1 of the chest with this quantity, using any item. That's all. remember that cell #1 of the inventory is the second cell, because there is a cell #0.
 Fill the cell #2 with the value for track #2, and so on for all tracks.
+
+Now you have set all routes to each track of you network, except one : cell #0 is still empty. Remember that track #0 is a special track where all misaddressed carts or carts going to a different region will land. Each router must point to only one track #0 at a time, and there may be several track #0 in the same region. For each router, you must select one track #0 and set the route accordingly. To be consistent, the routers later crossed by the misaddressed carts must point to the same track #0. If you have only one track #0, the choice is easy. Setting a route to track #0 is the same as for other tracks : use the convention grid and fill the cell #0 with matching quantity.
 
