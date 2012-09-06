@@ -1,4 +1,14 @@
-Here you can find all information about designing, building and using Bytecart.
+# Introduction
+ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations.
+
+While other plugins provides a expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : simple, cheap and scalable. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
+
+By embedding a destination address directly in the inventory, Bytecart can manage player and storage carts with no interaction. It opens opportunities for new activities, such as trading.
+
+ByteCart provides collision-avoidance optional features. Carts can't never meet in the network, except in intersections, that's why ByteCart provides a way to admit only one cart at a time in intersections.
+
+ByteCart is really helpful if your rail network will extend to 50 stations. 
+
 # Usage
 Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how you can use Bytecart to improve your travels across your world.
 
