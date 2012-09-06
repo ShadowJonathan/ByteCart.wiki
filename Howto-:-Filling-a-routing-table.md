@@ -16,7 +16,7 @@ West : 64
 Please note that quantity in cells are floored to the nearest multiple of 16, so we can use all values from 16 to 31 to match North. For West, possible values are 64, 0, 1, ..., 15.
 
 ### Main loop
-Let's set the first route to track #1. To fill the routing table, you need to look the network fr### om the point of view of this router. Y# ou must ask yourself the question "How to go to track #1 from this router ? North ? East ? South ? West ?".
+Let's set the first route to track #1. To fill the routing table, you need to look the network from the point of view of this router. You must ask yourself the question "How to go to track #1 from this router ? North ? East ? South ? West ?".
 
 Once you have the answer, define the conventional quantity for this direction, using the convention grid above.
 
