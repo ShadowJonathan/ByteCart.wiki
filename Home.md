@@ -18,3 +18,6 @@ This howto will guide you through the creation of a network:
 
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
+
+This howto will tell you how to fill the chests above the routers:
+[Fill the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
