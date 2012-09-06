@@ -7,7 +7,7 @@ By embedding a destination address directly in the inventory, Bytecart can manag
 
 ByteCart provides collision-avoidance optional features. Carts can't never meet in the network, except in intersections, that's why ByteCart provides a way to admit only one cart at a time in intersections.
 
-ByteCart is really helpful if your rail network will contain 50 stations or more.
+ByteCart is really helpful if your rail network will contain 50 stations or more, allowing a hierarchical organization of your railway system and extendable to 45000 stations.
 
 There is a cost to pay before using ByteCart : designing the topology, building the devices at intersections and filling the routing tables. 
 
