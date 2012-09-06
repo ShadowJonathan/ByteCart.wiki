@@ -25,7 +25,9 @@ Just fill the cell #1 of the chest with this quantity, using any item. That's al
 Fill the cell #2 with the value for track #2, and so on for all tracks.
 
 ### The track #0 case
-Now you have set all routes to each track of you network, except one : cell #0 is still empty. Remember that track #0 is a special track where all misaddressed carts or carts going to a different region will land. Each router must point to only one track #0 at a time, and there may be several track #0 in the same region. For each router, you must select one track #0 and set the route accordingly. To be consistent, the routers later crossed by the misaddressed carts must point to the same track #0. If you have only one track #0, the choice is easy. Setting a route to track #0 is the same as for other tracks : use the convention grid and fill the cell #0 with matching quantity.
+Now you have set all routes to each track of you network, except one : cell #0 is still empty. Remember that track #0 is a special track where all misaddressed carts or carts going to a different region will land. Each router must point to only one track #0 at a time, and there may be several track #0 in the same region. For each router, you must select one track #0 and set the route accordingly. To be consistent, the routers later crossed by the misaddressed carts must point to the same track #0. If you have only one track #0, the choice is easy.
+
+Setting a route to track #0 is the same as for other tracks : use the convention grid and fill the cell #0 with matching quantity.
 
 ### Best practices
 If you have a simple network, you can do this directly in game, but if it's a more complex network, it's better to write down each chest content on a sheet of paper and check its consistency with the network map. Writing down the chest content of each routing table is also a good practice for backup.
