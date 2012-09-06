@@ -22,7 +22,7 @@ Once you have the answer, define the conventional quantity for this direction, u
 
 Just fill the cell #1 of the chest with this quantity, using any item. That's all. remember that cell #1 of the inventory is the second cell, because there is a cell #0.
 
-Fill the cell #2 with the value for track #2, and so on for all tracks.
+Fill the cell #2 with the value for track #2, and so on for all tracks of your network. Leave other cells empty.
 
 ### The track #0 case
 Now you have set all routes to each track of you network, except one : cell #0 is still empty. Remember that track #0 is a special track where all misaddressed carts or carts going to a different region will land. Each router must point to only one track #0 at a time, and there may be several track #0 in the same region. For each router, you must select one track #0 and set the route accordingly. To be consistent, the routers later crossed by the misaddressed carts must point to the same track #0. If you have only one track #0, the choice is easy.
