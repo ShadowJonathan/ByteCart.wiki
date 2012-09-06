@@ -3,9 +3,13 @@ In each router you must set a routing table containing the data needed to send e
 The routing table is contained in the double chest placed 3 blocks above the central torch of the router. Each cell of the chest inventory is meaningful for the path determination. In fact, only the quantity of items in each cell is meaningful. You can use any item of the game to fill the routing table, and even use varous types of item in the same routing table.
 
 Here is a convention to match each quantitity with directions in the routing table :
+
 North : 16
+
 East : 32
+
 South : 48
+
 West : 64
 
 Please note that quantity in cells are floored to the nearest multiple of 16, so we can use all values from 16 to 31 to match North. For West, possible values are 64, 0, 1, ..., 15.
