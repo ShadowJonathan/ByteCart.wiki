@@ -1,6 +1,6 @@
 In each router you must set a routing table containing the data needed to send each cart in the right direction. Filling the routing table may look difficult at first sight, but it is very easy to understand.
 
-The routing table is contained in the double chest placed 3 blocks above the central torch of the router. Each cell of the chest inventory is meaningful for the path determination. In fact, only the quantity of items in each cell is meaningful. You can use any item of the game to fill the routing table, and even use varous types of item in the same routing table.
+The routing table is contained in the double chest placed 3 blocks above the central torch of the router. Each cell of the chest inventory is meaningful for the path determination. In fact, only the quantity of items in each cell is meaningful. You can use any item of the game to fill the routing table, and even use various types of item in the same routing table.
 
 ### Conventional values
 Here is a convention to match each quantitity with directions in the routing table :
