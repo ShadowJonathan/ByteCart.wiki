@@ -12,4 +12,4 @@ You can have several recycling track #0 if you wish, but be wise when filling ce
 
 ### The Guru case : several regions
 
-If you have several regions, then you must have a backbone. in this case, all track #0 internal to regions must become an interlink track to the backbone, or must be deleted, and the recycling track is moved to region #0 and is global to your world. You can have several region #0 providing that you avoid loops between your backbone routers.
+If you have several regions, then you must have a backbone. in this case, all track #0 internal to regions MUST become an interlink track to the backbone, and you MUST rebuild a global recycling track in virtual region #0. You may have several virtual region #0 providing that you avoid loops between your backbone routers.
