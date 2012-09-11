@@ -1,5 +1,3 @@
-ByteCart uses mainly signs to provide its functions.
-***
 **User signs**
 
 These signs are available to users to ease their usage of the network
