@@ -1,4 +1,22 @@
 ByteCart uses mainly signs to provide its functions.
+***
+User signs
+
+These signs are available to users to ease their usage of the network
+
+[BC7001](https://github.com/catageek/ByteCart/wiki/BC7001)
+***
+Network signs
+
+These signs are use to build the network.
+
+[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010)
+
+[BC8020](https://github.com/catageek/ByteCart/wiki/BC8020)
+***
+Access signs
+
+These signs are used at access levels, to deliver carts to their final destination.
 
 [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign)
 
@@ -9,6 +27,3 @@ ByteCart uses mainly signs to provide its functions.
 [BC9008](https://github.com/catageek/ByteCart/wiki/BC9008)
 
 [BC9016](https://github.com/catageek/ByteCart/wiki/BC9016)
-
-[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010)
-
