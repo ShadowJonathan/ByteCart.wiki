@@ -13,5 +13,6 @@ The destination address must be contained in the first cart, with 32 added to th
 ###Train features
 ByteCart signs affect only first cart of a train:
 
-BC7010 and BC7011 update only the address of the first cart, leaving other unchanged.
-BC8010, BC8011 and the BC90XX serie are compatible with trains.
+* BC7010 and BC7011 update only the address of the first cart, leaving other unchanged.
+
+* BC8010, BC8011 and the BC90XX serie are compatible with trains.
