@@ -1,8 +1,8 @@
 Address are used by Bytecart to identify a specific station in the world.
 
 Address are composed of 3 parts :
-* A region number, between 1 and 63
-* A track number, between 1 and 63
+* A [region](https://github.com/catageek/ByteCart/wiki/Regions) number, between 1 and 53
+* A track](https://github.com/catageek/ByteCart/wiki/Tracks) number, between 1 and 53
 * A station, between 1 and 15
 
 Address are represented by putting the 3 parts together, separated by a dot :
