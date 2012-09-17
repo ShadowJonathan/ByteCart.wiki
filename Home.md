@@ -17,7 +17,10 @@ Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how yo
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
+* [Tracks](https://github.com/catageek/ByteCart/wiki/Tracks)
+* [Region](https://github.com/catageek/ByteCart/wiki/Region)
 * [Subnets](https://github.com/catageek/ByteCart/wiki/Howto-:-Subnets)
+* [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
 # Signs
 See a page giving full details about signs available in ByteCart:
