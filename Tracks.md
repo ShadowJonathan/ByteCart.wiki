@@ -6,7 +6,7 @@ Designing a track is usually to build a 2-way railroad and closing its ends in a
 
 ###Constraints
 
-* All stations of a track and its subtracks must have an address in the subnet of the track and a physical access to the track or its subtracks.
+* All stations of a track and its subtracks must have an [address](https://github.com/catageek/ByteCart/wiki/Address) in the subnet of the track and a physical access to the track or its subtracks.
 
 * All external traffic to or from another track or region must pass through a router.
 
