@@ -11,7 +11,7 @@ The destination address must be contained in the first cart, with 32 added to th
 **For example, to go to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart.**
 
 ###Train features
-ByteCart signs affect only first cart of a train:
+ByteCart signs have full compatibility with trains:
 
 * BC7010 and BC7011 update only the address of the first cart, leaving other unchanged.
 
