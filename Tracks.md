@@ -1,14 +1,14 @@
 ###Definition
 
-A track is a physical loop of rails. A track is the basic cell of a ByteCart network. On a LAN view, a track is a subnet containing 16 address.
+A track is a railroad in loop. A track is the basic cell of a ByteCart network. On a LAN view, a track is a subnet containing 16 address.
 
 Designing a track is usually to build a 2-way railroad and closing its ends in a loop.
 
 ###Constraints
 
-All stations of a track and its subtracks must have an address in the subnet of the track and a physical access to the track or its subtracks.
+* All stations of a track and its subtracks must have an address in the subnet of the track and a physical access to the track or its subtracks.
 
-All external traffic to or from another track or region must pass through a router.
+* All external traffic to or from another track or region must pass through a router.
 
 ###Subtracks
 
