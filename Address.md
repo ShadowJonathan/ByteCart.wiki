@@ -8,6 +8,12 @@ Address are composed of 3 parts :
 Address are represented by putting the 3 parts together, separated by a dot :
 **_region.track.station_**
 
+### Subnet
+
+Any address belong to a subnet. The subnet is identified by the region and the track number.
+
+Address sharing the same region numer and the same track number are in the same subnet. Stations in the same track must have an address in the same subnet, i.e same region and track number.
+
 ### Example
 
 22.7.11 designates station #11 in region #22, track #7.
