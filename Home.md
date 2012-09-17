@@ -5,11 +5,11 @@ While other plugins provides a expensive pathfinding algorithm in charge of taki
 
 By embedding a destination address directly in the inventory, Bytecart can manage player and storage carts with no interaction. It opens opportunities for new activities, such as trading.
 
-ByteCart provides collision-avoidance optional features. Carts can't never meet in the network, except in intersections, that's why ByteCart provides a way to admit only one cart at a time in intersections.
+ByteCart provides collision-avoidance optional features. When these features are used, carts and trains can't never collide in the network with priority rules applied and deviation path used when needed. Trips may be longer, but delivery is guaranteed.
 
 ByteCart is really helpful if your rail network will contain 50 stations or more, allowing a hierarchical organization of your railway system in a LAN and extendable to 45000 stations.
 
-There is a cost to pay before using ByteCart : designing the topology, building the devices at intersections and filling the routing tables, just like a LAN administrator would do to set up a LAN. 
+There is a cost to pay before using ByteCart : designing the topology, building the devices at intersections and filling the routing tables, just like a LAN administrator would do to set up a LAN. Some IT skills in LAN design are welcome.  
 
 # Usage
 Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how you can use Bytecart to improve your travels across your world.
