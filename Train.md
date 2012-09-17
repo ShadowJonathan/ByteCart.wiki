@@ -8,7 +8,7 @@ The best way to build a train is to build a chained line of BC7001 start/stop si
 
 The destination address must be contained in the first cart, with 32 added to the station number.
 
-For example, to go to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart.
+**For example, to go to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart.**
 
 ###Train features
 ByteCart signs affect only first cart of a train:
