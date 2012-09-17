@@ -13,3 +13,7 @@ Designing a track is usually to build a 2-way railroad and closing its ends in a
 ###Subtracks
 
 A subtrack is a physical extension of the track. All address of a subtrack must meet the [subnet](https://github.com/catageek/ByteCart/wiki/Howto-:-Subnets) requirements. At the intersection between the main track and a subtrack, a device must manage the selection of the right direction according to destination address and anti-collision policy.
+
+###LAN view
+
+In the LAN topology, tracks have a network mask of 63.63.0.
