@@ -8,6 +8,11 @@ Address are composed of 3 parts :
 Address are represented by putting the 3 parts together, separated by a dot :
 **_region.track.station_**
 
+### Address shift
+Any address may be shifted to hold some properties :
+
+* +32 to station number mark the first cart of a [train](https://github.com/catageek/ByteCart/wiki/Train).
+
 ### Subnet
 
 Any address belong to a subnet. The subnet is identified by the region and the track number.
