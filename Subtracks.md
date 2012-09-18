@@ -1,8 +1,8 @@
 ### Abstract
-A subtrack is an extension of a track leading to a group of stations. It allows an economy of time and material to build the railroad, since the main track can be optimized to go straight from one router to another, leaving subtracks for local traffic.
+A subtrack is an extension of a [track](https://github.com/catageek/ByteCart/wiki/Tracks) leading to a group of [stations](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign). It allows an economy of time and material to build the railroad, since the main track can be optimized to go straight from one router to another, leaving subtracks for local traffic.
 
 ### Definition
-To make subtracks, you need first to choose a group of 2, 4 or 8 consecutive free station address in the subnet. Subtracks are aligned with their respective length in term of address range, so you must align the first address of the subtrack with a multiple of its size.
+To make subtracks, you need first to choose a group of 2, 4 or 8 consecutive free station [address](https://github.com/catageek/ByteCart/wiki/Address) in the subnet. Subtracks are aligned with their respective length in term of address range, so you must align the first address of the subtrack with a multiple of its size.
 
 _example_:
 a 4-station subtrack will be aligned on 0, 4, 8 or 12 station address, giving 4 possible 4-station subtrack in a single track :
