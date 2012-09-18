@@ -26,6 +26,7 @@ You may define several subtracks of distinct size to create a partition of the t
 
 Here are some examples of partitioning:
 * 8-station subtrack from 1 to 7, and another 8-station subtrack from 8 to 15
+
 or
 * four 4-station subtracks as in the example above
 or
