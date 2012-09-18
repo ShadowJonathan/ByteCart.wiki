@@ -22,19 +22,19 @@ The sign will hold the address range of your subtrack.
 In our exemple, to create a 4-station subtrack leading to stations XX.YY.8 to XX.YY.11, we would put a BC9004 under the intersection with XX.YY.8 on the 4th line (replace XX and YY by the real region and track numbers)
 
 ### Partition
-You may define several subtracks of distinct size to create a partition of the track.
+You may define several subtracks of distinct size to create a partition of the subnet of the track.
 
 Here are some examples of partitioning:
-* 8-station subtrack from 1 to 7, and another 8-station subtrack from 8 to 15
+* 8-station subtrack from stations #1 to #7, and another 8-station subtrack from stations #8 to #15
 
 or
 * four 4-station subtracks as in the example above
 
 or
-* 2 8-station subtracks from 1 to 7, and from 8 to 15, themselves partitioned in two 4-station subtracks (Tree subtracks)
+* 2 8-station subtracks from stations #1 to #7, and from #8 to #15, themselves partitioned in two 4-station subtracks (Tree subtracks)
 
 or
-* 8-station subtrack from 1 to 7 and two 4-station subtracks, from 8 to 11 and from 12 to 15, respectively (Mixed subtracks)
+* 8-station subtrack from #1 to #7 and two 4-station subtracks, from #8 to #11 and from #12 to #15, respectively (Mixed subtracks)
 
 ### Howto
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly on your main track using several sequential single station sign [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign), you can put a subtrack sign to extract carts going to these stations and extract them later individually with single station sign [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
