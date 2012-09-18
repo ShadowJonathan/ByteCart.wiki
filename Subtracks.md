@@ -29,8 +29,10 @@ Here are some examples of partitioning:
 
 or
 * four 4-station subtracks as in the example above
+
 or
 * 2 8-station subtracks from 1 to 7, and from 8 to 15, themselves partitioned in two 4-station subtracks (Tree subtracks)
+
 or
 * 8-station subtrack from 1 to 7 and two 4-station subtracks, from 8 to 11 and from 12 to 15, respectively (Mixed subtracks)
 
