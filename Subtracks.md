@@ -16,6 +16,7 @@ You must put signs under the intersection to create a subtrack:
 * BC9002 creates a 2-station subtrack
 * BC9004 creates a 4-station subtrack
 * BC9008 creates a 8-station subtrack
+* BC9016 allows the deviation of the traffic of the whole subnet.
 
 The sign will hold the address range of your subtrack.
 
