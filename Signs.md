@@ -3,6 +3,11 @@
 These signs are available to users to ease their usage of the network
 
 [BC7001](https://github.com/catageek/ByteCart/wiki/BC7001)
+
+[BC7002](https://github.com/catageek/ByteCart/wiki/BC7002)
+
+[BC7003](https://github.com/catageek/ByteCart/wiki/BC7003)
+
 ***
 **Network signs**
 
