@@ -13,10 +13,10 @@ a 4-station subtrack will be aligned on 0, 4, 8 or 12 station address, giving 4 
 
 You must put signs under the intersection to create a subtrack:
 
-* BC9002 creates a 2-station subtrack
-* BC9004 creates a 4-station subtrack
-* BC9008 creates a 8-station subtrack
-* BC9016 allows the deviation of the traffic of the whole subnet.
+* [BC9002](https://github.com/catageek/ByteCart/wiki/BC9002) creates a 2-station subtrack
+* [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) creates a 4-station subtrack
+* [BC9008](https://github.com/catageek/ByteCart/wiki/BC9008) creates a 8-station subtrack
+* [BC90016](https://github.com/catageek/ByteCart/wiki/BC9016) allows the deviation of the traffic of the whole subnet.
 
 The sign will hold the address range of your subtrack.
 
