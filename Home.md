@@ -18,6 +18,7 @@ Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how yo
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
 * [Tracks](https://github.com/catageek/ByteCart/wiki/Tracks)
+* [Subnets](https://github.com/catageek/ByteCart/wiki/Subnets)
 * [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
 * [Subtracks](https://github.com/catageek/ByteCart/wiki/Subtracks)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
