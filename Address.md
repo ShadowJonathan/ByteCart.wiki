@@ -21,7 +21,7 @@ Address sharing the same region numer and the same track number are in the same 
 
 ### Example
 
-22.7.11 designates station #11 in region #22, track #7, in the subnet 22.7.0.
+22.7.11 designates station #11 in the subnet 22.7.0 (i.e in region #22, track #7).
 
 ### Representation of address
 
