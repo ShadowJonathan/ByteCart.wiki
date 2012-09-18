@@ -19,7 +19,7 @@ Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
 * [Tracks](https://github.com/catageek/ByteCart/wiki/Tracks)
 * [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
-* [Subnets](https://github.com/catageek/ByteCart/wiki/Howto-:-Subnets)
+* [Subtracks](https://github.com/catageek/ByteCart/wiki/Subtracks)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
 # Signs
