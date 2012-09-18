@@ -2,7 +2,9 @@
 
 A track is a railroad in loop. A track is the basic cell of a ByteCart network. On a LAN view, a track is a subnet containing 16 address.
 
-Designing a track is usually to build a 2-way railroad and closing its ends in a loop.
+Designing a track consists on building a 2-way railroad and closing its ends in a loop, then building stations along it.
+
+If a router is needed, it will be located at one end of the track. A second router may be built at the other end.
 
 ###Constraints
 
