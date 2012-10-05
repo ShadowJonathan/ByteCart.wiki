@@ -3,7 +3,7 @@ ByteCart enhances your cart system to a new level, allowing to build a service o
 
 While other plugins provide some expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made **simple, cheap and scalable**. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
 
-By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport anything in wagons holding an inventory or not.
+By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to tran* sport anything in wagons holding an inventory or not.
 
 ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident. There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a circuit computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later.
 
@@ -13,8 +13,16 @@ ByteCart is really helpful if you plan to offer to your players a real and relia
 
 There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Some IT skills in LAN design are welcome if you plan to build a huge network.  
 
-# Usage
-Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how you can use Bytecart to improve your travels across your world.
+# Content
+ByteCart provides:
+* signs to build devices of the network (access points, intersections and routers)
+* instructions to build a network
+* Player-friendly signs to use the network
+
+ByteCart does not provide:
+* material to play with carts (please use any minecartmania clone for this)
+* material to build you network (you must build everything on your own following instructions)
+* commands to have control on the network (do you have some commands to control Internet??)
 
 # Definitions
 Here are a few definitions you should know before creating a network.
