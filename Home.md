@@ -1,15 +1,17 @@
 # Introduction
-ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations connected through a LAN.
+ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations connected through a LAN. ByteCart aims to provide a reliable player-oriented transportation service.
 
-While other plugins provides a expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : simple, cheap and scalable. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
+While other plugins provides a expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made simple, cheap and scalable. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
 
-By embedding a destination address directly in the inventory, Bytecart can manage player and storage carts with no interaction. It opens opportunities for new activities, such as trading.
+By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage trips with no player interaction. Moreover, ByteCart can manage trains to transport anything in wagons holding an inventory or not.
 
-ByteCart provides collision-avoidance optional features. When these features are used, carts and trains can't never collide in the network with priority rules applied and deviation path used when needed. Trips may be longer, but delivery is guaranteed.
+ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident. All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a circuit computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later.
 
-ByteCart is really helpful if your rail network will contain 50 stations or more, allowing a hierarchical organization of your railway system in a LAN and extendable to 45000 stations.
+ByteCart provides collision-avoidance embedded features. ByteCart has a collision management layer in charge of collision prevention in every sensitive location. Trips may be longer, but delivery is guaranteed.
 
-There is a cost to pay before using ByteCart : designing the topology, building the devices at intersections and filling the routing tables, just like a LAN administrator would do to set up a LAN. Some IT skills in LAN design are welcome.  
+ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 45000 stations.
+
+There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Some IT skills in LAN design are welcome if you plan to build a huge network.  
 
 # Usage
 Check this [page](https://github.com/catageek/ByteCart/wiki/Usage) to see how you can use Bytecart to improve your travels across your world.
