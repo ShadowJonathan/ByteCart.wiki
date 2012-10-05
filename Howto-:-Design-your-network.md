@@ -1,5 +1,5 @@
 Step 1:
-Make a map of your network. Draw the tracks and the intersections. Forget the stations for the moment, but be aware that each track can contain only 15 stations.
+Make a map of your network on a sheet of paper. Draw the tracks and the intersections. Forget the stations for the moment, but be aware that each track can contain only 15 stations.
 
 ![step 1](http://img232.imageshack.us/img232/9713/networkstep1.png)
 
