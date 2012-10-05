@@ -26,7 +26,7 @@ Build your tracks and connect them to the routers. You should build double track
 
 Place [BC90XX signs](https://github.com/catageek/ByteCart/wiki/Signs) under the tracks to create stations or [subnets](https://github.com/catageek/ByteCart/wiki/Subnets). The simplest is to put [BC9001 sign](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) to create stations. Remember that you should extract the cart from the main track, using BC90XX sign, before stopping it, to avoid to block the traffic.
 
-Here is an example of track built between 2 routers. The numbers are the address that you must put on the 4th line of the corresponding BCXXX signs. In this example only one half of the main track - betwwen the 2 routers - is connected to stations, but you are free to use the other half to put stations. Please note that station 1.7.1 is missing for no special reason except careless mistake.
+Here is an example of track built between 2 routers. The numbers are the address that you must put on the 4th line of the corresponding BCXXX signs. In this example only one half of the main track - betwwen the 2 routers - is connected to stations, but you are free to use the other half to put stations. Please note that station 1.7.1 is missing for no special reason except careless mistake. Tracks must hold between 0 and 15 stations, here is a 14-station track:
 
 ![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
 
