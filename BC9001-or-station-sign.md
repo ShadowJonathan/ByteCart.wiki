@@ -4,7 +4,7 @@ The BC9001 sign is the sign dedicated to stations in the network.
 ### Function
 This sign is placed under the rail and reads the destination of all carts passing on it. When a cart passes over it, if the destination address ofthe cart matches exactly the address on line #4 of the sign, it powers a lever placed on its left or its right, otherwise it unpowers it. The signal given by the lever can be used to change a rail intersection to extract the matching cart and send it to the station.
 
-If the first cart is the head of a train, all subsequent carts passing on BC9001 in the train time frame will follow the head of the train without address evaluation. After the end of the train time frame following the last cart, BC9001 will operate normally.
+If the first cart is the head of a train, all subsequent carts passing on BC9001 in the _train time frame_ will follow the head of the train without address evaluation and will reset the _train time frame_. After expiration of the _train time frame_ following the last cart, BC9001 will operate normally.
 
 ### Anti-collision feature
 Associated with a BC7002 sign, BC9001 can deliver a "busy" signal when a portion of track between it and the BC7002 is not free of cart. A lever placed 2 blocks behind the BC9001 sign is powered if there is at least one cart on the track between the BC7002 and the BC9001, and is unpowered a short while after the last cart hast left the portion of track. The signal can be used to prevent other carts to enter the network while busy. In other words, it can detect a free slot to introduce a limited number of carts waiting to enter the network.
