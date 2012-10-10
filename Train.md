@@ -8,8 +8,12 @@ Following a head cart with 32 added to station address, all subsequent carts mus
 
 The train time frame is 14 server ticks, about 0.7 sec.
 
+Be careful : a train or a cart can "catch" another train or cart if moving too close, leaving some possibility of "cart hijacking" in the network.
+
 ###Building a train
 The best way to build a train is to build a chained line of BC7001 start/stop sign, and to place the carts on it.
+
+BC7001 chains will be used to stop the train everywhere applicable, for example just before entering the network waiting the extinction of the busy line given by BC9001.
 
 The destination address must be contained in the first cart, with 32 added to the station number.
 
