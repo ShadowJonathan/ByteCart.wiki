@@ -1,4 +1,3 @@
-
 # Introduction
 
 Bytecart provides automatic intersections, smart pathfinding and multi-user capability, giving the possibility to travel by cart in a secure and reliable manner accross a Minecraft world. Moreover, autonomous storage carts can travel in the network with no player interaction.
@@ -9,25 +8,26 @@ While other plugins provide some expensive pathfinding algorithm in charge of ta
 
 By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport anything in wagons holding an inventory or not.
 
-ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident. There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a circuit computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later.
+ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident. There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a circuit computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later. Unfortunately, some trains may be broken after a server crash and loose wagons.
 
 ByteCart provides collision-avoidance embedded features. ByteCart has a collision management layer in charge of collision prevention in every sensitive location. Trips may be longer, but **delivery is guaranteed**.
 
 ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 45000 stations.
 
-There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Some IT skills in LAN design are welcome if you plan to build a huge network.  
+There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Building a small network without anti-collision feature is as easy as setting an IP home network. Some IT skills in LAN design are welcome if you plan to build a huge network. Anti-collison features give additional work.
 
 # Content
 ByteCart provides:
 * signs to build devices of the network (access points, intersections and routers)
-* instructions to build a network
+* instructions to build a network with routing layer only (no anti-collision)
+* additional instructions to provide anti-collisions features if desired
 * Player-friendly signs to use the network
 
 ByteCart _does not_ provide:
 * material to play with carts (please use any minecartmania clone for this)
-* material to build you network (you must build everything on your own following instructions)
+* material to build you network for you (you must build everything on your own following instructions)
 * commands to have control on the network (do you have some commands to control Internet??)
-* tight trains (ByteCart trains are virtual, use TrainCarts to have tight trains)
+* real train features (ByteCart trains are virtual, use TrainCarts to have real trains)
 
 # Definitions
 Here are a few definitions you should know before creating a network.
