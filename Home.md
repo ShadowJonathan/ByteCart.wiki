@@ -1,4 +1,8 @@
+
 # Introduction
+
+Bytecart provides automatic intersections, smart pathfinding and multi-user capability, giving the possibility to travel by cart in a secure and reliable manner accross a Minecraft world. Moreover, autonomous storage carts can travel in the network with no player interaction.
+
 ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations connected through a LAN. ByteCart aims to provide a **reliable player-oriented transportation service**.
 
 While other plugins provide some expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made **simple, cheap and scalable**. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
