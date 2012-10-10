@@ -13,7 +13,7 @@ Be careful : a train or a cart can "catch" another train or cart if moving too c
 ###Building a train
 The best way to build a train is to build a chained line of BC7001 start/stop sign, and to place the carts on it.
 
-BC7001 chains will be used to stop the train everywhere applicable, for example just before entering the network waiting the extinction of the busy line given by BC9001.
+BC7001 chains will be used to stop the train everywhere applicable, for example just before entering the network, while waiting the extinction of the busy line given by BC9001.
 
 The destination address must be contained in the first cart, with 32 added to the station number.
 
