@@ -1,6 +1,6 @@
 # Introduction
 
-Bytecart provides automatic intersections, smart pathfinding and multi-user capability, giving the possibility to travel by cart in a secure and reliable manner accross a Minecraft world. Moreover, autonomous storage carts can travel in the network with no player interaction.
+Bytecart provides automatic intersections, smart pathfinding and multi-user capability to rail systems, giving the possibility to travel by cart in a secure and reliable manner accross a Minecraft world. Moreover, autonomous storage carts can travel in the network with no player interaction.
 
 ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations connected through a LAN. ByteCart aims to provide a **reliable player-oriented transportation service**.
 
