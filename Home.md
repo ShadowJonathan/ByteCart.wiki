@@ -6,7 +6,7 @@ ByteCart enhances your cart system to a new level, allowing to build a service o
 
 While other plugins provide some expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made **simple, cheap and scalable**. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
 
-By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport anything in wagons holding an inventory or not.
+By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport anything holding an inventory or not.
 
 ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident. There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a circuit computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later. Unfortunately, some trains may be broken after a server crash and loose wagons.
 
