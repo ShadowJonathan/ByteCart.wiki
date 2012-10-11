@@ -16,6 +16,13 @@ ByteCart is really helpful if you plan to offer to your players a real and relia
 
 There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Building a small network without anti-collision feature is as easy as setting an IP home network. Some IT skills in LAN design are welcome if you plan to build a huge network. Anti-collison features give additional work.
 
+# Features
+* Routing layer that enables pathfinding and automatic intersections
+* Anticollision layer that guarantees secure transportation of players and goods from station to station.
+* Semi-automatic destination selection before trip
+* Utility blocks to manage trains
+* Compatible with PermissionEx
+
 # Content
 ByteCart provides:
 * signs to build devices of the network (access points, intersections and routers)
