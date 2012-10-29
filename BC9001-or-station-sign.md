@@ -27,4 +27,12 @@ Line #3 : Station name (will be used to make arrival annoucement)
 Line #4 : the address of the station in the form XX.YY.ZZ
 
 ### Example
-![BC9001 usage example](http://img23.imageshack.us/img23/5626/20120421194355.png)
+
+The blue line indicates the main track, the red line is the track to the station. Some blocks were removed for better visibility.
+
+![BC9001 usage example](http://imageshack.us/a/img600/8351/20121028101423.png)
+
+Here is the same example with all blocks:
+
+![BC9001 usage example](http://imageshack.us/a/img607/4628/20121028101454.png)
+
