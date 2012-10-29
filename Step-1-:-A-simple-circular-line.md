@@ -18,4 +18,4 @@ A ring can hold up to 15 stations, from number 1 to 15. All stations must be in 
 
 We designed a basic circular line : any cart entering the ring and turning clockwise will be routed to the right station.
 
-We will see in the next tutorial how to extend this concept of ring to improve our network.
+We will see in the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Extended-ring) how to extend this concept of ring to improve our network.
