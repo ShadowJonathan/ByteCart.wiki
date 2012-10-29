@@ -45,10 +45,6 @@ Here are a few definitions you should know before creating a network.
 * [Subtracks](https://github.com/catageek/ByteCart/wiki/Subtracks)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
-# Signs
-See a page giving full details about signs available in ByteCart:
-[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
-
 # Howto's
 
 This howto will guide you through the creation of a network:
@@ -62,3 +58,7 @@ This howto will tell you how to fill the chests above the routers:
 
 This howto will teach you how to build a backbone network:
 [Joining two or more regionsusing a backbone](https://github.com/catageek/ByteCart/wiki/Howto-:-Joining-two-or-more-regions-using-a-backbone)
+
+# Signs
+See a page giving full details about signs available in ByteCart:
+[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
