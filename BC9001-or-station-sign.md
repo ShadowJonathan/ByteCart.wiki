@@ -30,6 +30,8 @@ Line #4 : the address of the station in the form XX.YY.ZZ
 
 The blue line indicates the main track, the red line is the track to the station. Some blocks were removed for better visibility.
 
+There must be redstone dust or a redstone torch on the block with the lever so that the rail changes position when the lever is ON. There is a redstone torch here, but it is not visible behind the block.
+
 ![BC9001 usage example](http://imageshack.us/a/img600/8351/20121028101423.png)
 
 Here is the same example with all blocks:
