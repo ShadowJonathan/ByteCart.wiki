@@ -32,7 +32,7 @@ ByteCart provides:
 
 ByteCart _does not_ provide:
 * material to play with carts (please use any minecartmania clone for this)
-* material to build you network for you (you must build everything on your own following instructions)
+* material to build you network automatically (you must build everything on your own following instructions)
 * commands to have control on the network (do you have some commands to control Internet??)
 * real train features (ByteCart trains are virtual, use TrainCarts to have real trains)
 
