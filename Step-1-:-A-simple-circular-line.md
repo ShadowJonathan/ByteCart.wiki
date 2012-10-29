@@ -1,0 +1,21 @@
+Let's begin with the most simple system Bytecart can manage.
+
+Build a loop with rails, and put several [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) around it.
+
+On the BC9001's, put on the 4th line the address : 1.1.1, 1.1.2, 1.1.3, etc.
+
+You must have something like this example with 4 stations:
+
+![Circular line](http://imageshack.us/a/img832/6552/20121028101150.png)
+
+The blue line indicates the main loop. Carts must run clockwise in this loop. The red arrows indicates way out to the stations.
+
+Stations are not built in this example, it is not the purpose of this tutorial to design stations. We'll see later a station model that can manage trains. For the moment, you can just put a booster rail to figure stations.
+
+The main loop, in blue, is a **ring** from where carts will be extracted according to their destination address. This **ring** is the basic cell of a ByteCart network. We will later use the term **ring** to designate a loop from where carts can be extracted to go to their destination station.
+
+A ring can hold up to 15 stations, from number 1 to 15. All stations must be in the same network, in this example we chose the network 1.1.0: all stations have an address of the form 1.1.X.
+
+We designed a basic circular line : any cart entering the ring and turning clockwise will be routed to the right station.
+
+We will see in the next tutorial how to extend this concept of ring to improve our network.
