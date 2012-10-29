@@ -12,7 +12,7 @@ On the right we have our ring of the previous tutorial. We removed station 1.1.4
 
 On the left we have a new ring with 4 stations 1.1.4 to 1.1.7.
 
-On the link, the light wood block indicates the location of a BC9000 sign. The dark wood block (on  the left ring) indicates the location of a BC9004 sign with 1.1.0 on the 4th line. Please note the position of the rails when levers are off.
+On the link, the light wood block indicates the location of a [https://github.com/catageek/ByteCart/wiki/BC9000](BC9000) sign. The dark wood block (on  the left ring) indicates the location of a [https://github.com/catageek/ByteCart/wiki/BC9004](BC9004) sign with 1.1.0 on the 4th line. Please note the position of the rails when levers are off.
 
 The blue line designates the main ring, the green light designates the extended ring. Any cart entering this network (clockwise) will go through the main ring and may go to the extended ring only if needed, otherwise it will stay in the main ring.
 
