@@ -20,5 +20,12 @@ Main ring and Extended ring(s) follow the same constraints: they may hold **toge
 
 Moreover, extended ring must follow the constraint of subnetting: station address must be consecutive (1.1.1, 1.1.2 and 1.1.3) and must be aligned with the number of stations the extended ring can hold. For example, a BC9004 defines a 4-station extended ring that can hold stations in the range **0**-3, **4**-7, **8**-11 or **12**-15. Please note that the range 0-3 is in fact 1-3 since there is no station "0".
 
-In this example, the BC9004 "1.1.**0**" defines the extended ring **0**-3, which in fact hold stations 1.1.1, 1.1.2 and 1.1.3.
+In this example, the BC9004 1.1.**0** defines the extended ring **0**-3, which in fact hold stations 1.1.1, 1.1.2 and 1.1.3.
 
+Extended rings are used to attach a small set of stations to a near network.
+
+It is possible to nest extended rings : an extended ring can be attached to another extended ring. The constraints of maximum number of stations is still applied : You can't have more than 15 stations in your network.
+
+Here is an example where the left ring of the previous example becomes an extended ring defined by a BC9008 with address 1.1.**0** defining the range **0**-7 and holding stations 1.1.1 to 1.1.7, with, attached to it, the extended ring previously defined.
+
+Please note that nesting extended rings implies to include all address of nested rings : the BC9008 must include the station address that the nested BC9004 holds.
