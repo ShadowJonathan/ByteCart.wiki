@@ -30,4 +30,6 @@ Here is an example where the left ring of the previous example becomes an extend
 
 Please note that nesting extended rings implies to include all address of nested rings : the BC9008 must include the station address that the nested BC9004 holds. In this example, the BC9008 includes all stations from 1 to 7, and the BC9004 includes all stations from 1 to 3.
 
-In the next tutorial, we will see how to design a star-shaped network using only rings and extended rings.
+At the end of this tutorial we know that 15 stations numorotated 1 to 15 can be built on a simple network using rings. Extended rings and nested extended rings can help to group stations together apart from the main ring.
+
+In the next tutorial, we will see how to connect together several rings with up to 15 stations each to build a bigger network.
