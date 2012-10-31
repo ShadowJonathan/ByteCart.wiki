@@ -26,4 +26,6 @@ With this principles, we are able to build up to 53 rings and connect them toget
 
 Routers create connectivity between rings, so you must multiply routers to improve connectivity, optimize pathfinding algorithm and shorten trips.
 
-In this tutorial we learn how to link up to 53 rings with routers in what is called a region.
+A last thing to do is to build a recycling ring for the region where all garbage carts will go. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
+
+In this tutorial we learn how to link up to 53 rings with routers in what is called a region and we set up a recycling ring.
