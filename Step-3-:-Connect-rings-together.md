@@ -1,10 +1,10 @@
-In the previous tutorial we saw how to design a network that can manage up to 15 stations in the same network (namely 1.1.0).
+In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Extended-ring) we saw how to design a network that can manage up to 15 stations in the same network (namely 1.1.0).
 
 We will see in this tutorial how to connect together up to 4 networks with a router.
 
 Use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router) to build a router.
 
-Build 4 rings like the one in the first tutorial around the router. Give to each network their respective address 1.1.0, 1.2.0, 1.3.0 and 1.4.0 (beginning with West), and give proper address to stations on BC9001 signs. The map looks now like this:
+Build 4 rings like the one in the first tutorial around the router. Give to each network their respective address 1.1.0, 1.2.0, 1.3.0 and 1.4.0 (beginning with West), and give proper address to stations on [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) signs. The map looks now like this:
 
 
 Now fill from left to right the chest above the router with following items, beginning with the upper left corner:
@@ -24,4 +24,4 @@ Now we have a full functional router with 4 rings connected. Each cart entering 
 
 In this tutorial we saw how to build a network with 60 stations using 1 central router.
 
-In next tutorial we will generalize the concept to build a decentralized network with up to 795 stations.
+In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-4-:-Decentralize) we will generalize the concept to build a decentralized network with up to 795 stations.
