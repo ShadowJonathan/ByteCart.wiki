@@ -14,6 +14,12 @@ Each time we want to add a new ring to an existing network we must:
 * update all chests of all routers with new ring route value
 * fill (or update) the chest of the new router with new ring route value
 
+When building an additional router to a network, we add the possibility to attach up to 3 new rings to it. We can expand the network by adding routers at the edge of the network, building up to 3 rings, and adding again routers.
+
+A network with a dozen of rings (stretched to a line here) could look like this:
+
+![network](http://img839.imageshack.us/img839/1263/networkstep4.png)
+
 We will now focus on routers and enumerate their properties and constraints:
 * each router can attach up to 4 rings
 * each ring of the network must be attached to one or more routers
@@ -29,3 +35,5 @@ Routers create connectivity between rings, so you must multiply routers to impro
 A last thing to do is to build a recycling ring for the region where all garbage carts will go. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
 
 In this tutorial we learn how to link up to 53 rings with routers in what is called a region and we set up a recycling ring.
+
+In the next tutorial we will see how to connect several regions together.
