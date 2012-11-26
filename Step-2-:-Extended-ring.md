@@ -30,6 +30,6 @@ Here is an example where the left ring of the previous example becomes an extend
 
 Please note that nesting extended rings implies to include all address of nested rings : the BC9008 must include the station address that the nested BC9004 holds. In this example, the BC9008 includes all stations from 1 to 7, and the BC9004 includes all stations from 1 to 3. Scope of BC9004 is included in the scope of BC9008, so this is correct.
 
-At the end of this tutorial we know that 15 stations numorotated 1 to 15 can be built on a simple network using rings. Extended rings and nested extended rings can help to group stations together apart from the main ring.
+At the end of this tutorial we know that 15 stations numorotated 1 to 15 can be built on a simple network using rings. Extended rings and nested extended rings can help to set a group of stations apart from the main ring.
 
 In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Connect-rings-together), we will see how to connect together several rings with up to 15 stations each to build a bigger network.
