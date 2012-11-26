@@ -18,7 +18,7 @@ The blue line designates the main ring, the green light designates the extended 
 
 Main ring and Extended ring(s) follow the same constraints: they may hold **together** up to 15 stations in the same network (1.1.0 in the example)
 
-Moreover, extended ring must follow the constraint of subnetting: station address must be consecutive (1.1.1, 1.1.2 and 1.1.3) and must be aligned with the number of stations the extended ring can hold. For example, a BC9004 defines a 4-station extended ring that can hold stations in the range **0**-3, **4**-7, **8**-11 or **12**-15. Please note that the range 0-3 is in fact 1-3 since there is no station "0".
+Moreover, extended ring must follow the constraint of subnetting: station address must be consecutive (1.1.1, 1.1.2 and 1.1.3) and must be aligned with the number of stations the extended ring can hold. For example, a BC9004 defines a 4-station extended ring that can hold stations in the range **0**-3, **4**-7, **8**-11 or **12**-15 (0, 4, 8 and 12 are multiples of 4). Please note that the range 0-3 is in fact 1-3 since there is no station "0".
 
 In this example, the BC9004 with address 1.1. **0** defines the extended ring **0**-3, which in fact hold stations 1.1.1, 1.1.2 and 1.1.3.
 
