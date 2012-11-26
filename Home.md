@@ -11,7 +11,7 @@ By embedding a destination address directly in the inventory of a player or a st
 ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident (unfortunately, some trains may be broken after a server crash and loose wagons).
  There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a path computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later. 
 
-ByteCart provides collision-avoidance embedded features. ByteCart has a collision management layer in charge of collision prevention in every sensitive location. Trips may be longer, but **delivery is guaranteed**.
+ByteCart provides collision-avoidance embedded features. The collision management layer is in charge of collision prevention in every sensitive location. Trips may be longer, but **delivery is guaranteed**.
 
 ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 45000 stations.
 
