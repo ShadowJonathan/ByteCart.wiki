@@ -4,7 +4,7 @@ Bytecart provides automatic intersections, smart pathfinding and multi-user capa
 
 ByteCart enhances your cart system to a new level, allowing to build a service of automatic transportation of players and goods to hundreds or thousands of stations connected together. ByteCart aims to provide a **reliable player-oriented transportation service**.
 
-While other plugins provide some expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made **simple, cheap and scalable**. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network with no extra work, and at a very small cost of CPU.
+While other plugins provide some expensive pathfinding algorithm in charge of taking a player from one point to another after a heavy computation of best path, ByteCart applies the principles of Internet network : each part of a ByteCart system has a limited part of calculation to switch the carts to the right direction. It was made **simple, cheap and scalable**. Bytecart provides the ability to build a small rail system and extend it to a worldwide transportation network without transformation work, and at a very small cost of CPU.
 
 By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport anything holding an inventory or not.
 
