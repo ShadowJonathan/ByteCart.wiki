@@ -14,7 +14,7 @@ Stations are not built in this example, it is not the purpose of this tutorial t
 
 The main loop, in blue, is a **ring** from where carts will be extracted according to their destination address. This **ring** is the basic cell of a ByteCart network. We will later use the term **ring** to designate a loop from where carts can be extracted to go to their destination station.
 
-A ring can hold up to 15 stations, from number 1 to 15. All stations must be in the same network, in this example we chose the network 1.1.0: all stations have an address of the form 1.1.X.
+A ring can hold up to 15 stations, from number 1 to 15. All stations must be in the same network, in this example we chose the network 1.1.0: all stations have an address of the form 1.1.X, from 1.1.1 to 1.1.15.
 
 We designed a basic circular line : any cart entering the ring and turning clockwise will be routed to the right station.
 
