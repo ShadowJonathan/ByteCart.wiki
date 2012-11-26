@@ -8,9 +8,9 @@ You must have something like this example with 4 stations:
 
 ![Circular line](http://imageshack.us/a/img832/6552/20121028101150.png)
 
-The blue line indicates the main loop. Carts must run clockwise in this loop. The red arrows indicates _in_ and _out_ ways to the stations. Wood blocks indicates location of BC9001 signs.
+The blue line indicates the main loop. Carts must run clockwise in this loop. The red arrows indicates _in_ and _out_ ways to the stations. Wood blocks indicates location of BC9001 signs. please note that when levers are powered off, rails are "left-curved".
 
-Stations are not built in this example, it is not the purpose of this tutorial to design stations. We'll see later a station model that can manage trains. For the moment, you can just put a booster rail to figure stations.
+Stations are not built in this example, it is not the purpose of this tutorial to design stations. We'll see later a station model that can manage trains. For the moment, you can just put a booster rail with a block at the end of rail to figure stations.
 
 The main loop, in blue, is a **ring** from where carts will be extracted according to their destination address. This **ring** is the basic cell of a ByteCart network. We will later use the term **ring** to designate a loop from where carts can be extracted to go to their destination station.
 
