@@ -19,7 +19,7 @@ There is a little cost to pay before using ByteCart : designing the topology, bu
 
 # Features
 * Routing layer that enables pathfinding and automatic intersections
-* Anticollision layer that guarantees secure transportation of players and goods from station to station.
+* Anticollision layer that guarantees secure transportation of players and goods.
 * Semi-automatic destination selection before trip
 * Utility blocks to manage trains
 * Compatible with PermissionEx
