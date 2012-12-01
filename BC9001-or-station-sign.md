@@ -12,9 +12,9 @@ Associated with a BC7002 sign, BC9001 can deliver a "busy" signal when a portion
 Anyway, if not already unpowered, the lever will always be unpowered 10 seconds after having been powered to avoid lockage.
 
 ### Usage
-BC9001 sign must be placed under a rail. At least a button should be present on the left or on the right of the sign to command an intersection.
+BC9001 sign must be placed under a rail. At least a lever should be present on the left or on the right of the sign to command an intersection.
 
-Optionnally a lever can be placed 2 blocks behind the sign, and a redstone signal from BC7002 is taken on redstone dust on the left or the right block next to the sign. **Due to a bug you must use at least a 1-tick repeater to repeat the signal from BC7002**.  
+Optionnally a BC7002 can be placed upstream on the main track, and gives pulses received on redstone dust on the left or the right block next to the sign. **Due to a bug you must use at least a 1-tick repeater to repeat the signal from BC7002**. BC9001 will then give a "red light" signal when portion between BC7002 and BC9001 is not free. This "red light" signal can be exploited to create a queue in the station with chained BC7001.
 
 ### Syntax
 
