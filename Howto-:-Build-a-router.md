@@ -74,7 +74,7 @@ Put a double chest 3 blocks above the central torch. The orientation of the doub
 
 ![Step 8](http://imageshack.us/a/img10/9744/20121201091431.png)
 
-Remove the blocks under the chest, they are on the picture only to illustrate.
+Remove the blocks under the chest, they are on the picture only to illustrate. Your router is now ready. You can plug 1 ring on each side.
 
 # Step 9:
 [Fill the routing table](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
