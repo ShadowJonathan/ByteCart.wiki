@@ -1,5 +1,7 @@
 This howto will guide you to build a router (the blue square on the design map). Each track must be doubled in each direction from a router to provide a way in and a way out.
 
+This picture shows the router with arrows pointing to entries.
+
 ![Router](http://imageshack.us/a/img717/6634/20121201091854.png)
 
 **IMPORTANT : Please note that carts must drive on left on double tracks when entering routers.**
@@ -35,12 +37,14 @@ Cover the BC8010 sign with block and rail.
 ![Step 5b](http://img19.imageshack.us/img19/2208/20120517113819.png)
 
 # Step 5c:
-Repeat 5a and 5b steps for each side (with distinct track address). The router should look like this :
+Repeat 5a and 5b steps for each side (with distinct track address, for example 5.2.0, 5.3.0 and 5.4.0). The router should look like this :
 
 ![Step 5c](http://img109.imageshack.us/img109/760/20120517113919.png)
 
+If you don't want anti-collision system, jump to step 8 directly.
+
 # Step 6:
-Put a lever beside the sign. build a track to link this one to the one on the left. Orientation of rails must be like on the picture when lever is off.
+Put a lever beside the sign with redstone dust or torch on the block where it is attached to. Activation of lever must change the orientation of rails. Orientation of rails must be like on the picture when lever is off.  Build a track to link this one to the one on the left.
 
 ![Step 6](http://imageshack.us/a/img259/940/20121201083938.png)
 
@@ -50,25 +54,27 @@ The track seen from another point of view. Check where the track must attach and
 
 Repeat on each side.
 
-Your router should look now like this:
+Your router should look now like this (North is up):
 
 ![step 6](http://imageshack.us/a/img542/8053/20121201084951.png)
 
 # Step 7:
-Put a lever like on the picture. Orientation of rails must be like on the picture when lever is off.
+Put a lever like on the picture with redstone dust or torch on the block where it is attached to. Activation of lever must change the orientation of rails. Orientation of rails must be like on the picture when lever is off.
 
 ![Step 7](http://imageshack.us/a/img4/9306/20121201082320.png)
 
 Repeat on each side.
 
-Your router should look now like this:
+Your router should look now like this (North is up):
 
 ![step 7](http://imageshack.us/a/img534/525/20121201085226.png)
 
 # Step 8:
 Put a double chest 3 blocks above the central torch. The orientation of the double chest does not matter.
 
-![Step 8](http://img821.imageshack.us/img821/4066/20120517114152.png)
+![Step 8](http://imageshack.us/a/img10/9744/20121201091431.png)
+
+Remove the blocks under the chest, they are on the picture only to illustrate.
 
 # Step 9:
 [Fill the routing table](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
