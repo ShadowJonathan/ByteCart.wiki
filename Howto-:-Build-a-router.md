@@ -1,6 +1,6 @@
 This howto will guide you to build a router (the blue square on the design map). Each track must be doubled in each direction from a router to provide a way in and a way out.
 
-This picture shows the router with arrows pointing to entries.
+This picture shows the router with arrows pointing to entries. Rings will be plugged there.
 
 ![Router](http://imageshack.us/a/img717/6634/20121201091854.png)
 
