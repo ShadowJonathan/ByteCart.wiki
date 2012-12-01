@@ -1,6 +1,6 @@
 This howto will guide you to build a router (the blue square on the design map). Each track must be doubled in each direction from a router to provide a way in and a way out.
 
-![Router](http://img827.imageshack.us/img827/3765/20120517114516.png)
+![Router](http://imageshack.us/a/img717/6634/20121201091854.png)
 
 **IMPORTANT : Please note that carts must drive on left on double tracks when entering routers.**
 
@@ -40,27 +40,35 @@ Repeat 5a and 5b steps for each side (with distinct track address). The router s
 ![Step 5c](http://img109.imageshack.us/img109/760/20120517113919.png)
 
 # Step 6:
-Put a double chest 3 blocks above the central torch. The orientation of the double chest does not matter.
+Put a lever beside the sign. build a track to link this one to the one on the left. Orientation of rails must be like on the picture when lever is off.
 
-![Step 6](http://img821.imageshack.us/img821/4066/20120517114152.png)
+![Step 6](http://imageshack.us/a/img259/940/20121201083938.png)
+
+The track seen from another point of view. Check where the track must attach and the orientation of rails.
+
+![Step 6](http://imageshack.us/a/img842/5572/20121201083955.png)
+
+Repeat on each side.
+
+Your router should look now like this:
+
+![step 6](http://imageshack.us/a/img542/8053/20121201084951.png)
 
 # Step 7:
-Put fences to prevent carts from getting out of the rails.
+Put a lever like on the picture. Orientation of rails must be like on the picture when lever is off.
 
-![Step 7](http://img827.imageshack.us/img827/3765/20120517114516.png)
+![Step 7](http://imageshack.us/a/img4/9306/20121201082320.png)
+
+Repeat on each side.
+
+Your router should look now like this:
+
+![step 7](http://imageshack.us/a/img534/525/20121201085226.png)
 
 # Step 8:
-[Fill the routing table](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
+Put a double chest 3 blocks above the central torch. The orientation of the double chest does not matter.
 
-# Optional (step 9 and 10) : Build optional congestion-control system
-The router provides a busy line to indicate when a cart has entered the router. The busy line is triggered for 2 seconds, which is barely the time taken by a cart to be processed. This busy line can be used to prevent other carts to enter the router while it is busy. For example, carts can be deviated to a delaying loop and come back later.
+![Step 8](http://img821.imageshack.us/img821/4066/20120517114152.png)
 
 # Step 9:
-Dig 2 blocks on the right of the BC8010 sign and put a button there. Repeat on each direction of the router.
-
-![Step 9](http://img594.imageshack.us/img594/2793/20120517114937.png)
-
-# Step 10:
-The 4 buttons in each direction will be activated simultaneously for 2 seconds each time a cart enters the router, but with a small delay to let one cart enter the router. All the carts behind him will be deviated in a delay loop, for example. Bytecart does not provide a way to delay carts, but provides only a way to avoid several carts entering the router while processing the path determination. Deviated carts can make a loop to try to enter the router later.
-
-![Step 10](http://img196.imageshack.us/img196/6894/20120517114853.png)
+[Fill the routing table](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
