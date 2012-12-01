@@ -41,7 +41,7 @@ Repeat 5a and 5b steps for each side (with distinct track address, for example 5
 
 ![Step 5c](http://img109.imageshack.us/img109/760/20120517113919.png)
 
-If you don't want anti-collision system, jump to step 8 directly.
+**If you don't want anti-collision system, jump to step 8 directly.**
 
 # Step 6:
 Put a lever beside the sign with redstone dust or torch on the block where it is attached to. Activation of lever must change the orientation of rails. Orientation of rails must be like on the picture when lever is off.  Build a track to link this one to the one on the left.
@@ -54,7 +54,7 @@ The track seen from another point of view. Check where the track must attach and
 
 Repeat on each side.
 
-Your router should look now like this (North is up):
+Your router should look now like this (North is up, all levers are off):
 
 ![step 6](http://imageshack.us/a/img542/8053/20121201084951.png)
 
@@ -65,7 +65,7 @@ Put a lever like on the picture with redstone dust or torch on the block where i
 
 Repeat on each side.
 
-Your router should look now like this (North is up):
+Your router should look now like this (North is up, all levers are off):
 
 ![step 7](http://imageshack.us/a/img534/525/20121201085226.png)
 
