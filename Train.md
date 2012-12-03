@@ -4,11 +4,7 @@ A train is a group of carts close enough one to each other to be considered as a
 Note : there is no physical link between carts in a train like in plugin TrainCarts. Carts are not tight. A ByteCart train is just a stream of carts with a special mark in the heading cart.
 
 ###Train time frame
-Following a head cart with 32 added to station address, all subsequent carts must follow the previous one in a fixed time frame. **Any cart following a train within the time frame will be considered part of the train. Any wagon of the train following its predecessor out of the time frame will be detached from the train with all subsequents wagons**. The broken part will eventually turn zombie carts (i.e. with no destination) and will be discarded in garbage collector station.
-
-The train time frame is 14 server ticks, about 0.7 sec.
-
-Be careful : a train or a cart can "catch" another train or cart if moving too close, leaving some possibility of "cart hijacking" in the network.
+This term is explained [here](https://github.com/catageek/ByteCart/wiki/Train-time-frame).
 
 ###Building a train
 The best way to build a train is to build a chained line of BC7001 start/stop sign, and to place the carts on it.
