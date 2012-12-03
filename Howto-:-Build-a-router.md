@@ -17,29 +17,24 @@ Put 4 levers behind each block with redstone dust on it.
 ![Step 2](http://img842.imageshack.us/img842/6809/20120517112717.png)
 
 # Step 3:
-Cover the hole with blocks to create a platform where the rails will be put. Put boosters and rails
+Cover the hole with blocks to create a platform where the rails will be put. Put boosters and rails. Put rails to create the path for carts to get out from the router.
 
-![Step 3](http://img829.imageshack.us/img829/2640/20120517113044.png)
+![Step 3](http://img151.imageshack.us/img151/3131/20120517113404.png)
 
 # Step 4:
-Put rails to create the path for carts to get out from the router.
-
-![Step 4](http://img151.imageshack.us/img151/3131/20120517113404.png)
-
-# Step 5a:
 On one side, leave 2 blocks free and dig 2 blocks to put a BC8010. The address on the BC8010 sign must be the address of the track above it (ends with ".0"). On the picture, we can see that we are in region #5, and on track #1.
 
 If you are currently building a backbone router, you must replace BC8010 with BC8020 sign, and use address of type x.0.0, for example 5.0.0.
 
-![Step 5](http://img801.imageshack.us/img801/8904/20120517113703.png)
+![Step 4](http://img801.imageshack.us/img801/8904/20120517113703.png)
 
-# Step 5b:
+# Step 5:
 Cover the BC8010 sign with block and rail.
 
-![Step 5b](http://img19.imageshack.us/img19/2208/20120517113819.png)
+![Step 5](http://img19.imageshack.us/img19/2208/20120517113819.png)
 
-# Step 5c:
-Repeat 5a and 5b steps for each side (with distinct track address, for example 5.2.0, 5.3.0 and 5.4.0).
+# Step 5b:
+Repeat 4 and 5 steps for each side (with distinct track address, for example 5.2.0, 5.3.0 and 5.4.0).
 
 If you are currently building a backbone router, address will be for example 1.0.0, 2.0.0 and 3.0.0.
 
