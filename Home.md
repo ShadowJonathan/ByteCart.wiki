@@ -40,10 +40,10 @@ ByteCart _does not_ provide:
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
-* [Tracks](https://github.com/catageek/ByteCart/wiki/Tracks)
+* [Rings](https://github.com/catageek/ByteCart/wiki/Rings)
 * [Subnets](https://github.com/catageek/ByteCart/wiki/Subnets)
 * [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
-* [Subtracks](https://github.com/catageek/ByteCart/wiki/Subtracks)
+* [Extended rings](https://github.com/catageek/ByteCart/wiki/Extended-rings)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
 # Howto's
