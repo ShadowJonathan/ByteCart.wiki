@@ -15,11 +15,9 @@ A ring has two functions:
 
 ###Special rings
 
-[Extended Rings](https://github.com/catageek/ByteCart/wiki/Extended-rings) provide only function #1.
-
-Rings plugged in backbone routers provide only function #2.
-
-[Garbage collector](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) rings provide none of the functions.
+* [Extended Rings](https://github.com/catageek/ByteCart/wiki/Extended-rings) provide only function #1.
+* Rings plugged in backbone routers provide only function #2.
+* [Garbage collector](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) rings provide none of the functions.
 
 ###Constraints
 
