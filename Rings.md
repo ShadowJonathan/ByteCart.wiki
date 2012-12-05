@@ -2,7 +2,7 @@
 
 A ring is a looped railroad. A ring is the basic cell of a ByteCart network. There are 53 rings in each [region](https://github.com/catageek/ByteCart/wiki/Regions), numerotated from 1 to 53. On a LAN view, a ring is a [subnet](https://github.com/catageek/ByteCart/wiki/Subnets) of the region containing 16 station address (only 15 are usable).
 
-Designing a ring generally consists on building a 2-way railroad and closing its ends to close the loop, then building stations along it.
+Designing a ring generally consists on building a 2-way railroad and closing its ends to close the loop, then plugging stations in it.
 
 If a router is needed, it will be located at one end of the ring. A second router may be built at the other end. An unlimited number of routers can be attached to the ring.
 
