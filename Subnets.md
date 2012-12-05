@@ -4,4 +4,4 @@ While a track is a physical implementation in game, a subnet is the representati
 
 the litteral notation of a subnet is XX.YY.0, where XX and YY are the region and the track numbers, respectively.
 
-A subnet can contain 15 station address from XX.YY.1 to XX.YY.15.
+A subnet can contain 15 station address from XX.YY.1 to XX.YY.15 given to the 15 stations of the track.
