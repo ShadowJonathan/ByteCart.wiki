@@ -1,6 +1,6 @@
 ###Definition
 
-A track is a railroad in loop. A track is the basic cell of a ByteCart network. On a LAN view, a track is a subnet containing 16 address.
+A track is a looped railroad. A track is the basic cell of a ByteCart network. On a LAN view, a track is a subnet containing 16 address.
 
 Designing a track consists on building a 2-way railroad and closing its ends in a loop, then building stations along it.
 
