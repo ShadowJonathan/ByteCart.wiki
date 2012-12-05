@@ -9,8 +9,9 @@ If a router is needed, it will be located at one end of the ring. A second route
 ###Function
 
 A ring has two functions:
+
 1. dispatching local traffic to stations depending on it. This function can be delegated to Extended Rings.
-1. transporting non-local traffic from router to router.
+2. transporting non-local traffic from router to router.
 
 ###Special rings
 
