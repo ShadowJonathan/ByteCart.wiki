@@ -35,7 +35,7 @@ or
 or
 * 8-station ExtRings including stations #1 to #7 and two 4-station ExtRings including stations #8 to #11 and #12 to #15, respectively.
 
-### Bes practice
+### Best practice
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly plugged in your main ring, you can put a ExtRing sign to extract carts going to these stations to dispatch them locally with single station sign [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
 
 Using ExtRings, you will save material and travel time, since ExtRing can relieve the main ring of distributing traffic individually, allowing non-local traffic to cross the ring more efficiently.
