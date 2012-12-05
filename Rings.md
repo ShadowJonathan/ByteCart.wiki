@@ -6,6 +6,18 @@ Designing a ring generally consists on building a 2-way railroad and closing its
 
 If a router is needed, it will be located at one end of the ring. A second router may be built at the other end. An unlimited number of routers can be attached to the ring.
 
+###Function
+
+A ring has two functions:
+1. dispatching local traffic to stations depending on it. This function can be delegated to Extended Rings.
+1. transporting non-local traffic from router to router.
+
+###Special rings
+
+[Extended Rings](https://github.com/catageek/ByteCart/wiki/Extended-rings) provide only function #1.
+Rings plugged in backbone routers provide only function #2.
+[Garbage collector](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) rings provide none of the functions.
+
 ###Constraints
 
 * All 15 stations of a ring and its extended rings must have an [address](https://github.com/catageek/ByteCart/wiki/Address) in the subnet of the ring and be physically attached to the ring or its extended rings.
