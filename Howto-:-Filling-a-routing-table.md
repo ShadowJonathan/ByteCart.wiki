@@ -18,7 +18,9 @@ Please note that quantity in cells are floored to the nearest multiple of 16, so
 ### Relative distance
 The distance to a ring relatively to the router may be added to the direction. That is to say, a ring that is accessible through a ring directly plugged in the router has a distance of 1. If 2 rings must be crossed to reach the router, then the distance is 2.
 
-The distance added to direction must not exceed 15. Greater distances must be levelled to 15. 
+The distance added to direction must not exceed 15. Greater distances must be levelled to 15.
+
+Relative distance must be used if the Route Updater mechanism is used in the future.
 
 ### Best practices
 If you have a simple network, you can do this directly in game, but if it's a more complex network, it's better to write down each routing table on a sheet of paper and check its consistency with the network map. Writing down the chest content of each routing table is also a good practice for backup.
