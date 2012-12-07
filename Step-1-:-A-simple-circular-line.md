@@ -2,7 +2,11 @@ Let's begin with the most simple system Bytecart can manage.
 
 Build a loop with rails, and put several [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) around it.
 
-On the BC9001's, put on the 4th line the address : 1.1.1, 1.1.2, 1.1.3, etc.
+On one of the BC9001 signs, fill the 4th line with the following data : 1.1.1
+
+On the second one (the order is not meaningful), fill the data : 1.1.2
+
+And so on with other signs : 1.1.3, 1.1.4, etc.
 
 You must have something like this example with 4 stations:
 
