@@ -23,3 +23,5 @@ but to tell the router that there is 1 ring between it and the ring 1.5.0, we ad
 
 Each ring is described by the direction to take to go there (16, 32, 48 or 64) + distance in "rings" between the router and it.
 
+**Each time you add a ring to your region, you must update all routers of the region to fill the route to the new ring.**
+
