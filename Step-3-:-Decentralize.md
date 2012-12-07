@@ -1,4 +1,4 @@
-In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Connect-rings-together) we saw how to build a simple network around a central router.
+In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together) we saw how to build a simple network around a central router.
 
 Routers have visibility on the topology of the network, so they can "see" networks that are not attached to them. We will use this feature to add rings.
 
