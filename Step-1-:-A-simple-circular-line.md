@@ -8,7 +8,7 @@ On the second one (the order is not meaningful), fill the data : 1.1.2
 
 And so on with other signs : 1.1.3, 1.1.4, etc.
 
-You must have something like this example with 4 stations:
+You must have something like this example with 4 stations (order of stations in the ring is not meaningful):
 
 ![Circular line](http://imageshack.us/a/img832/6552/20121028101150.png)
 
