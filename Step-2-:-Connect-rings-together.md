@@ -8,4 +8,4 @@ Now we have a full functional router with 4 rings connected. Each cart entering 
 
 In this tutorial we saw how to build a network with 60 stations using 1 central router.
 
-In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-4-:-Decentralize) we will generalize the concept to build a decentralized network with up to 795 stations.
+In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize) we will generalize the concept to build a decentralized network with up to 795 stations.
