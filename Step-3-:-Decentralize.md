@@ -2,9 +2,13 @@ In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Co
 
 Routers have visibility on the topology of the network, so they can "see" networks that are not attached to them. We will use this feature to add rings.
 
-Let's build a new router to the west of the westerly ring (1.1.0) and attach them together. Build a new ring (1.5.0 for example) to the west of the new router and attach them together.
+Let's build a new router in the west of the westerly ring (1.1.0) and plug ring 1.1.0 in it. Build a new ring (1.5.0 for example) in the west of the new router and plug it in the new router.
 
-We must update the 2 chests, filling cell #6 with 64 items on both routers. Ring 1.5.0 is seen from the first router in the West (remember 64 = West), and from the second router in the West too. We must fill the second router's chest with information about existing rings : they are all in the East, so we must fill 2nd cell to 5th cell with 32 items (32 = East).
+We must update the 2 chests of the 2 routers.
+
+Ring 1.5.0 is seen from the first router in the West (remember 64 = West) at 1 ring of distance, and from the second router in the West too, at a distance of 0, so we put 1 (64+1=1) in the 6th cell of the chest of the first router, and 64 in the 6th cell of the other router. 
+
+We must fill the second router's chest with information about existing rings : they are all in the East at distance 1, so we must fill from 2nd cell to 5th cell with 33 items (32 = East, + distance 1).
 
 Now any cart entering the network at any point (clockwise) will reach its destination, possibly using a succession of routers to go to right direction until reaching a router directly attached to its destination ring. Routes values are configured in chest to reflect the position of each ring relative to the router holding the chest.
 
