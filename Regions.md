@@ -1,4 +1,6 @@
-A region is a group of [rings](https://github.com/catageek/ByteCart/wiki/Rings) plugged in routers and sharing the same region number. A region may contain 53 rings.
+A region is a group of [rings](https://github.com/catageek/ByteCart/wiki/Rings) plugged in routers and sharing the same **region number** (i.e. the first field of an address). A region may contain 53 rings.
+
+There may be up to 53 regions connected through a backbone in a world, numerotated from 1 to 53.
 
 In a region, all internal traffic is managed inside the region by an autonomous system provided by the routers of the region.
 
