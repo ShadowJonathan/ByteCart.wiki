@@ -31,7 +31,7 @@ Address sharing the same region numer and the same ring number are in the same s
 
 Address can be represented in 2 forms :
 * litterally in the form **_region.ring.station_** in commands and on signs.
-* in inventories of player or storage cart to be readable by ByteCart devices.
+* in inventories of player or storage cart to be readable by ByteCart devices (see below).
 
 ### Address in inventory
 
