@@ -1,7 +1,7 @@
 ###Definition
 A train is a group of carts close enough one to each other to be considered as a whole for ByteCart devices. The first cart of a train must hold the destination address of the train, with 32 added to station number. The carts following it closely will go to same destination.
 
-Note : there is no physical link between carts in a train like in plugin TrainCarts. Carts are not tight together. A ByteCart train is just a flow of carts with a special mark in the heading cart.
+Note : there is no physical link between carts in a train like in plugin TrainCarts. Carts are not tight together. **A ByteCart train is just a flow of carts with a special mark in the heading cart**.
 
 Maximum interval between 2 carts of the same train is called [train time slot](https://github.com/catageek/ByteCart/wiki/Train-time-slot).
 
