@@ -42,8 +42,6 @@ The router should look like this :
 
 ![Step 5c](http://img109.imageshack.us/img109/760/20120517113919.png)
 
-**If you don't want anti-collision system, jump to step 8 directly.**
-
 # Step 6:
 Put a lever beside the sign with redstone dust or torch on the block where it is attached to. Activation of lever must change the orientation of rails. Orientation of rails must be like on the picture when lever is off.  Build a track to link this one to the one on the left.
 
