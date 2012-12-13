@@ -12,6 +12,12 @@ You must have something like this example with 4 stations (order of stations in 
 
 ![Circular line](http://imageshack.us/a/img832/6552/20121028101150.png)
 
+### Time to test it !
+
+Put a storage cart on the track, put a stack of something in it and type command **/sendto 1.1.3**. right click on the cart and make it run clockwise.
+
+### Lesson
+
 The blue line indicates the main loop. Carts must run clockwise in this loop. The red arrows indicates _in_ and _out_ ways to the stations. Wood blocks indicates location of BC9001 signs. please note that when levers are powered off, rails are "left-curved" (when the crossing is seen as a 'T', the track turns left).
 
 Stations are not built in this example, it is not the purpose of this tutorial to design stations. We'll see later a station model that can manage trains. For the moment, you can just put a booster rail with a block at the end of rail to figure stations.
