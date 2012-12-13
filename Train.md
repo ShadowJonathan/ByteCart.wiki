@@ -6,13 +6,13 @@ Note : there is no physical link between carts in a train like in plugin TrainCa
 Maximum interval between 2 carts of the same train is called [train time slot](https://github.com/catageek/ByteCart/wiki/Train-time-slot).
 
 ###Building a train
-As it is not easy make several carts on the same track go to the same direction, the best way to build a train is to build a chained line of BC7001 start/stop sign, and to place the carts on it while in "stop" position.
+As it is not easy to place several carts on a track and to make to start in the same direction, ByteCart provides a sign [BC7001](https://github.com/catageek/ByteCart/wiki/BC7001) to help you to build and start a train. Use a chained line of BC7001 start/stop sign, place the carts on it while in "stop" position.
 
-BC7001 chains may be used to stop the train when needed, for example before entering the network, while waiting the extinction of the "red light" signal given by BC9001.
+BC7001 chains may be used to stop the train when needed, for example before entering the network, while waiting the extinction of the "red light" signal given by [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
 
-The destination address must be contained in the first cart, with 32 added to the station number.
+The destination address must be contained in the first cart, with 32 added to the station number. You can use the commands **mego** or **sendto** with the option "train" following the address to do this automatically.
 
-**For example, for a train going to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart.**
+**For example, for a train going to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart, or type _/sendto 1.10.14 train_ (or _/mego_ for a player).**
 
 ###Train features
 ByteCart signs have full compatibility with trains:
