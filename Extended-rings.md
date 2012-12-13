@@ -1,5 +1,5 @@
 ### Abstract
-An extended ring, or ExtRing, is an extension of a [ring](https://github.com/catageek/ByteCart/wiki/Rings) leading to a group of [stations](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign). It allows an economy of time and material to build the railroad, since the main ring can be optimized to go straight from one router to another, leaving extended rings to manage local dispatch.
+An extended ring, or ExtRing, is an extension of a [ring](https://github.com/catageek/ByteCart/wiki/Rings) leading to a group of [stations](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign). It allows an economy of time and material to build the railroad, since the main ring can be optimized to go straight from one router to another, leaving extended rings to manage local distribution.
 
 ### Definition
 To make extended rings, you need first to choose a group of 2, 4 or 8 consecutive free station [address](https://github.com/catageek/ByteCart/wiki/Address) in the [subnet](https://github.com/catageek/ByteCart/wiki/Subnets) corresponding to the ring. Extended rings address are aligned with their respective length in term of address range, so you must align the first address of the extended ring with a multiple of its size.
