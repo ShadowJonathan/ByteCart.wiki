@@ -1,10 +1,12 @@
 ###Definition
 
-A ring is a looped railroad. A ring is the basic cell of a ByteCart network. There are 53 rings in each [region](https://github.com/catageek/ByteCart/wiki/Regions), numerotated from 1 to 53. On a LAN view, a ring is a [subnet](https://github.com/catageek/ByteCart/wiki/Subnets) of the region containing 16 station address (only 15 are usable).
+A ring is a closed circuit without branch, but only stations. A ring is the basic cell of a ByteCart network. There are 53 rings in each [region](https://github.com/catageek/ByteCart/wiki/Regions), numerotated from 1 to 53. On a LAN view, a ring is a [subnet](https://github.com/catageek/ByteCart/wiki/Subnets) of the region containing 16 station address (only 15 are usable).
 
-Designing a ring generally consists on building a 2-way railroad and closing its ends to close the loop, then plugging stations in it.
+A ring is dedicated to circulation and ditribution of traffic. **Carts must never stop on the ring**.
 
-If a router is needed, it will be located at one end of the ring. A second router may be built at the other end. An unlimited number of routers can be attached to the ring.
+Designing a ring generally consists on building a 2-way railroad and closing its ends to close the loop, then plugging stations in it. Stations must be built _aside from_ the ring, not _on_ the ring, i.e. a cart stopping at a station must leave the ring.
+
+If a router is needed, it will be located at one end of the ring. A second router may be built at the other end. An unlimited number of routers can be plugged in the ring, connecting input and output of an interface of the router to the ring so that the loop is not broken.
 
 ###Function
 
@@ -23,10 +25,13 @@ A ring has two functions:
 
 * All 15 stations of a ring and its extended rings must have an [address](https://github.com/catageek/ByteCart/wiki/Address) in the subnet of the ring and be physically attached to the ring or its extended rings.
 
-* All external traffic to or from another ring or region must pass through a router.
+* All external traffic to or from another ring or region must pass through a router plugged in the ring.
 
 ###Extended ring
-An extended ring is a physical extension plugged in the main ring. All address of an extended ring must meet the  [Extended Ring](https://github.com/catageek/ByteCart/wiki/Extended-rings) requirements. At the intersection between the main ring and an extended ring, a device must manage the direction switch according to destination address, and, optionally, anti-collision policy.
+
+An extended ring is a physical extension plugged in the main ring. Only traffic to the stations of Extended Ring will be deviated to the Extended ring, all other traffic will take the main ring. Use of Extended rings may optimize router-to-router traffic in a large area where stations may be far from the straight line between routers.
+
+All address of an extended ring must meet the  [Extended Ring](https://github.com/catageek/ByteCart/wiki/Extended-rings) requirements. At the intersection between the main ring and an extended ring, a device must manage the direction switch according to destination address, and, optionally, anti-collision policy.
 
 ###LAN view
 
