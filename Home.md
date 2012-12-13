@@ -15,26 +15,30 @@ ByteCart provides collision-avoidance embedded features. The collision managemen
 
 ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 45000 stations, and low resource consumption.
 
-There is a little cost to pay before using ByteCart : designing the topology, building the devices at intersections and stations and filling the routing tables, just like a LAN administrator would do to set up a LAN. Building a small network without anti-collision feature is as easy as setting an IP home network. Some IT skills in LAN design are welcome if you plan to build a huge network. Anti-collison features give additional work.
+Bytecart provide some tools to automatically setup the configuration of the network, so that players don't have to learn network skills.
+
+There is a little cost to pay before using ByteCart : building the network and the devices described in this wiki, at intersections and stations. Building a small network without anti-collision feature is very easy : a tutorial is available. Some IT skills in LAN design are welcome if you plan to build a huge network or make weird things. Anti-collison features needs additional work.
 
 # Features
 * Routing layer that enables pathfinding and automatic intersection switching
 * Anticollision layer that guarantees secure transportation of players and goods in a multi-user world
 * Address layer to attach an address to each station
 * Utility blocks to manage trains and other stuff
+* Commands to use the network
 * Compatible with PermissionEx
 
 # Content
 ByteCart provides:
 * signs to build devices of the network (access points, intersections and routers)
+* useful signs to control trains
 * instructions to build a network with routing layer only (no anti-collision)
 * additional instructions to provide anti-collisions features if desired
-* Player-friendly signs to use the network
+* Player-friendly signs and commands to use the network
 
 ByteCart _does not_ provide:
-* material to play with carts (please use any minecartmania clone for this)
+* material to play with carts (except start/stop). Please use any minecartmania clone for this.
 * material to build you network automatically (you must build everything on your own following instructions)
-* commands to have control on the network (do you have some commands to control Internet??)
+* commands to have control on the network (except setup and update administration commands)
 * real train features (ByteCart trains are virtual, use TrainCarts to have real trains)
 
 # Definitions
