@@ -18,7 +18,9 @@ You must use signs to plug an ExtRing in the main ring:
 * [BC9008](https://github.com/catageek/ByteCart/wiki/BC9008) creates a 8-station ExtRing
 * [BC90016](https://github.com/catageek/ByteCart/wiki/BC9016) allows the deviation of the traffic of the whole ring.
 
-In our exemple, to create a 4-station ExtRing leading to stations XX.YY.8 to XX.YY.11, we would put a BC9004 under the intersection with XX.YY.8 on the 4th line (replace XX and YY by the real region and ring numbers)
+In our exemple, to create a 4-station ExtRing leading to stations XX.YY.8 to XX.YY.11, we would put a BC9004 under the intersection with XX.YY.8 on the 4th line (replace XX and YY by the real region and ring numbers).
+
+Obviously, station address used in ExtRings must not be used in main rings. In other words, **station address are unique in a network** and can't be reused.
 
 ### Partition
 You may define several ExtRings of distinct size to create a partition of the subnet of the ring.
