@@ -5,11 +5,11 @@ An extended ring, or ExtRing, is an extension of a [ring](https://github.com/cat
 To make extended rings, you need first to choose a group of 2, 4 or 8 consecutive free station [address](https://github.com/catageek/ByteCart/wiki/Address) in the [subnet](https://github.com/catageek/ByteCart/wiki/Subnets) corresponding to the ring. Extended rings address are aligned with their respective length in term of address range, so you must align the first address of the extended ring with a multiple of its size.
 
 _example_:
-a 4-station ExtRing will be aligned on 0, 4, 8 or 12, giving 4 possible 4-station ExtRing in a single track :
-* XX.YY.0 : stations from XX.YY.1 to XX.YY.3 (the first address is not XX.YY.0 because XX.YY.0 is not a valid station address)
-* XX.YY.4 : stations from XX.YY.4 to XX.YY.7
-* XX.YY.8 : stations from XX.YY.8 to XX.YY.11
-* XX.YY.12 : stations from XX.YY.12 to XX.YY.15
+a 4-station ExtRing will be aligned on 0, 4, 8 or 12, giving 4 possible 4-station ExtRing in a single main ring:
+* **ExtRing XX.YY.0** : stations from XX.YY.1 to XX.YY.3 (the first address is not XX.YY.0 because XX.YY.0 is not a valid station address)
+* **ExtRing XX.YY.4** : stations from XX.YY.4 to XX.YY.7
+* **ExtRing XX.YY.8** : stations from XX.YY.8 to XX.YY.11
+* **ExtRing XX.YY.12** : stations from XX.YY.12 to XX.YY.15
 
 You must use signs to plug an ExtRing in the main ring:
 
