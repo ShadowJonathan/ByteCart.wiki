@@ -1,3 +1,5 @@
+#Definition
+
 Address are used by Bytecart to identify a specific station in the world.
 
 Address are composed of 3 parts :
@@ -8,18 +10,18 @@ Address are composed of 3 parts :
 Address are represented by putting the 3 parts together, separated by a dot :
 **_region.ring.station_**
 
-### Address shift
+## Address shift
 Any address may be shifted to hold some properties :
 
 * +32 to station number mark the first cart of a [train](https://github.com/catageek/ByteCart/wiki/Train).
 
-### Subnet
+## Subnet
 
 Any address belong to a [subnet](https://github.com/catageek/ByteCart/wiki/Subnets). The subnet is identified by the region and the ring number.
 
 Address sharing the same region numer and the same ring number are in the same subnet. Stations in the same ring must have an address in the same subnet, i.e same region and ring number.
 
-### Example
+## Example
 
 22.7.11 designates station #11 in the subnet 22.7.0 (i.e in region #22, track #7).
 
@@ -27,13 +29,13 @@ Address sharing the same region numer and the same ring number are in the same s
 
 22.4.10 is an address in another subnet, and necessarily in another ring. 
 
-### Representation of address
+# Representation of address
 
 Address can be represented in 2 forms :
 * litterally in the form **_region.ring.station_** in commands and on signs.
 * in inventories of player or storage cart to be readable by ByteCart devices (see below).
 
-### Setting an address in inventory
+# Setting an address in inventory
 
 ByteCart uses an algorithm that reorganizes inventory to write an address, without giving or removing any items. If conditions are not met to write the address, an error is triggered.
 
@@ -53,7 +55,7 @@ Left-click the signs or pass over them with a cart to activate them.
 
 **BC7011** updates storage carts (including [TTL](https://github.com/catageek/ByteCart/wiki/TTL)) and player's inventory.
 
-### Travelling
+# Travelling
 
 When a player wants to travel to a specific station from any point of the network, he needs to set his destination address in his own inventory before riding a cart. The inventory is the place where each ByteCart device will read the address when performing routing operations.
 
