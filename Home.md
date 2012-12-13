@@ -9,7 +9,7 @@ While other plugins are centered on minecart as a vehicle, ByteCart has a global
 By embedding a destination address directly in the inventory of a player or a storage cart, Bytecart can manage **trips with no player interaction**. Moreover, ByteCart can manage trains to transport wagons full of anything.
 
 ByteCart cart system is resilient to server crash, trip interruption or whatever trip incident (unfortunately, some trains may be broken after a server crash and loose wagons).
- There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm can occur at any location of the network and at any time. Trips do not depend on a path computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later. 
+ There is **no database** ! All pathfinding data are embedded in game, and pathfinding algorithm is distrubuted among the nodes of the network. Trips do not depend on a path computed and stored in memory at start. Players are free to interrupt their trip forever or for a while, and continue later. 
 
 ByteCart provides collision-avoidance embedded features. The collision management layer is in charge of collision prevention in every sensitive location. Trips may be longer, but **delivery is guaranteed**.
 
