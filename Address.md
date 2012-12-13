@@ -33,13 +33,33 @@ Address can be represented in 2 forms :
 * litterally in the form **_region.ring.station_** in commands and on signs.
 * in inventories of player or storage cart to be readable by ByteCart devices (see below).
 
-### Address in inventory
+### Setting an address in inventory
+
+ByteCart uses an algorithm that reorganizes inventory to write an address, without giving or removing any items. If conditions are not met to write the address, an error is triggered.
+
+Address can be set in inventory by several means:
+
+## Commands
+
+**mego** sets address in player's inventory
+
+**sendto** sets address in storage cart including a full stack of items for [TTL](https://github.com/catageek/ByteCart/wiki/TTL)
+
+## Signs
+
+Left-click the signs or pass over them with a cart to activate them.
+
+**BC7010** updates player's inventory, has no effect on storage cart.
+
+**BC7011** updates storage carts (including [TTL](https://github.com/catageek/ByteCart/wiki/TTL)) and player's inventory.
+
+### Travelling
 
 When a player wants to travel to a specific station from any point of the network, he needs to set his destination address in his own inventory before riding a cart. The inventory is the place where each ByteCart device will read the address when performing routing operations.
 
 When one wants to send a storage cart, one will use the inventory of the storage cart.
 
-An address can be "written" in inventory of player or storage cart by filling slots #0, #1 and #2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game.
+An address can be "written" in inventory of player or storage cart by filling slots #0, #1 and #2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game. Commands and signs can do this automatically.
 
 For example, to set destination address 12.25.10 in an inventory, one would put 12 cobbles in slot 0, 25 wheat in slot 1 and 10 wood in slot 2. we can also use only cobbles if we want.
 
