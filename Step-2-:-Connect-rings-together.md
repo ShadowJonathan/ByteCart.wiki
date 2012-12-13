@@ -4,7 +4,9 @@ We will see in this tutorial how to connect together up to 4 networks with a rou
 
 Use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router) to build a router.
 
-Now we have a full functional router with 4 rings connected. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another network, going through the router if needed.
+Build 3 rings like in the previous tutorial and plug the 4 rings in the router.
+
+We have a router with 4 rings connected. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another network, going through the router if needed.
 
 In this tutorial we saw how to build a network with 60 stations using 1 central router.
 
