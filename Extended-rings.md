@@ -6,10 +6,10 @@ To make extended rings, you need first to choose a group of 2, 4 or 8 consecutiv
 
 _example_:
 a 4-station ExtRing will be aligned on 0, 4, 8 or 12, giving 4 possible 4-station ExtRing in a single main ring:
-* **ExtRing XX.YY.0** : stations from XX.YY.1 to XX.YY.3 (the first address is not XX.YY.0 because XX.YY.0 is not a valid station address)
-* **ExtRing XX.YY.4** : stations from XX.YY.4 to XX.YY.7
-* **ExtRing XX.YY.8** : stations from XX.YY.8 to XX.YY.11
-* **ExtRing XX.YY.12** : stations from XX.YY.12 to XX.YY.15
+* **ExtRing XX.YY.0** : 3 stations from XX.YY.1 to XX.YY.3 (the first address is not XX.YY.0 because XX.YY.0 is not a valid station address)
+* **ExtRing XX.YY.4** : 4 stations from XX.YY.4 to XX.YY.7
+* **ExtRing XX.YY.8** : 4 stations from XX.YY.8 to XX.YY.11
+* **ExtRing XX.YY.12** : 4 stations from XX.YY.12 to XX.YY.15
 
 You must use signs to plug an ExtRing in the main ring:
 
