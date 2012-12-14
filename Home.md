@@ -50,6 +50,16 @@ Here are a few definitions you should know before creating a network.
 * [Extended rings](https://github.com/catageek/ByteCart/wiki/Extended-rings)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
+# Tutorial
+
+This step-by-step tutorial will guide you through the creation of your first ByteCart network.
+
+[Step 1 : A simple circular line](https://github.com/catageek/ByteCart/wiki/Step-1-:-A-simple-circular-line)
+
+[Step 2 : Connect rings together](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together)
+
+[Step 3 : Decentralize](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize)
+
 # Howto's
 
 This howto will guide you through the creation of a network:
