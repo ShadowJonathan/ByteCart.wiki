@@ -12,9 +12,9 @@ We must (re)configure the 2 routers to tell to each other about the new network(
 
 There are 2 ways to do that.
 
-Run **/bcupdater force** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. It's done. Jump to "test" chapter.
+* Run **/bcupdater force** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. It's done. Jump to "test" chapter.
 
-Make a manual update like explained below.
+* Make a manual update like explained below.
 
 ## Manual update
 
