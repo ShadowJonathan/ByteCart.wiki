@@ -1,0 +1,11 @@
+This command sets a destination address in the inventory of a player. After its execution, the player can use the network to go to this destination with a minecart.
+
+This command has the same effect as right-clicking a BC7010 or a BC7011 sign.
+
+###Usage
+
+`/mego x.y.z [train]`
+
+where x, y are numeric values between 1 and 53 representing region and ring numbers, respectively, and z representing station number.
+
+The optional `train` parameter will mark the player as the head of a train. All carts following the cart of the player closely will go to same destination.
