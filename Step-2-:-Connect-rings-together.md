@@ -20,7 +20,7 @@ We have a router with 3 rings connected, each ring with up to 15 stations. Each 
 
 ## Lesson
 
-A router can link up to 4 rings. the **bcupdater** command will setup your network automatically, updating signs with address to use as destination address. **bcupdater** needs at least one router to operate, that is why we did not use it previously.
+A router can link up to 4 rings. the **bcupdater** command will setup your network automatically, updating signs with address to use as destination address. **bcupdater** needs at least one router to operate, that is why we did not use it previously. You can also note that the ring with address 1.1.0 we previously created may have changed of address. This is because **bcupdater** use information present in router chest to know which rings are already configured. Since the router was new, the chest was empty and **bcupdater** did not see address 1.1.0 as used, and performed a complete rewriting of signs. Of course, since the router is now configured, **bcupdater** will preserve address of existing rings if run again.
 
 There is room left for a 4th ring to be plugged in the router. Why don't we use it ? Because this room is left for the ring 0 (address 1.0.0) of the region. This special ring must be present somewhere in the region. Of course we could have use the room for an additional ring and 15 more stations, but the ring 0 must be built somewhere. This tutorial was the opportunity to tell you that you must have a ring 0. We will see this more precisely later.
 
