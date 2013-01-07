@@ -6,7 +6,7 @@ We will see in this tutorial how to connect together up to 3 networks with a rou
 
 Use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router) to build a router next to the ring we built at previous step. Don't put any address on the 4th line of BC8010 sign.
 
-Build 2 rings like at previous step around the router and plug the 3 rings in the router. Leave a side of the router free.
+Build 2 rings like at previous step around the router and plug the 3 rings in the router. Do not care of address on the 4th line of signs, and leave it empty. Leave a side of the router free.
 
 ## Configuration
 
