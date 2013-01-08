@@ -1,3 +1,6 @@
+ByteCart uses PermissionsEx authorization model to manage access to signs and commands.
+
+
    bytecart.*:
         description: give access to all blocks
         children:
