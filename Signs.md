@@ -2,31 +2,36 @@
 
 These signs are available to users to ease their usage of the network
 
-[BC7001](https://github.com/catageek/ByteCart/wiki/BC7001)
+[BC7001](https://github.com/catageek/ByteCart/wiki/BC7001) An enhanced start/stop sign
 
-[BC7002](https://github.com/catageek/ByteCart/wiki/BC7002)
+[BC7002](https://github.com/catageek/ByteCart/wiki/BC7002) A cart counters to use in station access
 
 [BC7003](https://github.com/catageek/ByteCart/wiki/BC7003)
+
+[BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
+
+[BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
 
 ***
 **Network signs**
 
 These signs are use to build the network.
 
-[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010)
+[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010) A sign to build region routers
 
-[BC8020](https://github.com/catageek/ByteCart/wiki/BC8020)
+[BC8020](https://github.com/catageek/ByteCart/wiki/BC8020) A sign to build backbone routers
 ***
 **Access signs**
 
 These signs are used at access levels, to deliver carts to their final destination.
+[BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) A universal sign to use with ExtRing signs
 
-[BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign)
+[BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) The all-in-one station sign
 
-[BC9002](https://github.com/catageek/ByteCart/wiki/BC9002)
+[BC9002](https://github.com/catageek/ByteCart/wiki/BC9002) A 2-station ExtRing sign
 
-[BC9004](https://github.com/catageek/ByteCart/wiki/BC9004)
+[BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) A 4-station ExtRing sign
 
-[BC9008](https://github.com/catageek/ByteCart/wiki/BC9008)
+[BC9008](https://github.com/catageek/ByteCart/wiki/BC9008) A 8-station ExtRing sign
 
-[BC9016](https://github.com/catageek/ByteCart/wiki/BC9016)
+[BC9016](https://github.com/catageek/ByteCart/wiki/BC9016) A sign to divert traffic of a specific ring
