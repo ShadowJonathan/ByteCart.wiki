@@ -6,7 +6,7 @@ These signs are available to users to ease their usage of the network
 
 [BC7002](https://github.com/catageek/ByteCart/wiki/BC7002) A cart counters to use in station access
 
-[BC7003](https://github.com/catageek/ByteCart/wiki/BC7003)
+[BC7003](https://github.com/catageek/ByteCart/wiki/BC7003) An empty section detector
 
 [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
 
