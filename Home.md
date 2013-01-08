@@ -41,15 +41,6 @@ ByteCart _does not_ provide:
 * commands to have control on the network (except setup and update administration commands)
 * real train features (ByteCart trains are virtual, use TrainCarts to have real trains)
 
-# Definitions
-Here are a few definitions you should know before creating a network.
-* [Address](https://github.com/catageek/ByteCart/wiki/Address)
-* [Rings](https://github.com/catageek/ByteCart/wiki/Rings)
-* [Subnets](https://github.com/catageek/ByteCart/wiki/Subnets)
-* [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
-* [Extended rings](https://github.com/catageek/ByteCart/wiki/Extended-rings)
-* [Trains](https://github.com/catageek/ByteCart/wiki/Train)
-
 # Tutorial
 
 This step-by-step tutorial will guide you through the creation of your first ByteCart network.
@@ -59,6 +50,15 @@ This step-by-step tutorial will guide you through the creation of your first Byt
 [Step 2 : Connect rings together](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together)
 
 [Step 3 : Decentralize](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize)
+
+# Definitions
+Here are a few definitions you should know before creating a network.
+* [Address](https://github.com/catageek/ByteCart/wiki/Address)
+* [Rings](https://github.com/catageek/ByteCart/wiki/Rings)
+* [Subnets](https://github.com/catageek/ByteCart/wiki/Subnets)
+* [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
+* [Extended rings](https://github.com/catageek/ByteCart/wiki/Extended-rings)
+* [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 
 # Howto's
 
