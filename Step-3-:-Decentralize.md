@@ -14,7 +14,7 @@ From the ring 0 (previously identified as the free side of the fist router), run
 
 ## Test
 
-Now any cart entering the network at any point (clockwise) will reach its destination, possibly using a succession of routers to go to right direction until reaching a router directly attached to its destination ring. Routes values are configured in chest to reflect the position of each ring relative to the router holding the chest.
+Now any cart entering the network at any point (driving left) will reach its destination, possibly using a succession of routers to go to right direction until reaching a router directly attached to its destination ring. Routes values are configured in chest to reflect the position of each ring relative to the router holding the chest.
 
 Pick up an a destination address on BC9001 sign and test with a storage cart and the well-known command **sendto**. Test with command **mego** for travelling yourself in a cart.
 
