@@ -4,7 +4,7 @@ Routers have visibility on the topology of the network, so they can "see" networ
 
 ## Build
 
-First check that "updaters" cart are destroyed or stopped. Let's build a new router in the west of the westerly ring and plug it. Build a new ring in the west of the new router and plug it in the new router. On each sign, leave 4th line blank.
+First check that "updaters" cart are destroyed or stopped. Let's build a new router in the East of the Easterly ring and plug it. Build a new ring in the east of the new router and plug it in the new router. On each sign, leave 4th line blank.
 
 ![step 3](http://img6.imageshack.us/img6/9179/20130111202446.png)
 
