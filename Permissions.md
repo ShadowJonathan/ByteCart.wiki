@@ -2,7 +2,7 @@ ByteCart uses PermissionsEx authorization model to manage access to signs and co
 
 Here is the dump of the permission file.
 
-**   bytecart.*:
+    bytecart.*:
         description: give access to all blocks
         children:
             bytecart.BC7001: true
@@ -64,7 +64,7 @@ Here is the dump of the permission file.
     bytecart.BC7011:
         default: false
     bytecart.BC8010:
-        default: true
+        default: false
     bytecart.BC8020:
         default: false
     bytecart.BC9000:
@@ -84,4 +84,4 @@ Here is the dump of the permission file.
     bytecart.sendto:
         default: true
     bytecart.bcupdater:
-        default: false**
+        default: false
