@@ -9,7 +9,7 @@ If you have only one region, then the recycling ring is ring #0 (with address 1.
 
 A good practice is to put this ring #0 on the edge of your network, attached to only one router. If you need to extend your networks to other regions, you can easily convert this ring to an interlink ring (see below).
 
-To put in place a recycling ring, you have nothing to do. Having used **bcupdater region [region_number]** command, the ring 0 is the point from where the updater cart has started.
+To put in place a recycling ring, you have nothing to do. Having used **bcupdater region [region_number]** command, **the ring 0 is the point from where the updater cart has started**.
 
 If you need to move ring 0 in the same region, make old ring 0 a classic ring (joining input and output is a solution, don't make the loop to small), erase address on the 4th line of BC8010 sign under it, and run **bcupdater region [region_number]** from the new ring 0 (check that address on BC8010 sign is blank before running the command). Wait a moment for the updater cart to update all routes.
 
