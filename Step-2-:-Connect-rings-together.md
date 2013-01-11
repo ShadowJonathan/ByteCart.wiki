@@ -28,4 +28,4 @@ There is room left for a 4th ring to be plugged in the router. Why don't we use 
 
 In this tutorial we saw how to build a network with 60 stations (in this case, only 45) using 1 central router. We saw that the router and rings can be configured automatically with **bcupdater** command.
 
-In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize) we will generalize the concept to build a decentralized network with up to 795 stations.
+In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize) we will generalize the concept to expand the network with up to 795 stations.
