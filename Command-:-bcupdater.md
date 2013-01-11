@@ -2,9 +2,9 @@
 
 # Synopsis
 
-`bcupdater [region|local|reset_region|reset_local] [n]` : creates an updater for region 'n'.
+**`bcupdater [region|local|reset_region|reset_local] [n]`** : creates an updater for region 'n'.
 
-`bcupdater [backbone|reset_backbone]` : creates an updater for the backbone.
+**`bcupdater [backbone|reset_backbone]`** : creates an updater for the backbone.
 
 # Description
 
