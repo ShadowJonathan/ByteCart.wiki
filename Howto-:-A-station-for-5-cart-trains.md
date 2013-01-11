@@ -1,4 +1,14 @@
+In this howto, we will see how to build a station to manage trains up to 5 carts.
+
+This station can receive trains with up to 5 carts, and make it start with a button.
+
+This station can obviously receive standalone carts.
+
+This howto is divided in 2 parts. First we will build the access to the station, then we will build the station itself with its platform.
+
 ![General view](http://imageshack.us/a/img819/3282/20130111112437bis.png)
+
+### Access
 
 ![Step 1](http://imageshack.us/a/img812/1949/20130111114911.png)
 
@@ -20,7 +30,7 @@
 
 ![Step 10](http://imageshack.us/a/img839/3355/20130111113511.png)
 
-**Station
+###Station
 
 ![Step 11](http://imageshack.us/a/img831/1986/20130111113048.png)
 
