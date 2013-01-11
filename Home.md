@@ -74,9 +74,6 @@ This howto is a step-by-step guide to build a router:
 This howto will tell you how to fill the chests above the routers if you don't use bcupdater:
 [Fill manually the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-manually-a-routing-table)
 
-This howto will teach you how to build a backbone network:
-[Joining two or more regionsusing a backbone](https://github.com/catageek/ByteCart/wiki/Howto-:-Joining-two-or-more-regions-using-a-backbone)
-
 # Signs
 See a page giving full details about signs available in ByteCart:
 [Signs](https://github.com/catageek/ByteCart/wiki/Signs)
