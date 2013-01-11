@@ -32,7 +32,7 @@ When building an additional router to a network, we add the possibility to plug 
 
 A network with a dozen of rings (a line on the picture represents a 2-way track) could look like this:
 
-![network](http://img839.imageshack.us/img839/1263/networkstep4.png)
+![network](http://img823.imageshack.us/img823/1263/networkstep4.png)
 
 We will now focus on routers and enumerate their properties and constraints:
 * each router can attach up to 4 rings
