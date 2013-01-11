@@ -28,7 +28,7 @@ Here is the dump of the permission file.
             bytecart.BC7003: true
             bytecart.BC7010: true
             bytecart.BC7011: false
-            bytecart.BC8010: true
+            bytecart.BC8010: false
             bytecart.BC8020: false
             bytecart.BC9000: true
             bytecart.BC9001: true
@@ -45,7 +45,7 @@ Here is the dump of the permission file.
             bytecart.BC7003: true
             bytecart.BC7010: true
             bytecart.BC7011: false
-            bytecart.BC8010: true
+            bytecart.BC8010: false
             bytecart.BC8020: false
             bytecart.BC9000: true
             bytecart.BC9001: true
