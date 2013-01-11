@@ -3,7 +3,7 @@
 # config file for ByteCart bukkit plugin.
 test
 
-`` # set true if you want a lot debug messages on the console
+` # set true if you want a lot debug messages on the console`
 debug: false
 
 # material id to use when the plugin needs to write
