@@ -20,6 +20,18 @@ To use this command, go to a possible launching spot, type the command and right
 
 If you did not launch the updater from the correct launching spot, you must perform a full reset (see below) before retrying.
 
+# Completion
+
+An updater has completed its configuration if it has run through all the entries of all routers, and through all entire rings. Additional travels may be required, sometimes doing until 3 times the same travel. Unless you know what you are doing, keep updater running until timeout.
+
+The network is not usable until initial configuration is done.
+
+After initial configuration, it is safe to launch updaters if an update was done: updaters respect existing configuration if it is consistent. 
+
+# Interruption
+
+Interruptions are transparent for updaters. You may even delete a running updater and launch a new one (from launching spot) to do the job. It will keep work done and reinitialize unfinished jobs, at the cost of spent time to reanalyze the situation.
+
 # Reset updaters
 
 Updaters prefixed with reset will cancel all configuration done in the considered perimeter:
