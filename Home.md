@@ -57,6 +57,9 @@ Check the [command page](https://github.com/catageek/ByteCart/wiki/Commands).
 # Permissions
 [See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
 
+# Configuration
+[See configuration file dump](https://github.com/catageek/ByteCart/wiki/Configuration)
+
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
