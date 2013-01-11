@@ -18,7 +18,7 @@ To use this command, go to a possible launching spot, type the command and right
 
 'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters).
 
-If you did not launch the updater from the correct launching spot, you must perform a full reset (see below)
+If you did not launch the updater from the correct launching spot, you must perform a full reset (see below) before retrying.
 
 # Reset updaters
 
