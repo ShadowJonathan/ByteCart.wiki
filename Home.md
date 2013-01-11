@@ -51,6 +51,9 @@ This step-by-step tutorial will guide you through the creation of your first Byt
 
 [Step 3 : Decentralize](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize)
 
+# Permissions
+[See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
+
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
