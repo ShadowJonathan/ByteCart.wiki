@@ -1,6 +1,8 @@
-The recycling ring must be situated in a specific location in the network topology called ring 0, or region 0 if there is a backbone network.
+The recycling ring(s) must be situated in a specific location in the network topology called ring 0, or region 0 if there is a backbone network.
 
-A typycal layout is the one figured on this picture.
+The recycling ring must be at a unique level in the network. It is at upper level of routing algorithm, i.e. at backbone level if there is a backbone network, otherwise at region level. You can't have some recycling rings in regions if you have a backbone.
+
+A typycal layout or ring (or region) 0 is the one figured on this picture.
 
 ![recycling ring](http://img580.imageshack.us/img580/6765/20130111203730.png)
 
