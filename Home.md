@@ -51,6 +51,9 @@ This step-by-step tutorial will guide you through the creation of your first Byt
 
 [Step 3 : Expand your network](https://github.com/catageek/ByteCart/wiki/Step-3-:-Expand-you-network)
 
+# Commands
+Check the [command page](https://github.com/catageek/ByteCart/wiki/Commands).
+
 # Permissions
 [See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
 
