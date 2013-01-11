@@ -8,6 +8,8 @@ Use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-route
 
 Build 2 rings like at previous step around the router and plug the 3 rings in the router. Do not care of address on the 4th line of signs, and leave it empty. Leave a side of the router free.
 
+![step 2](http://img823.imageshack.us/img823/6426/20130111200807.png)
+
 ## Configuration
 
 Put an empty storage cart at the free entry of the router and type command **/bcupdater region 1**, then right-click the cart. Lauch the cart in the router and wait until all rings have been crossed by the cart. The router is now configured. You can delete the cart or let it run : it will eventually come back to the router and go out by the free side after a timeout.
