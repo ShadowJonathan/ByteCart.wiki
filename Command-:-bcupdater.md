@@ -1,3 +1,5 @@
+#usage
+
 # Synopsis
 
 `bcupdater [region|local|reset_region|reset_local] [n]` : creates an updater for region 'n'.
