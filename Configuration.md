@@ -1,7 +1,7 @@
 # config
 
 # config file for ByteCart bukkit plugin.
-
+test
 `
 # set true if you want a lot debug messages on the console
 debug: false
