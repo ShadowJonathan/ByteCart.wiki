@@ -24,6 +24,8 @@ If you want use station 1 in an ExtRing, then you must configure it manually. **
 Remember that a ring (including ExtRings) can not contain more than 15 stations (plus the unavailable station 0). ExtRing count for their respective amount of stations, even if there is no station built. If you map your ring with a 8-station, a 4-station, a 2-station ExtRings and a standalone station (8+4+2+1=15), the ring is full and stations can't be added.
 
 ### Example
+Here is how a ring could look when you use extended rings. **bcupdater** command will attribute station and subnet numbers, so you don't have to manage them.
+
 ![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
 
 ### Best practice
