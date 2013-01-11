@@ -49,7 +49,7 @@ This step-by-step tutorial will guide you through the creation of your first Byt
 
 [Step 2 : Connect rings together](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together)
 
-[Step 3 : Decentralize](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize)
+[Step 3 : Expand your network](https://github.com/catageek/ByteCart/wiki/Step-3-:-Decentralize)
 
 # Permissions
 [See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
