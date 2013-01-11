@@ -1,6 +1,4 @@
-ByteCart uses PermissionsEx authorization model to manage access to signs and commands.
-
-Here is the dump of the permission file.
+Here is the dump of the configuration file.
 
     # config file for ByteCart bukkit plugin.
     # set true if you want a lot debug messages on the console
