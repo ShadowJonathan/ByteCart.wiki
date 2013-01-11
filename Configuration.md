@@ -2,7 +2,8 @@
 
 # config file for ByteCart bukkit plugin.
 test
-`
+
+` 
 # set true if you want a lot debug messages on the console
 debug: false
 
@@ -71,4 +72,4 @@ Info.BC8010_track: Vous entrez sur la voie
 
 #You have arrived at
 Info.Destination: Vous etes arrive a
-`
+ `
