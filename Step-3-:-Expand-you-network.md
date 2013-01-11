@@ -12,7 +12,7 @@ First check that "updaters" cart are destroyed or stopped. Let's build a new rou
 
 We must (re)configure the 2 routers to tell to each other about the new network(s) reachable.
 
-From the ring 0 (previously identified as the free side of the fist router), run **/bcupdater region 1** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. Repeat with **/bcupdater local 1** (for this command, you can start from inside the new ring, not necessarily ring 0). It's done.
+From the ring 0 (the free side of the new router), run **/bcupdater region 1** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. Repeat with **/bcupdater local 1** (for this command, you can start from inside the new ring, not necessarily ring 0). It's done.
 
 ## Test
 
