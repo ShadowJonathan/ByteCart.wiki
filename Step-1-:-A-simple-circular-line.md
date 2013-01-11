@@ -2,6 +2,8 @@ Let's begin with the most simple system Bytecart can manage.
 
 Build a loop with rails, and put several [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) around it. For the purpose of this tutorial, I built a circle but you can shape it as you want. On the picture below, signs are under wood blocks to see their location.
 
+Since this network is too simple to use the autoconfiguration command, we will put address manually, but this is the last time we do it.
+
 On one of the BC9001 signs, fill the 2nd line with [BC9001] and the 4th line with the following data : 1.1.1
 
 Repeat on the second one (the order is not meaningful) with data : 1.1.2
