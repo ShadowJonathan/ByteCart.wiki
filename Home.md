@@ -62,9 +62,6 @@ Here are a few definitions you should know before creating a network.
 
 # Howto's
 
-This howto will guide you through the creation of a network:
-[Design your network](https://github.com/catageek/ByteCart/wiki/Howto-:-Design-your-network)
-
 This howto will guide you to build a 5-cart train station:
 [Build a 5-cart train station](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains)
 
