@@ -1,7 +1,8 @@
 # Synopsis
 
 `bcupdater [region|local|reset_region|reset_local] [n]` : creates an updater for region 'n'.
-`bcupdater [backbone|reset_backbone] : creates an updater for the backbone.
+
+`bcupdater [backbone|reset_backbone]` : creates an updater for the backbone.
 
 # Description
 
@@ -17,3 +18,18 @@ To use this command, go to a possible launching spot, type the command and right
 
 'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters).
 
+If you did not launch the updater from the correct launching spot, you must perform a full reset (see below)
+
+# Reset updaters
+
+Updaters prefixed with reset will cancel all configuration done in the considered perimeter:
+
+* Region reset updaters will erase address on BC8010 signs, and all routes of the region (except route to ring 0).
+* Local reset updaters will erase address on BC9XXXX signs. 
+* Backbone reset updaters will erase all routes of the backbone (except route to region 0)
+
+# Full reset
+Since route to ring or region 0 is never erased, to fully reset a network you must manually clear all the chests above the routers. A full reset is necessary if you did not respect the launching spots.
+
+# Timeout
+All updaters have a timeout of 1 hour.
