@@ -52,7 +52,7 @@ Here is the dump of the configuration file.
     Info.SetAddress2: Ne touchez pas a votre inventaire
                   Prenez un cart et bonne route !
 
-    # Left-click on a storage cart
+    # Right-click on a storage cart
     Info.RightClickCart: Clic droit sur un storage cart pour le selectionner
 
     #Updater
