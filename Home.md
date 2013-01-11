@@ -68,8 +68,8 @@ This howto will guide you to build a 5-cart train station:
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
 
-This howto will tell you how to fill the chests above the routers:
-[Fill the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-a-routing-table)
+This howto will tell you how to fill the chests above the routers if you don't use bcupdater:
+[Fill manually the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-manually-a-routing-table)
 
 This howto will teach you how to build a backbone network:
 [Joining two or more regionsusing a backbone](https://github.com/catageek/ByteCart/wiki/Howto-:-Joining-two-or-more-regions-using-a-backbone)
