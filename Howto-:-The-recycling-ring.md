@@ -1,4 +1,8 @@
-The recycling ring must be situated in a specific location in the network topology.
+The recycling ring must be situated in a specific location in the network topology called ring 0, or region 0 if there is a backbone network.
+
+A typycal layout is the one figured on this picture.
+
+![recycling ring](http://img580.imageshack.us/img580/6765/20130111203730.png)
 
 ### The most frequent case : 1 region, 1 recycling ring
 If you have only one region, then the recycling ring is ring #0 (with address 1.0.0 in region 1 for example). Router output to ring 0 is used only as a recycling ring where misaddressed carts will land. You must dedicate this output to this purpose, and build something to manage those carts. The most simple method is to destroy carts. The router input from ring 0 is used as starting point for updater carts.
