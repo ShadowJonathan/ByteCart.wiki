@@ -1,5 +1,7 @@
 #usage
 
+This command is used by administrators to configure the network.
+
 # Synopsis
 
 **`bcupdater [region|local|reset_region|reset_local] [n]`** : creates an updater for region 'n'.
