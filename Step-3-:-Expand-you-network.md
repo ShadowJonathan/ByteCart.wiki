@@ -22,13 +22,13 @@ Pick up an a destination address on BC9001 sign and test with a storage cart and
 
 ## Lesson
 
-Each time we want to add a new ring to an existing network we must:
+Each time we want to add a new ring with up to 15 stations to an existing network we must:
 * stop or destroy updaters cart
 * build a router (if needed) and attach it to an existing ring 
 * build and attach some new rings to the new router
 * configure all with **bcupdater**
 
-When building an additional router to a network, we add the possibility to plug up to 3 new rings in it. We can expand the network by adding routers at the edge of the network, building 3 rings on each of it,  then building 3 routers and 9 rings, etc.
+When building an additional router to a network, we add the possibility to plug up to 3 new rings in it (up to 45 stations). We can expand the network by adding routers at the edge of the network, building 3 rings on each of it,  then building 3 routers and 9 rings, etc.
 
 A network with a dozen of rings (a line on the picture represents a 2-way track) could look like this:
 
@@ -47,8 +47,8 @@ Routers create connectivity between rings, so you must multiply routers to impro
 
 A little word about the **bcupdater** command: this command sets a cart as an _Updater_. An Updater is a special cart that configures permanently a region. It is safe to make it start from ring 0 and let it run until timeout. You can have as many updaters as you want in your network (at the price of small memory usage), but only one in each category (region 1, local 1, region 2, etc.). Updaters loose their property at restart of the server, or after a timeout of 1 hour.
 
-A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
+A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0, the spot from where updaters carts are launched. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
 
-In this tutorial we learn how to link up to 53 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
+In this tutorial we learn how to have up to 795 stations connected by linking together up to 53 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
 
 In the next tutorial we will see how to connect several regions together.
