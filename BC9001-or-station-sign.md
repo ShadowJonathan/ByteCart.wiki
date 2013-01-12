@@ -73,6 +73,6 @@ View from oppsite side. From right to left:"red light" and "direction" output le
 
 ![BC9001 view](http://imageshack.us/a/img827/5222/20121201141011.png)
 
-A general view of a 5-cart train station (tutorial [here](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains)).
+A general view of a 5-cart train station (tutorial [here](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains)). you can see the long redstone wire going to a BC7002 sign upstream.
 
 ![Train station](http://imageshack.us/a/img819/3282/20130111112437bis.png)
