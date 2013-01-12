@@ -2,7 +2,7 @@
 An extended ring, or ExtRing, is an extension of a [ring](https://github.com/catageek/ByteCart/wiki/Rings) leading to a group of [stations](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign). It allows an economy of time and material to build the railroad, since the main ring can be optimized to go straight from one router to another, leaving extended rings to manage local distribution.
 
 ### Definition
-An ExtRing is a subset of a ring. An ExtRing can hold from 2 to 15 stations. Traffic on an ExtRing is limited to traffic coming from or going to the stations in the ExtRing. A cart crossing a ring from a router to another router will not enter an ExtRing.
+An ExtRing is a subset of a ring or another ExtRing. An ExtRing can hold from 2 to 15 stations (taken from its parent ring or ExtRing). Traffic on an ExtRing is limited to traffic coming from or going to the stations in the ExtRing. A cart crossing a ring from a router to another router will not enter an ExtRing.
 
 ExtRings are rings that must be plugged in the main ring or in another ExtRing. 
 
