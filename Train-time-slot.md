@@ -7,3 +7,5 @@ If a wagon is accidentaly delayed, it is no more in betweentimes and the train m
 The train time slot is 14 server ticks, about 0.7 sec (5,60 m at a speed of 8 m/s).
 
 Be careful : a train or a cart can "catch" another train or cart if moving too close, leaving some possibility of "cart hijacking" in the network.
+
+A station like the [5-cart train station](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains) can be used to prepare a train before start, or receiving a train.
