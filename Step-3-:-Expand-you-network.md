@@ -4,7 +4,7 @@ Routers have visibility on the topology of the network, so they can "see" networ
 
 ## Build
 
-First check that "updaters" cart are destroyed or stopped. Let's build a new router in the East of the Easterly ring and plug it. Build a new ring in the east of the new router and plug it in the new router. On each sign, leave 4th line blank.
+First check that "updaters" cart are destroyed or stopped. Let's build a new router in the West of the Westerly ring and plug it to the ring. Build some rings around the new router. On each sign, leave 4th line blank.
 
 ![step 3](http://imageshack.us/a/img405/5303/20130112104655.png)
 
@@ -12,7 +12,7 @@ First check that "updaters" cart are destroyed or stopped. Let's build a new rou
 
 We must (re)configure the 2 routers to tell to each other about the new network(s) reachable.
 
-From the ring 0 (the free side of the new router), run **/bcupdater region 1** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. Repeat with **/bcupdater local 1** (for this command, you can start from inside the new ring, not necessarily ring 0). It's done.
+From the ring 0 (the free side of the first router), run **/bcupdater region 1** and right-click on a cart and launch it in the network. Wait until all rings have been crossed by the cart. Repeat with **/bcupdater local 1** (for this command, you can start from inside the new ring, not necessarily ring 0). It's done.
 
 ## Test
 
