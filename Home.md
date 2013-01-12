@@ -68,6 +68,7 @@ Here are a few definitions you should know before creating a network.
 * [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
 * [Extended rings](https://github.com/catageek/ByteCart/wiki/Extended-rings)
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
+* [TTL](https://github.com/catageek/ByteCart/wiki/TTL)
 
 # Howto's
 
