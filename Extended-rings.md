@@ -6,7 +6,7 @@ An ExtRing is a subset of a ring or another ExtRing. An ExtRing can hold from 2 
 
 ExtRings are rings that must be plugged in the main ring or in another ExtRing. 
 
-You must use signs to plug an ExtRing in the main ring or in another ExtRings:
+You must use signs to plug an ExtRing in the main ring or in another ExtRing:
 
 * [BC9002](https://github.com/catageek/ByteCart/wiki/BC9002) creates a 2-station ExtRing
 * [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) creates a 4-station ExtRing
