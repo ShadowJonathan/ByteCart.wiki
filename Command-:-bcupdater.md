@@ -38,7 +38,7 @@ Interruptions are transparent for updaters. You may even delete a running update
 
 # Reset updaters
 
-Updaters prefixed with reset will cancel all configuration done in the considered perimeter:
+Updaters with type prefixed with reset will cancel all configuration done in the considered perimeter:
 
 * Region reset updaters will erase address on BC8010 signs, and all routes of the region (except route to ring 0).
 * Local reset updaters will erase address on BC9XXXX signs. 
