@@ -12,7 +12,7 @@ Build 2 rings like at previous step around the router and plug the 3 rings in th
 
 ## Configuration
 
-Put an empty storage cart at the free entry of the router and type command **/bcupdater region 1**, then right-click the cart. Lauch the cart in the router and wait until all rings have been crossed by the cart. The router is now configured. You can delete the cart or let it run : it will eventually come back to the router and go out by the free side after a timeout.
+Put an empty storage cart at the free entry of the router and type command **/bcupdater region 1**, then right-click the cart. Lauch the cart in the router and wait until all rings have been crossed by the cart. The router is now configured. You can delete the cart or let it run : it will eventually come back to the router and go out by the free side after a 1h timeout.
 
 From the same position as earlier, put an empty storage cart and type command **/bcupdater local 1**. Right-click the cart and launch it. After all rings have been crossed, stations are configured: You can check that all BC9001 signs were updated with an address. You can destroy it or let it run until timeout is reached.
 
