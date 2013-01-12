@@ -28,6 +28,9 @@ If you did not launch the updater from the correct launching spot, you must perf
 
 An updater has completed its configuration if it has run through all the entries of all routers, and through all entire rings. Additional travels may be required, sometimes doing until 3 times the same travel. Unless you know what you are doing, keep updater running until timeout.
 
+* Local and region updaters go in all rings of the region they are attached to.
+* Backbone updaters go in all backbone link of the backbone network.
+
 The network is generally not usable until initial configuration is done.
 
 After initial configuration, it is safe to launch updaters if an update was done: updaters respect existing configuration if it is consistent. 
