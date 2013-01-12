@@ -16,6 +16,10 @@ To use this command, go to a possible launching spot, type the command and right
 
 # Launching spot
 
+**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the backbone).
+
+Subsequently, later updaters must follow these requirements:
+
 * Local updaters may be launched from anywhere in the region considered, or from anywhere in the backbone.
 * Region updaters must be launched from outside the region.
 * Backbone updaters must be launched from outside the backbone.
@@ -37,7 +41,7 @@ After initial configuration, it is safe to launch updaters if an update was done
 
 # Interruption
 
-Interruptions are transparent for updaters. You may even delete a running updater and launch a new one (from launching spot) to do the job. It will keep work done and reinitialize unfinished jobs, at the cost of spent time to reanalyze the situation.
+Interruptions are transparent for updaters. You may even delete a running updater and launch a new one (from launching spot) to do the job. It will keep work done and reinitialize unfinished jobs, at the cost of time spent to reanalyze the situation.
 
 # Reset updaters
 
