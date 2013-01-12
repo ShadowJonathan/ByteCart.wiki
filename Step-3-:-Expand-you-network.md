@@ -34,12 +34,11 @@ A network with a dozen of rings (a line on the picture represents a 2-way track,
 
 ![network](http://img823.imageshack.us/img823/1263/networkstep4.png)
 
-It is important to understand that you can build and plug a router safely on an existing ring : It will not break anything. There are constraints on the creation of rings.
+It is important to understand that you can build and plug a router safely on an existing ring : It will not break anything. There are constraints on the creation of rings:
 
-We will now focus on routers and enumerate their properties and constraints:
 * each router can attach up to 4 rings
 * each ring of the network must be attached to one or more routers
-* there is a maximum of 53 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. You can't have more than 53 rings.
+* there is a maximum of 53 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. **You can't have more than 53 rings**.
 
 From this we learn that we are not limited in quantity for routers, but we are limited to 53 rings, meaning that the last station address we can use is 1.53.15 (giving 795 possible stations).
 
