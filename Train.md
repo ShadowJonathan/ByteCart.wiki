@@ -17,6 +17,8 @@ The destination address must be contained in the first cart, with 32 added to th
 ###Train features
 ByteCart signs have full compatibility with trains:
 
+* BC7001 sign does not stop wagons of a train if the head has not been stopped.
+
 * BC7011 update only the address of the first cart, leaving other unchanged.
 
 * BC8010, BC8011 and the BC90XX serie are compatible with trains.
