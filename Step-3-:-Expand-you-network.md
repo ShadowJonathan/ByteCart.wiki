@@ -30,7 +30,7 @@ Each time we want to add a new ring with up to 15 stations to an existing networ
 
 When building an additional router to a network, we add the possibility to plug up to 3 new rings in it (up to 45 stations). We can expand the network by adding routers at the edge of the network, building 3 rings on each of it,  then building 3 routers and 9 rings, etc.
 
-A network with a dozen of rings (a line on the picture represents a 2-way track) could look like this:
+A network with a dozen of rings (a line on the picture represents a 2-way track, a blue square is a router) could look like this:
 
 ![network](http://img823.imageshack.us/img823/1263/networkstep4.png)
 
