@@ -15,9 +15,13 @@ To put in place a recycling ring, you have nothing to do. Having used **bcupdate
 
 If you need to move ring 0 in the same region:
 
+_in old ring 0:_
+
 * make old ring 0 a classic ring (joining input and output is a solution, don't make the loop to small)
 * erase address on the 4th line of BC8010 sign under it
 * clear the first slot of the chest above the router
+
+_in the new ring 0:_
 * run **bcupdater region [region_number]** from the new ring 0 (check that address on BC8010 sign is blank before running the command). Wait a moment for the updater cart to update all routes.
 
 ### The complex case : 1 region, several recycling rings
