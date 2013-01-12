@@ -25,7 +25,7 @@ A ring has two functions:
 
 * All 15 stations of a ring and its extended rings must have an [address](https://github.com/catageek/ByteCart/wiki/Address) in the subnet of the ring and be physically attached to the ring or its extended rings.
 
-* All external traffic to or from another ring or region must pass through a router plugged in the ring.
+* From inside a ring, all traffic to or from another ring or region must pass through a router plugged in the ring.
 
 ###Extended ring
 
