@@ -13,6 +13,8 @@ You must use signs to plug an ExtRing in the main ring or in another ExtRing:
 * [BC9008](https://github.com/catageek/ByteCart/wiki/BC9008) creates a 8-station ExtRing
 * [BC90016](https://github.com/catageek/ByteCart/wiki/BC9016) allows the deviation of the traffic of the whole ring.
 
+Of course, [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) sign can be used with each of these signs to provide anticollision feature.
+
 In our exemple, to create a 4-station ExtRing, we would put a BC9004 under the intersection.
 
 You can nest an ExtRing in another ExtRing providing that the nested ExtRing is smaller than the parent ExtRing. For example, you can plug a 2-station ExtRing in a 4-station ExtRing, but the inverse is not true. Nesting ExtRings does not add stations : A 2-station ExtRing nested in a 4-station ExtRing gives 4 stations, with 2 stations in the 2-station nested ExtRing and 2 stations in the 4-station ExtRing.
