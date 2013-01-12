@@ -12,7 +12,7 @@ BC7001 chains may be used to stop the train when needed, for example before ente
 
 The destination address must be contained in the first cart, with 32 added to the station number. You can use the commands **[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego)** or **[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto)** with the option "train" following the address to do this automatically.
 
-**For example, for a train going to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart, or type _/sendto 1.10.14 train_ (or _/mego_ for a player).**
+**For example, for a train going to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart, or type _sendto 1.10.14 train_ (or _mego_ for a player).**
 
 ###Train features
 ByteCart signs have full compatibility with trains:
