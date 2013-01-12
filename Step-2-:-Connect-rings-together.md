@@ -8,7 +8,7 @@ Use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-route
 
 Build 2 rings like at previous step around the router and plug the 3 rings in the router. Do not care of address on the 4th line of signs, and leave it empty. Leave a side of the router free.
 
-![step 2](http://img651.imageshack.us/img651/6426/20130111200807.png)
+![step 2](http://imageshack.us/a/img580/983/20130112104058.png)
 
 ## Configuration
 
