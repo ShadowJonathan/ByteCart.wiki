@@ -6,6 +6,20 @@ This sign is placed under the rail and reads the destination of all carts passin
 
 If the first cart is the head of a train, all subsequent carts passing above BC9001 before the _[train time slot](https://github.com/catageek/ByteCart/wiki/Train-time-slot)_ timer expiry will follow the head of the train without address evaluation: the "station" lever will be maintained in its position. Each cart of the train will reset the _train time frame_ timer. After expiry of the _train time slot_ timer, BC9001 will operate normally and evaluate destination address of carts to come.
 
+### Input and output
+
+**_Outputs_**
+
+* Direction lever (mandatory)
+* Section occupancy, or "red light" (optional)
+
+**_Inputs_**
+
+**All inputs are optional.**
+
+* counter from BC7002 (cart detector)
+* busy line, or "occupied" signal
+
 ### Anti-collision feature
 Associated with a [BC7002](https://github.com/catageek/ByteCart/wiki/BC7002) sign, BC9001 can optionnaly deliver a "red light" signal when a portion of track between it and the BC7002 is not free of cart. The "red light" signal will be powered if there is at least one cart on the portion of track between the BC7002 and the BC9001, and unpowered a short while after the last cart hast left the portion of track. The signal can be used to prevent carts leaving the station to enter the network in unsafe way. In other words, it can detect a free space slot in the circulation flow where a limited number of carts can be inserted. The further the BC7002 is upstream from BC9001, the larger the free space slot is, allowing more carts to be inserted.
 
@@ -17,7 +31,7 @@ BC9001 can take a optional "busy" signal as input. When "busy" signal is up, BC9
 "Busy" station may be used to avoid crowded stations, but be aware that carts prevented from entering the station will not stay in the network for an infinite time and will go to garbage collector after [TTL](https://github.com/catageek/ByteCart/wiki/TTL) expiry, so don't abuse of "busy" signal or you will loose material.
 
 ### Usage
-BC9001 sign must be placed under a rail. At least a lever should be present on the left or on the right of the sign to command an intersection. A button can replace the lever if you don't plan to use trains.
+BC9001 sign must be placed under a rail. At least a lever should be present on the left or on the right of the sign to command an intersection.
 
 Optionnally a BC7002 can be placed upstream on the main track, with output connected on redstone dust on the left or the right block next to the sign, opposite to the "direction" lever. **Due to a bug you must use at least a 1-tick repeater to repeat the signal from BC7002**. "Red light" signal is available on a lever placed 2 blocks behind the sign.
 
@@ -58,3 +72,7 @@ Here a view of all input and output. "direction" lever is on the other side:
 View from oppsite side. From right to left:"red light" and "direction" output levers are visible, BC7001 sign is partially visible with BC7002 at a short distance:
 
 ![BC9001 view](http://imageshack.us/a/img827/5222/20121201141011.png)
+
+A general view of a 5-cart train station (tutorial [here](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains)).
+
+![Train station](http://imageshack.us/a/img819/3282/20130111112437bis.png)
