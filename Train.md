@@ -6,7 +6,7 @@ Note : there is no physical link between carts in a train like in plugin TrainCa
 Maximum interval between 2 carts of the same train is called [train time slot](https://github.com/catageek/ByteCart/wiki/Train-time-slot).
 
 ###Building a train
-As it is not easy to place several carts on a track and to make to start in the same direction, ByteCart provides a sign [BC7001](https://github.com/catageek/ByteCart/wiki/BC7001) to help you to build and start a train. Use a chained line of BC7001 start/stop sign, place the carts on it while in "stop" position.
+As it is not easy to place several carts on a track and to make to start in the same direction, ByteCart provides a sign [BC7001](https://github.com/catageek/ByteCart/wiki/BC7001) to help you to build and start a train. Use a chained line of BC7001 start/stop sign, place the carts on it while in "stop" position. The [5-cart train station](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains) is a good illustration of how to use the BC7001 sign.
 
 BC7001 chains may be used to stop the train when needed, for example before entering the network, while waiting the extinction of the "red light" signal given by [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
 
