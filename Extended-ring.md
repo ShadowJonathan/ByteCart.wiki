@@ -6,9 +6,9 @@ Consider the construction below:
 
 ![Extended ring](http://imageshack.us/a/img7/5397/20121028151032.png)
 
-On the right we have one of our classic ring.
+On the right we have one of our classic ring, that we will call now the main ring.
 
-On the left we have a new ring with 4 stations, and no router between the two rings.
+On the left we have a new ring with 4 stations, and no router between the two rings. this is the extended ring.
 
 On the junction, the light wood block indicates the location of a [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) sign. The dark wood block (on  the left ring) indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign. Please note the position of the rails when levers are off.
 
@@ -19,6 +19,8 @@ Main ring and Extended ring(s) follow the same constraints: they may hold **toge
 Moreover, extended ring must follow the constraint of subnetting: station address must be consecutive (1.1.1, 1.1.2 and 1.1.3) and must be aligned with the number of stations the extended ring can hold. For example, a BC9004 defines a 4-station extended ring that can hold stations in the range **0**-3, **4**-7, **8**-11 or **12**-15 (0, 4, 8 and 12 are multiples of 4). Please note that the range 0-3 is in fact 1-3 since there is no station "0".
 
 In this example, the BC9004, if it was given the address 1.1. **4**, defines the extended ring **4**-7, which in fact hold stations 1.1.4, 1.1.5, 1.1.6 and 1.1.7.
+
+[bcupdater command](https://github.com/catageek/ByteCart/wiki/Command-:-bcupdater) manages all this so you don't have to care about which stations go where, but you should know the constraints when building ExtRings.
 
 Extended rings are used to attach a small set of stations to a near network.
 
