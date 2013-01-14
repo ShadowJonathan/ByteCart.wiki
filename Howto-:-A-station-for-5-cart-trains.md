@@ -19,11 +19,13 @@ This howto is divided in 2 parts. First we will build the access to the station,
 ![Step 4](http://imageshack.us/a/img820/4353/20130111114454.png)
 
 ![Step 5](http://imageshack.us/a/img255/7384/20130111114358.png)
+
 *EDIT*:please read "a line AND a torch"
 
 ![Step 6](http://imageshack.us/a/img651/649/20130111114147.png)
 
 ![Step 7](http://imageshack.us/a/img545/5052/20130111114027.png)
+
 *EDIT*:This value of 40 blocks is empirical. By experience, a distance of 20 blocks is too small since we must have time to make the train leave the station if a cart triggers the detector when cancelling the start is no more possible. Benchmarking would be welcome.
 
 ![Step 8](http://imageshack.us/a/img163/7648/20130111113905.png)
