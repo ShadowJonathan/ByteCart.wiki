@@ -44,6 +44,6 @@ If you have several regions, then you MUST have a backbone. in this case, ALL re
 
 In this situation, you can't have recycling rings in regions: all recycling operations are done in the backbone.
 
-To create one or several rings 0 in the backbone (or several attachments), the operations are similar as above, except you must replace command **bcupdater region** with **bcupdater backbone**, and make the updater cart start from ring(s) 0 in the backbone (i.e. a router with BC8020 sign).
+To create one or several rings 0 in the backbone (or several attachments to one ring 0), the operations are similar as above, except you must replace command **bcupdater region** with **bcupdater backbone**, and make the updater cart start from ring(s) 0 in the backbone (i.e. a router with BC8020 sign).
 
 Note that you must **first configure all regions** with their rings 0, and only **after configure your backbone** with the real ring(s) 0 at backbone level.
