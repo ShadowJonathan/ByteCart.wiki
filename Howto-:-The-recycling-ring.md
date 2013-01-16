@@ -6,6 +6,8 @@ A typycal layout or ring (or region) 0 is the one figured on this picture.
 
 ![recycling ring](http://img580.imageshack.us/img580/6765/20130111203730.png)
 
+**Tip**: Build a backbone router (or leave enough space to do it later) between the region router and your garbage collection installations, or you will have to move them to leave the space for a future backbone router.
+
 ### The most frequent case : 1 region, 1 recycling ring
 If you have only one region, then the recycling ring is ring #0 (with address 1.0.0 in region 1 for example). Router output to ring 0 is used only as a recycling ring where misaddressed carts will land. You must dedicate this output to this purpose, and build something to manage those carts. The most simple method is to destroy carts. The router input from ring 0 is used as starting point for updater carts.
 
