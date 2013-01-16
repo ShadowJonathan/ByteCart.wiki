@@ -11,7 +11,9 @@ A typycal layout or ring (or region) 0 is the one figured on this picture.
 ### The most frequent case : 1 region, 1 recycling ring
 If you have only one region, then the recycling ring is ring #0 (with address 1.0.0 in region 1 for example). Router output to ring 0 is used only as a recycling ring where misaddressed carts will land. You must dedicate this output to this purpose, and build something to manage those carts. The most simple method is to destroy carts. The router input from ring 0 is used as starting point for updater carts.
 
-A good practice is to put this ring #0 on the edge of your network, attached to only one router. If you need to extend your networks to other regions, you can easily convert this ring to an interlink ring (see below).
+A good practice is to put this ring #0 on the edge of your network, attached to only one router. If it is attached to 2 or more routers, then it is like having several rings (see below).
+
+If you need to extend your networks to other regions, you can easily convert this ring to an interlink ring (see below).
 
 To put in place a recycling ring, you have nothing to do. Having used **bcupdater region [region_number]** command, **the ring 0 is the point from where the updater cart has started**.
 
