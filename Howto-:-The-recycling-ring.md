@@ -28,20 +28,22 @@ _in old ring 0:_
 _in the new ring 0:_
 * run **bcupdater region [region_number]** from the new ring 0 (check that address on BC8010 sign is blank before running the command). Wait a moment for the updater cart to update all routes.
 
-### The complex case : 1 region, several recycling rings
+### The complex case : 1 region, several recycling rings or several attachment
 
-You can have several recycling rings if you wish. Each recycling ring will be used by the nearest rings. First set an unique ring 0 (don't prepare other rings 0, all rings except ring 0 must be loops, so future rings 0 must be configured as classic rings) and run **bcupdater region** as usual.
+You can have several recycling rings if you wish, or 1 single ring attached to several routers. Each recycling ring will be used by the nearest rings. First set an unique ring 0 (don't prepare other rings 0, all rings except ring 0 must be loops, so future rings 0 must be configured as classic rings) and run **bcupdater region** as usual.
 
-Once the network is configured, destroy updater cart and erase address on the 4th line of BC8010 sign under a future ring 0. Launch a new **bcupdater region** command from there.
+Once the network is configured, destroy updater cart and erase address on the 4th line of BC8010 sign under the future ring 0. Launch a new **bcupdater region** cart from there into the router.
 
 Repeat operation for each ring 0, don't forget to wait updater cart operation completion and removal before proceeding.
+
+If a ring 0 must be attached to several routers of same region, apply the procedure for each attachment as if it was a distinct ring 0. 
 
 ### The Guru case : several regions
 
 If you have several regions, then you MUST have a backbone. in this case, ALL recycling rings internal to regions MUST be transformed to become an interlink ring attached to the backbone, and you MUST rebuild at least one global recycling ring in virtual region #0 (holding address 0.0.0).
 
-In this situation, you can't have recycling rings in regions: all recycling and updating operations are done in the backbone.
+In this situation, you can't have recycling rings in regions: all recycling operations are done in the backbone.
 
-To create one or several rings 0 in the backbone, the operation are similar as seen above, except you must replace command **bcupdater region** with **bcupdater backbone**, and make the updater cart start from ring(s) 0 in the backbone (i.e. a router with BC8020 sign).
+To create one or several rings 0 in the backbone (or several attachments), the operations are similar as above, except you must replace command **bcupdater region** with **bcupdater backbone**, and make the updater cart start from ring(s) 0 in the backbone (i.e. a router with BC8020 sign).
 
-Note that at first you must configure all regions with their rings 0, and only after configure your backbone with the real ring(s) 0 at backbone level.
+Note that you must **first configure all regions** with their rings 0, and only **after configure your backbone** with the real ring(s) 0 at backbone level.
