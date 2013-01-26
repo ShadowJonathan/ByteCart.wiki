@@ -4,6 +4,12 @@ Here is the dump of the configuration file.
     # set true if you want a lot debug messages on the console
     debug: false
 
+    # set false if you don't want to load chunks automatically around a moving cart
+    loadchunks: true
+
+    # set true if you want use books as destination address storage and more
+    usebooks: true
+
     # material id to use when the plugin needs to write
     # in an inventory for its internal needs
     material.id: 3
