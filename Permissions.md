@@ -10,6 +10,11 @@ Here is the dump of the permission file.
             bytecart.BC7003: true
             bytecart.BC7010: true
             bytecart.BC7011: true
+            bytecart.BC7012: true
+            bytecart.BC7013: true
+            bytecart.BC7014: true
+            bytecart.BC7020: true
+            bytecart.BC7021: true
             bytecart.BC8010: true
             bytecart.BC8020: true
             bytecart.BC9000: true
@@ -28,6 +33,11 @@ Here is the dump of the permission file.
             bytecart.BC7003: true
             bytecart.BC7010: true
             bytecart.BC7011: false
+            bytecart.BC7012: true
+            bytecart.BC7013: true
+            bytecart.BC7014: true
+            bytecart.BC7020: true
+            bytecart.BC7021: true
             bytecart.BC8010: false
             bytecart.BC8020: false
             bytecart.BC9000: true
@@ -45,6 +55,11 @@ Here is the dump of the permission file.
             bytecart.BC7003: true
             bytecart.BC7010: true
             bytecart.BC7011: false
+            bytecart.BC7012: true
+            bytecart.BC7013: true
+            bytecart.BC7014: true
+            bytecart.BC7020: true
+            bytecart.BC7021: true
             bytecart.BC8010: false
             bytecart.BC8020: false
             bytecart.BC9000: true
@@ -63,6 +78,16 @@ Here is the dump of the permission file.
         default: true
     bytecart.BC7011:
         default: false
+    bytecart.BC7012:
+        default: true
+    bytecart.BC7013:
+        default: true
+    bytecart.BC7014:
+        default: true
+    bytecart.BC7020:
+        default: true
+    bytecart.BC7021:
+        default: true
     bytecart.BC8010:
         default: false
     bytecart.BC8020:
