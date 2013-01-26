@@ -12,6 +12,16 @@ These signs are available to users to ease their usage of the network
 
 [BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
 
+[BC7012](https://github.com/catageek/ByteCart/wiki/BC7012) A dynamical destination setter (region part)
+
+[BC7013](https://github.com/catageek/ByteCart/wiki/BC7013) A dynamical destination setter (ring part)
+
+[BC7014](https://github.com/catageek/ByteCart/wiki/BC7014) A dynamical destination setter (station part)
+
+[BC7020](https://github.com/catageek/ByteCart/wiki/BC7020) A train detector
+
+[BC7021](https://github.com/catageek/ByteCart/wiki/BC7021) A train head detector
+
 ***
 **Network signs**
 
