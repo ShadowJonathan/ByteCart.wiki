@@ -71,6 +71,27 @@ Here are a few definitions you should know before creating a network.
 * [Trains](https://github.com/catageek/ByteCart/wiki/Train)
 * [TTL](https://github.com/catageek/ByteCart/wiki/TTL)
 
+# API
+
+ByteCart allow other plugins to hook its code through an event API and change its behaviour or add functionnalities.
+
+ByteCart events are just like Bukkit events and use the same event system. To listen an event, just put your methods in a class implementing Listener and register your Listener in Bukkit like any other Bukkit Listener:
+
+	public final class BCEventListener implements Listener {
+
+	@EventHandler
+	public void onVehiclePreRoute(SignPreRouteEvent event) {
+		your code here...
+	}
+
+To register the listener in your plugin:
+
+	getServer().getPluginManager().registerEvents(BCEventListener, this);
+
+The documentation of the API is [here](http://bytecart.catageek.info/javadocs/).
+
+Please note that all events are synchronous and are executed in the main thread. Plugins must not keep the thread too much time or server lag can occur.
+
 # Howto's
 
 This howto will guide you to build a 5-cart train station:
