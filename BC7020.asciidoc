@@ -1,0 +1,23 @@
+### Abstract
+
+The BC7020 sign is a sign that detects if a train pass on it and powers a lever accordingly.
+
+### Function
+
+This sign is placed under the rail, and can operate on trains passing on it.
+
+If the test is positive, a lever placed on the right or on the left of the sign is powered.
+
+### Usage
+
+BC7020 sign can be used in stations to perform specific operations on trains.
+
+### Syntax
+
+Line #1 : Free
+
+Line #2 : [BC7020]
+
+Line #3 : Free
+
+Line #4 : Free
