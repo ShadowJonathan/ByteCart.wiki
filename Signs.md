@@ -18,6 +18,12 @@ These signs are available to users to ease their usage of the network
 
 [BC7014](https://github.com/catageek/ByteCart/wiki/BC7014) A dynamical destination setter (station part)
 
+[BC7015](https://github.com/catageek/ByteCart/wiki/BC7015) A return address setter
+
+[BC7016](https://github.com/catageek/ByteCart/wiki/BC7016) A return address tester
+
+[BC7017](https://github.com/catageek/ByteCart/wiki/BC7017) Set return address as destination address
+
 [BC7020](https://github.com/catageek/ByteCart/wiki/BC7020) A train detector
 
 [BC7021](https://github.com/catageek/ByteCart/wiki/BC7021) A train head detector
