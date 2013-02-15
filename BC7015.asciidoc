@@ -1,0 +1,20 @@
+### Abstract
+The BC7015 sign is a sign that sets a return address in the inventory of a cart or player, or in a book ticket.
+
+### Function
+This sign is placed under the rail, and can operate on carts passing over it. Content of the inventory is arranged to set the return address in slots #4, #5 and 6, and adds 16 items to slot #2 corresponding to the station field of the destination address.
+
+In case of a book ticket, the parameter net.src.address is created.
+
+### Usage
+BC7015 sign can be used in conjunction with BC7017 sign to make a round trip.
+
+### Syntax
+
+Line #1 : Free
+
+Line #2 : [BC7015]
+
+Line #3 : Free
+
+Line #4 : return address in the form aa.bb.cc
