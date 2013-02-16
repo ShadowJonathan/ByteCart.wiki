@@ -10,6 +10,12 @@ Here is the dump of the configuration file.
     # set true if you want use books as destination address storage and more
     usebooks: true
 
+    # Name to use as author of ticket book
+    author: ByteCart
+
+    # Title of ticket book
+    title: Travel ticket
+
     # material id to use when the plugin needs to write
     # in an inventory for its internal needs
     material.id: 3
