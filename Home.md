@@ -63,6 +63,7 @@ Check the [command page](https://github.com/catageek/ByteCart/wiki/Commands).
 # Definitions
 Here are a few definitions you should know before creating a network.
 * [Address](https://github.com/catageek/ByteCart/wiki/Address)
+* [Tickets](https://github.com/catageek/ByteCart/wiki/Ticket)
 * [Rings](https://github.com/catageek/ByteCart/wiki/Rings)
 * [Subnets](https://github.com/catageek/ByteCart/wiki/Subnets)
 * [Regions](https://github.com/catageek/ByteCart/wiki/Regions)
