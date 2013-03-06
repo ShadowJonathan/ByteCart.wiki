@@ -36,11 +36,17 @@ Address can be represented in 2 forms :
 * in inventories of player or storage cart to be readable by ByteCart devices (see below).
 * in books prepared as tickets
 
-# Setting an address in inventory or in books
+# Setting an address in tickets
 
-ByteCart uses an algorithm that reorganizes inventory to write an address, without giving or removing any items. If conditions are not met to write the address, an error is triggered.
+ByteCart use internal functions to write address in tickets. Parameters are written litteraly in books and are readable by anyone. This is the default system.
 
-In case of books, address are written litteraly.
+# Setting an address in inventory (legacy system)
+
+Prior to v1.3.1, ByteCart was using an alternate system to store address in inventory. This system still exists as a legacy system.
+
+In legacy system, ByteCart uses an algorithm that reorganizes inventory to write an address, without giving or removing any items. If conditions are not met to write the address, an error is triggered.
+
+# Setting or modifying address
 
 Address can be set in inventory or books by several means:
 
@@ -60,11 +66,15 @@ Left-click the signs or pass over them with a cart to activate them.
 
 # Travelling
 
-When a player wants to travel to a specific station from any point of the network, he needs to set his destination address in his own inventory before riding a cart. The inventory is the place where each ByteCart device will read the address when performing routing operations.
+When a player wants to travel to a specific station from any point of the network, he needs to get a ticket and set his destination address before riding a cart. The inventory is the place where each ByteCart device will look for a ticket when performing routing operations.
 
-When one wants to send a storage cart, one will use the inventory of the storage cart.
+When one wants to send a storage cart, one will use the inventory of the storage cart to store a ticket.
 
-An address can be "written" in inventory of player or storage cart by filling slots #0, #1 and #2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game. Commands and signs can do this automatically. If a book configured as ticket is present in inventory, it will be used to store the destination address.
+Same principle is applied with legacy system.
+
+# Annex: Legacy system in detail
+
+An address can be "written" in inventory of player or storage cart by filling slots #0, #1 and #2 with each part of the address. See [Inventory slot number](http://www.minecraftwiki.net/wiki/Data_values#Inventory_Slot_Number) to match slot number with cell of inventory window. The slots can be filled with whatever type item of the game. Commands and signs can do this automatically.
 
 For example, to set destination address 12.25.10 in an inventory, one would put 12 cobbles in slot 0, 25 wheat in slot 1 and 10 wood in slot 2. we can also use only cobbles if we want.
 
