@@ -13,9 +13,9 @@ East : 32
 
 South : 48
 
-West : 64 (or 0)
+West : 64 (or 0 but DO NOT USE ZERO since it means "no route" by convention)
 
-Please note that quantity in cells are floored to the nearest multiple of 16, so we may use all values from 16 to 31 to match North. For West, possible ascending order values are 64 (or 0), 1, 2,..., 15.
+Please note that quantity in cells are floored to the nearest multiple of 16, so we may use all values from 16 to 31 to match North. For West, possible ascending order values are 64, 1, 2,..., 15.
 
 ### Relative distance
 The distance to a ring relatively to the router must be added to the direction. If 2 routers must be crossed to reach the current router, then the distance is 2. The distance is 0 for rings plugged in the router.
