@@ -53,7 +53,13 @@ These signs are used at access levels, to deliver carts to their final destinati
 
 [BC9008](https://github.com/catageek/ByteCart/wiki/BC9008) A 8-station ExtRing sign
 
-[BC9016](https://github.com/catageek/ByteCart/wiki/BC9016) A sign to divert traffic of a specific ring
+[BC9016](https://github.com/catageek/ByteCart/wiki/BC9016) A 16-station ExtRing sign
+
+[BC9032](https://github.com/catageek/ByteCart/wiki/BC9032) A 32-station ExtRing sign
+
+[BC9064](https://github.com/catageek/ByteCart/wiki/BC9064) A 64-station ExtRing sign
+
+[BC9128](https://github.com/catageek/ByteCart/wiki/BC9128) A 128-station ExtRing sign
 
 [BC9037](https://github.com/catageek/ByteCart/wiki/BC9037) A sign to divert traffic in a specific address range
 
