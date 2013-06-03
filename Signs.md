@@ -24,6 +24,8 @@ These signs are available to users to ease their usage in stations:
 
 [BC7017](https://github.com/catageek/ByteCart/wiki/BC7017) Set return address as destination address
 
+[BC7018](https://github.com/catageek/ByteCart/wiki/BC7018) Remove tickets from inventory
+
 [BC7020](https://github.com/catageek/ByteCart/wiki/BC7020) A train detector
 
 [BC7021](https://github.com/catageek/ByteCart/wiki/BC7021) A train head detector
