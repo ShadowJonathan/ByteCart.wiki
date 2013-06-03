@@ -13,7 +13,7 @@ ByteCart cart system is resilient to server crash, trip interruption or whatever
 
 ByteCart provides collision-avoidance embedded features. The collision management layer is in charge of collision prevention in every sensitive location. Trips may be longer, but **delivery is guaranteed**.
 
-ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 45000 stations, and low resource consumption.
+ByteCart is really helpful if you plan to offer to your players a real and reliable transportation system for them and their material, with easy extension up to 1 billion stations, and low resource consumption.
 
 Bytecart provide some tools to automatically setup the configuration of the network, so that players don't have to learn network skills.
 
@@ -23,6 +23,7 @@ There is a little cost to pay before using ByteCart : building the network and t
 * Routing layer that enables pathfinding and automatic intersection switching
 * Anticollision layer that guarantees secure transportation of players and goods in a multi-user world
 * Address layer to attach an address to each station
+* Ticket distribution system
 * Utility blocks to manage trains and other stuff
 * Commands to configure and use the network
 * Compatible with PermissionEx
@@ -30,7 +31,7 @@ There is a little cost to pay before using ByteCart : building the network and t
 # Content
 ByteCart provides:
 * signs to build devices of the network (access points, intersections and routers)
-* useful signs to control trains
+* useful signs to give tickets or control trains
 * instructions to build a network with routing layer only (no anti-collision)
 * additional instructions to provide anti-collisions features if desired
 * Player-friendly signs and commands to configure and use the network
