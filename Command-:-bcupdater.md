@@ -4,19 +4,24 @@ This command is used by administrators to configure the network.
 
 # Synopsis
 
-**`bcupdater [region|local|reset_region|reset_local] [n]`** : creates an updater for region 'n'.
-
-**`bcupdater [backbone|reset_backbone]`** : creates an updater for the backbone.
+**`bcupdater region|local n`** : creates an updater for region 'n'.
+**`bcupdater reset_region|reset_local n [full]`** : creates a reset updater for region 'n'.
+**`bcupdater backbone`** : creates an updater for the backbone.
+**`bcupdater reset_backbone [full]`** : creates a reset updater for the backbone.
 
 # Description
 
-This command designates an empty storage cart as an updater. Updaters are special carts used by ByteCart to configure the network.
+This command designates an empty storage cart as an updater. Updaters are special carts used by ByteCart to configure the network. This command works only if there is at least one router in the network.
 
-To use this command, go to a possible launching spot, type the command and right-click on an empty storage cart.
+To configure a network, commands must be launched in this order:
+* `bcupdater region n` then `bcupdater local n` in each region.
+* `bcupdater backbone` in the backbone if you have a backbone network.
+
+To use this command, go to a possible launching spot (see below), type the command and right-click on an empty storage cart.
 
 # Launching spot
 
-**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater).
+**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater). You must carefully choose the launching spot since it is near it that you will build the garbage collector or make connection with other regions.
 
 Subsequently, updaters created after configuration completion must follow these requirements:
 
@@ -24,7 +29,7 @@ Subsequently, updaters created after configuration completion must follow these 
 * Region updaters must be launched from outside the region.
 * Backbone updaters must be launched from outside the backbone.
 
-'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters).
+'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters). **If unsure, launch updaters from near the garbage collector**.
 
 If you did not launch the updater from the correct launching spot, you must perform a full reset (see below) before retrying.
 
@@ -47,12 +52,20 @@ Interruptions are transparent for updaters. You may even delete a running update
 
 Updaters with type prefixed with reset will cancel all configuration done in the considered perimeter:
 
-* Region reset updaters will erase address on BC8010 signs of each router of the region, and all routes registered of the region (except route to ring 0).
-* Local reset updaters will erase address on BC9XXXX signs. 
-* Backbone reset updaters will erase all routes of the backbone (except route to region 0)
+* Region reset updaters will erase all routes registered of the region (except route to ring 0).
+* Local reset updaters will erase malformed address on BC9XXXs. 
+* Backbone reset updaters will erase all routes describing interconnection between regions (except route to region 0)
+
+After a simple reset, stations address and ring numbers are preserved, but a region updater (or a backbone updater in the backbone case) must be launched to recreate routes.
 
 # Full reset
-Since route to ring or region 0 is never erased, to fully reset a network you must manually clear all the chests above the routers. A full reset is necessary if you did not respect the launching spots.
+By adding the option **`full`**  to the command when creating a reset updater, a deeper reset is done:
+
+* Region reset updaters will erase address on BC8010 signs of each router of the region.
+* Local reset updaters will erase address on BC9XXXX signs. 
+* Backbone reset updaters will erase all BC8020 signs.
+
+After a full reset, the network is restored to factory default configuration and must be entirely reconfigured. All station address are lost.
 
 # Timeout
 All updaters have a timeout of 1 hour.
