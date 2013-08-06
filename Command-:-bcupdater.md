@@ -18,7 +18,7 @@ To use this command, go to a possible launching spot, type the command and right
 
 **During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater).
 
-Subsequently, later updaters must follow these requirements:
+Subsequently, updaters created after configuration completion must follow these requirements:
 
 * Local updaters may be launched from anywhere in the region considered, or from anywhere in the backbone.
 * Region updaters must be launched from outside the region.
@@ -47,7 +47,7 @@ Interruptions are transparent for updaters. You may even delete a running update
 
 Updaters with type prefixed with reset will cancel all configuration done in the considered perimeter:
 
-* Region reset updaters will erase address on BC8010 signs, and all routes of the region (except route to ring 0).
+* Region reset updaters will erase address on BC8010 signs of each router of the region, and all routes registered of the region (except route to ring 0).
 * Local reset updaters will erase address on BC9XXXX signs. 
 * Backbone reset updaters will erase all routes of the backbone (except route to region 0)
 
