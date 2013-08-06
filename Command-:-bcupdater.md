@@ -16,7 +16,7 @@ To use this command, go to a possible launching spot, type the command and right
 
 # Launching spot
 
-**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the backbone).
+**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater).
 
 Subsequently, later updaters must follow these requirements:
 
