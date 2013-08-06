@@ -24,7 +24,7 @@ To use this command, go to a possible launching spot (see below), type the comma
 
 # Launching spot
 
-**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater). You must carefully choose the launching spot since it is near it that you will build the garbage collector or make connection with other regions.
+**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater). You must carefully choose the launching spot since it is near it that you will build the garbage collector or make connection with other regions. **If unsure, choose a ring that will not have stations plugged in.**
 
 Subsequently, updaters created after configuration completion must follow these requirements:
 
