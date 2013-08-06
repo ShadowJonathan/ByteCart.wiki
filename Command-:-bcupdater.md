@@ -4,10 +4,13 @@ This command is used by administrators to configure the network.
 
 # Synopsis
 
-**`bcupdater region|local n`** : creates an updater for region 'n'.
-**`bcupdater reset_region|reset_local n [full]`** : creates a reset updater for region 'n'.
-**`bcupdater backbone`** : creates an updater for the backbone.
-**`bcupdater reset_backbone [full]`** : creates a reset updater for the backbone.
+**`bcupdater region|local n`**: creates an updater for region 'n'.
+
+**`bcupdater reset_region|reset_local n [full]`**: creates a reset updater for region 'n'.
+
+**`bcupdater backbone`**: creates an updater for the backbone.
+
+**`bcupdater reset_backbone [full]`**: creates a reset updater for the backbone.
 
 # Description
 
