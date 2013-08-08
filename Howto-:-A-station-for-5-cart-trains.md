@@ -1,5 +1,7 @@
 In this howto, we will see how to build a station to manage trains up to 5 carts.
 
+**There is schematics for the 5-cart station [here](http://bytecart.catageek.info/)**: 1 file for each orientation. A piece of redstone is missing in the hole behind the BC9001 sign, don't forget to put it back.
+
 This station can receive trains with up to 5 carts, and make it start with a button.
 
 This station can obviously receive standalone carts.
