@@ -16,3 +16,7 @@ When dealing with several tickets in an inventory, ByteCart applies the followin
 
 * If the inventory is a player inventory, and the player is holding a ticket in hand, ByteCart will use this ticket as reference for the trip.
 * Otherwise ByteCart will use the first ticket found in inventory sorted by slot number (i.e. from left to right, starting with the quickbar.
+
+## Ticket format
+
+The format of the ticket is configurable in the configuration file. It can be personalized to fit the server branding.
