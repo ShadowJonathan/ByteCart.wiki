@@ -1,5 +1,7 @@
 This howto will guide you to build a router. Each track must be doubled in each direction from a router to provide a way in and a way out.
 
+**There is a schematic file of the router [here](http://bytecart.catageek.info/)**. After pasting the file, curves must be fixed since worldEdit does not keep curve orientation.
+
 This picture shows the router with arrows pointing to entries. Rings will be plugged there.
 
 ![Router](http://imageshack.us/a/img717/6634/20121201091854.png)
