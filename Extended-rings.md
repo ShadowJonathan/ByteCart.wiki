@@ -4,7 +4,7 @@ An extended ring, or ExtRing, is an extension of a [ring](https://github.com/cat
 ### Definition
 An ExtRing is a subset of a ring or another ExtRing. An ExtRing can hold from 2 to 255 stations (taken from its parent ring or ExtRing). Traffic on an ExtRing is limited to traffic coming from or going to the stations in the ExtRing. A cart crossing a ring from a router to another router will not enter an ExtRing.
 
-ExtRings are rings that must be plugged in the main ring or in another ExtRing. 
+ExtRings are rings that must be plugged in the main ring or in another ExtRing. ExtRings must not break the infinite loop rule that defines a ring, i.e. carts must still run in a infinite loop that includes the main ring.
 
 You must use signs to plug an ExtRing in the main ring or in another ExtRing:
 
