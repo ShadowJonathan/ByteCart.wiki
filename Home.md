@@ -102,9 +102,6 @@ This howto will guide you to build a 5-cart train station:
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
 
-This howto will tell you how to fill the chests above the routers if you don't use bcupdater:
-[Fill manually the routing tables](https://github.com/catageek/ByteCart/wiki/Howto-:-Filling-manually-a-routing-table)
-
 # Signs
 See a page giving full details about signs available in ByteCart:
 [Signs](https://github.com/catageek/ByteCart/wiki/Signs)
