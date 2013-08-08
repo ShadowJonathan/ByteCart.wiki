@@ -11,3 +11,7 @@ Making a backbone network is very simple : just make routers (with BC8020 sign) 
 Launch a backbone updater from a free interface of a backbone router : it will become the region 0. Wait until the updater completes its configuration and that's all.
 
 You are not limited in the number of backbone routers, so you can build as many of them as you want, but there is a hard limit of 15 routers for the "diameter" of the backbone network, meaning that carts must not cross more than 15 backbone routers to go from one region to another.
+
+## LAN concept
+
+The routing protocol based on IGP is different in the backbone. It computes the best path between regions, and not between rings. The concept of subnets is not known in backbone: routers does not look at the ring number, only the region number is relevant.
