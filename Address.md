@@ -24,15 +24,9 @@ Address sharing the same region numer and the same ring number are in the same s
 
 22.4.10 is an address in another subnet, and necessarily in another ring. 
 
-# Representation of address
+# Tickets
 
-Address can be represented in 2 forms :
-* litterally in the form **_region.ring.station_** in commands and on signs.
-* in books prepared as tickets
-
-# Setting an address in tickets
-
-ByteCart use internal functions to write address in tickets. Parameters are written litteraly in books and are readable by anyone. This is the default system.
+ByteCart use signed books as tickets. Parameters are written litteraly in books and are readable by anyone.
 
 # Setting or modifying address
 
@@ -43,6 +37,8 @@ Address can be set in inventory by several means:
 **mego** for the player himself
 
 **sendto** sets address in storage cart
+
+**bcticket** for any player
 
 ## Signs
 
@@ -57,3 +53,10 @@ Left-click the signs or pass over them while riding a cart to activate them.
 When a player wants to travel to a specific station from any point of the network, he needs to get a ticket and set his destination address before riding a cart. The inventory is the place where each ByteCart device will look for a ticket when performing routing operations.
 
 When one wants to send a storage cart, one will use the inventory of the storage cart to store a ticket.
+
+# Return address
+
+Along with the destination address, ticket can contain a return address.
+
+* BC7015 sign sets a return address in an existing ticket when a player or a storage cart is passing on it.
+* BC7018 sign change the destination address field of a ticket with the return address field.
