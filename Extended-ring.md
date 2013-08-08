@@ -6,9 +6,9 @@ Consider the construction below:
 
 ![Extended ring](http://imageshack.us/a/img7/5397/20121028151032.png)
 
-On the left we have one of our classic ring, that we will call now the main ring.
+On the left (in blue) we have one of our classic ring, that we will call now the main ring.
 
-On the right we have a new ring with 4 stations, and no router between the two rings. this is the extended ring. Note that the rule of infinite loop is maintained, and that the loop includes the main ring. This is an essential condition.
+On the right (in green) we have a new ring with 4 stations, and no router between the two rings. this is the extended ring. Note that the rule of infinite loop is maintained, and that the loop (blue + green) includes the main ring. This is an essential condition.
 
 On the junction, the light wood block indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign on the way out. The dark wood block (on  the left ring) indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign on the way in. Please note the position of the rails when levers are off.
 
