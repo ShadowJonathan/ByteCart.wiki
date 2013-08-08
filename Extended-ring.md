@@ -10,9 +10,7 @@ On the left we have one of our classic ring, that we will call now the main ring
 
 On the right we have a new ring with 4 stations, and no router between the two rings. this is the extended ring. Note that the rule of infinite loop is maintained, and that the loop includes the main ring. This is an essential condition.
 
-On the junction, the light wood block indicates the location of a [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) sign. The dark wood block (on  the left ring) indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign. Please note the position of the rails when levers are off.
-
-**Note: Since release 2.0.1,rail orientation above BC9000 must be inverted and BC9000 can be replaced by a 2nd BC9004 to improve pathfinding.**
+On the junction, the light wood block indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign on the way out. The dark wood block (on  the left ring) indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign on the way in. Please note the position of the rails when levers are off.
 
 The blue line designates the main ring, the green light designates the extended ring. Any cart entering this network (clockwise) will go through the main ring and may go to the extended ring only if needed, otherwise it will stay in the main ring.
 
