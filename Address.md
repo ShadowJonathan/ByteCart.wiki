@@ -34,19 +34,19 @@ Address can be set in inventory by several means:
 
 ## Commands
 
-**mego** for the player himself
+[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego) for the player himself
 
-**sendto** sets address in storage cart
+[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto) sets address in storage cart
 
-**bcticket** for any player
+[bcticket](https://github.com/catageek/ByteCart/wiki/Command-:-bcticket) for any player
 
 ## Signs
 
 Left-click the signs or pass over them while riding a cart to activate them.
 
-**BC7010** gives a ticket to the player, has no effect on storage cart.
+[BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) gives a ticket to the player, has no effect on storage cart.
 
-**BC7011** gives ticket to storage carts and to players riding a cart passing on it.
+[BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) gives ticket to storage carts and to players riding a cart passing on it.
 
 # Travelling
 
@@ -58,5 +58,6 @@ When one wants to send a storage cart, one will use the inventory of the storage
 
 Along with the destination address, ticket can contain a return address.
 
-**BC7015** sign sets a return address in an existing ticket when a player or a storage cart is passing on it.
-**BC7018** sign change the destination address field of a ticket with the return address field.
+[BC7015](https://github.com/catageek/ByteCart/wiki/BC7015) sign sets a return address in an existing ticket when a player or a storage cart is passing on it.
+
+[BC7018](https://github.com/catageek/ByteCart/wiki/BC7018) sign change the destination address field of a ticket with the return address field.
