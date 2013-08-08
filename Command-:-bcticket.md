@@ -1,7 +1,8 @@
-This command prepares a book to be used as a ticket. After its execution, the player can use the book to store his destination address and other information.
+This command gives a ticket to a player.
 
 ###Usage
 
-`/bcticket`
+`/bcticket [player] x.y.z [train]`
 
-The player must hold an empty 'Book and Quill' item in hand. After execution, the item in hand is replaced by a written book signed by the plugin.
+If the parameter `player` is omitted, the ticket is given to the command sender.
+
