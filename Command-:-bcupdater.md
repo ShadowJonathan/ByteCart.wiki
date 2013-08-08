@@ -26,6 +26,8 @@ To use this command, go to a possible launching spot (see below), type the comma
 
 **During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater). You must carefully choose the first launching spot since it is near it that you will build the garbage collector or make connection with other regions. **If unsure, choose a ring that will not have stations plugged in and connected to only 1 router.**
 
+If you did not launch the first updater from the spot where there will be the garbage collector, or want to change the location of the garbage collector, you must perform a **full** reset (see below) before retrying.
+
 Subsequently, updaters created after configuration completion must follow these requirements:
 
 * Local updaters may be launched from anywhere in the region considered, or from anywhere in the backbone.
@@ -33,8 +35,6 @@ Subsequently, updaters created after configuration completion must follow these 
 * Backbone updaters must be launched from outside the backbone.
 
 'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters). **If unsure, launch updaters from the first launching point near the garbage collector**.
-
-If you did not launch the updater from the correct launching spot, you must perform a full reset (see below) before retrying.
 
 # Completion
 
