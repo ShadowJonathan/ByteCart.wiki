@@ -26,7 +26,7 @@ You can nest an ExtRing in another ExtRing providing that the nested ExtRing is 
 
 If you want use station 1 in an ExtRing, then you must configure it manually. **bcupdater** will not erase your manual configuration if it is consistent with ExtRing mapping.
 
-Remember that a ring (including ExtRings) can not contain more than 255 stations (plus the unavailable station 0). ExtRing count for their respective amount of stations, even if there is no station built. If you map a 16-station ExtRing with a 8-station, a 4-station, a 2-station ExtRings and a standalone station (8+4+2+1=15), the ExtRing is full and stations can't be added outside the already configured ExtRing.
+Remember that a ring (including ExtRings) can not contain more than 255 stations (plus the unavailable station 0). ExtRing count for their respective amount of address available, even if there is no station built. If you have a 128-station ExtRing, you have only 128 address left in the main ring.
 
 ### Example
 Here is how a ring could look when you use extended rings. **bcupdater** command will attribute station and subnet numbers, so you don't have to manage them. There is still some address left for other stations, since we do not use all the 255 stations available in a single ring.
