@@ -10,9 +10,7 @@ As it is not easy to place several carts on a track and to make to start in the 
 
 BC7001 chains may be used to stop the train when needed, for example before entering the network, while waiting the extinction of the "red light" signal given by [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign).
 
-The destination address must be contained in the first cart, with 32 added to the station number. You can use the commands **[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego)** or **[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto)** with the option "train" following the address to do this automatically.
-
-**For example, for a train going to station 1.10.14, you must put the address 1.10.46 (46 = 14 + 32) in the first cart, or type _sendto 1.10.14 train_ (or _mego_ for a player).**
+The destination address must be contained in the first cart, and the train parameter set. You can use the commands **[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego)** or **[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto)** with the option "train" following the address to do this automatically.
 
 ###Train features
 ByteCart signs have full compatibility with trains:
