@@ -1,6 +1,6 @@
-There are some cases where building a circular line is not the solution. If our network is very large, but the main traffic is concentrated on a specific area, there is no need to go through all the line to manage a local traffic.
+There are some cases where building a line is not the solution. If our network is very large, but the main traffic is concentrated on a specific area, there is no need to go through all the ring to go to a near station.
 
-In this case, we would like to have a main ring to dispatch local traffic, with the possibility to go to remote stations when needed. This is where ByteCart defines the concept of **extended ring**.
+In this case, we would like to have a way to go faster to nearest stations, with the possibility to go to distant stations when needed. This is where ByteCart defines the concept of **extended ring**.
 
 Consider the construction below:
 
@@ -8,7 +8,7 @@ Consider the construction below:
 
 On the left we have one of our classic ring, that we will call now the main ring.
 
-On the right we have a new ring with 4 stations, and no router between the two rings. this is the extended ring.
+On the right we have a new ring with 4 stations, and no router between the two rings. this is the extended ring. Note that the rule of infinite loop is maintained, and that the loop includes the main ring. This is an essential condition.
 
 On the junction, the light wood block indicates the location of a [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) sign. The dark wood block (on  the left ring) indicates the location of a [BC9004](https://github.com/catageek/ByteCart/wiki/BC9004) sign. Please note the position of the rails when levers are off.
 
