@@ -59,7 +59,7 @@ Check the [command page](https://github.com/catageek/ByteCart/wiki/Commands).
 [See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
 
 # Configuration
-[See configuration file dump](https://github.com/catageek/ByteCart/wiki/Configuration)
+[See configuration file dump](https://github.com/catageek/ByteCart/blob/master/config.yml)
 
 # Definitions
 Here are a few definitions you should know before creating a network.
