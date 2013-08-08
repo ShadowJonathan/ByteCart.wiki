@@ -1,4 +1,4 @@
-This command gives a ticket to a player. It can be used in a command block. for normal usage, see 
+This command gives a ticket to a player. It can be used in a command block. for normal usage, see [/mego|https://github.com/catageek/ByteCart/wiki/Command-:-mego]
 
 ###Usage
 
