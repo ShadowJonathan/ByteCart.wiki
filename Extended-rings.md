@@ -37,6 +37,3 @@ Here is how a ring could look when you use extended rings. **bcupdater** command
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly plugged in your main ring, you can put an ExtRing sign to extract carts going to these stations to dispatch them locally.
 
 Using ExtRings, you will save material and travel time, since ExtRing can relieve the main ring of distributing traffic individually, allowing non-local traffic to cross the ring more efficiently.
-
-### Example
-A more detailed example is available [here](https://github.com/catageek/ByteCart/wiki/Extended-ring)
