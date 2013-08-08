@@ -58,5 +58,5 @@ When one wants to send a storage cart, one will use the inventory of the storage
 
 Along with the destination address, ticket can contain a return address.
 
-* BC7015 sign sets a return address in an existing ticket when a player or a storage cart is passing on it.
-* BC7018 sign change the destination address field of a ticket with the return address field.
+**BC7015** sign sets a return address in an existing ticket when a player or a storage cart is passing on it.
+**BC7018** sign change the destination address field of a ticket with the return address field.
