@@ -72,3 +72,7 @@ After a full reset, the network is restored to factory default configuration and
 
 # Timeout
 All updaters have a timeout of twice the time spent to configure the network, starting from the time of the last write operation performed. If the updater took 1 hour to update the network, it runs for 2 hours and is deactivated if no write operation was done during this time.
+
+# Permission
+
+bytecart.bcupdater
