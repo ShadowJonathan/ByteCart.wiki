@@ -9,3 +9,7 @@ This command has the same effect as right-clicking a BC7010 sign.
 where x, y are numeric values between 1 and 2047 representing region and ring numbers, respectively, and z representing station number between 1 and 255.
 
 The optional `train` parameter will mark the player as the head of a train. All carts following the cart of the player closely will go to same destination, allowing the player to take storage carts with him.
+
+###Permission
+
+bytecart.mego
