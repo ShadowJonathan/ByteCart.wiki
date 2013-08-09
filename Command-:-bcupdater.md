@@ -24,7 +24,22 @@ To configure a network, commands must be launched in this order:
 
 To use this command, go to a possible launching spot (see below), type the command and right-click on an empty storage cart.
 
-# Initial configuration safety lock
+This article describes each use case of the command.
+
+## bcupdater local
+
+This command instanciates an updater that will initialize and maintain the configuration of the rings in a region.
+
+A region updater performs the following action:
+
+* Create ring numbers and write them on BC8010 signs
+* Create a route in the routing table of each router for the rings created
+* Replicate route across all routers of the region
+* Measure time taken to cross each ring to be used as metric for pathfinding algorithm
+
+Since region updater action is limited to a region, the command must be repeated for each region.
+
+### Initial configuration safety lock
 
 The fist time you run the command on a region is very critical since the configuration done at this moment is not undoable without loosing all. the `bcupdater region` command understand that it is an initial configuration if the first router met is not configured, or more accurately the 1st BC8010 sign met has no address on the 4th line. In this case, the configuration will be updated and some possibly existing information will be erased. This situation can lead to a misconfigured network on an already configured network. At this point, the only solution is to make a full reset.
 
@@ -34,19 +49,15 @@ If the updater detects that it enters a possibly new network, it will turn back 
 
 > First BC8010 sign met has no address. If it is an initial configuration, add option 'new' at the end of bcupdater command to confirm. If this is not a new network (i.e. you have already used bcupdater), you should start from anywhere but here.
 
-# Launching spot
+### Launching spot
 
-**During first configuration, updater will configure the ring from where it is launched as ring 0** (or region 0 in the case of a backbone updater). You must carefully choose the first launching spot since it is near it that you will build the garbage collector or make connection with other regions. **If unsure, choose a ring that will not have stations plugged in and connected to only 1 router.**
+**During first configuration, updater will configure the ring from where it is launched as ring 0**. You must carefully choose the first launching spot since it is near it that you will build the garbage collector or make connection with other regions. **If unsure, choose a ring that will not have stations plugged in and connected to only 1 router.**
 
 If you did not launch the first updater from the spot where there will be the garbage collector, or want to change the location of the garbage collector, you must perform a **full** reset (see below) before retrying.
 
-Subsequently, updaters created after configuration completion must follow these requirements:
+### After initial configuration
 
-* Local updaters may be launched from anywhere in the region considered, or from anywhere in the backbone.
-* Region updaters must be launched from outside the region.
-* Backbone updaters must be launched from outside the backbone.
-
-'outside' means the first ring that is not in the perimeter. Ring 0 (for a region) and region 0 (for the backbone) are always considered 'outside', so the preferred launching spot are ring 0 (for region updater) and region 0 (for backbone updaters). **If unsure, launch updaters from the first launching point near the garbage collector**.
+After initial configuration, a region updater must be launched if a new router was added since last run of region updater. Launching spot can be anywhere, but the first router met by the updater must have been already configured: **it means that you must not launch the updater from a new ring**.
 
 # Completion
 
