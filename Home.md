@@ -42,6 +42,10 @@ ByteCart _does not_ provide:
 * commands to have control on the network (except setup and update administration commands)
 * real train features (ByteCart trains are virtual, use TrainCarts to have real trains)
 
+# Transit system project
+
+## Design
+
 # Tutorial
 
 This step-by-step tutorial will guide you through the creation of your first ByteCart network.
