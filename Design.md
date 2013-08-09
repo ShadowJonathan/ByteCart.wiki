@@ -26,7 +26,7 @@ Areas where there is a high local traffic will have deterministic circuit, i.e. 
 
 In situations where deterministic circuit is not tolerable and a choice must be made to optimize the path, you need a router. Think about a national transit network: people who want to go to the South will not understand why they first go to the North on a long distance. Routers are the only device that can optimize the path and send people to the right direction.
 
-You must place the routers following this principle: where is it unavoidable to make a decision about the best route to take ?
+You must place the routers while asking this: where is it unavoidable to make a decision about the best route to take ?
 
 Once the routers are placed, draw the main rings to link them together. Rings must be the shortest possible, but should be close from the areas where there are many distribution points.
 
