@@ -4,7 +4,9 @@ This command is used by administrators to configure the network.
 
 # Synopsis
 
-**`bcupdater region|local n`**: creates an updater for region 'n'.
+**`bcupdater region n [new]`**: creates an updater for region 'n'.
+
+**`bcupdater local n`**: creates a local updater for region 'n'.
 
 **`bcupdater reset_region|reset_local n [full]`**: creates a reset updater for region 'n'.
 
@@ -17,10 +19,20 @@ This command is used by administrators to configure the network.
 This command designates an empty storage cart as an updater. Updaters are special carts used by ByteCart to configure the network. This command works only if there is at least one router in the network.
 
 To configure a network, commands must be launched in this order:
-* `bcupdater region n` then `bcupdater local n` in each region.
+* `bcupdater region n new` then `bcupdater local n` in each region.
 * `bcupdater backbone` in the backbone if you have a backbone network.
 
 To use this command, go to a possible launching spot (see below), type the command and right-click on an empty storage cart.
+
+# Initial configuration safety lock
+
+The fist time you run the command on a region is very critical since the configuration done at this moment is not undoable without loosing all. the `bcupdater region` command understand that it is an initial configuration if the first router met is not configured, or more accurately the 1st BC8010 sign met has no address on the 4th line. In this case, the configuration will be updated and some possibly existing information will be erased. This situation can lead to a misconfigured network on an already configured network. At this point, the only solution is to make a full reset.
+
+To avoid that the updater enters wrongly this initial configuration mode in an already configured network, administrator must explicitly tell that it is a new network. To do so, the keyword *new* must be added at the end of the command.
+
+If the updater detects that it enters a possibly new network, it will turn back at the first router and the following message will be displayed in the console:
+
+> First BC8010 sign met has no address. If it is an initial configuration, add option 'new' at the end of bcupdater command to confirm. If this is not a new network (i.e. you have already used bcupdater), you should start from anywhere but here.
 
 # Launching spot
 
