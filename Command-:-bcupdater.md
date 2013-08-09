@@ -36,6 +36,7 @@ A region updater performs the following actions:
 * Create a route in the routing table of each router for the rings created
 * Replicate routes across all routers of the region
 * Measure time taken to cross each ring to be used as metric for pathfinding algorithm
+* If BCProtect is installed, creates the protection of the routers and the main rings.
 
 Since region updater action is limited to a region, the command must be repeated for each region.
 
@@ -69,6 +70,7 @@ A local updater performs the following actions:
 
 * Discover the network, create station and subring numbers and write them on BC9XXX signs
 * Update dynmap layer with station data
+* If BCProtect is installed, creates the protection of subrings and stations.
 
 Note that the first action can be performed manually, provided that you have network skills.
 
@@ -80,7 +82,7 @@ A local updater can be launched from anywhere inside or outside the region, prov
 
 ### After initial configuration
 
-After initial configuration, a local updater can be launched safely to update dynmap information and discover new subrings or stations.
+After initial configuration, a local updater can be launched safely to update dynmap information, discover new subrings or stations and/or ptotect them with BCProtect.
 
 ## bcupdater backbone
 
