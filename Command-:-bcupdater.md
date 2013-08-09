@@ -103,6 +103,12 @@ If you did not launch the backbone updater from the spot where there will be the
 
 Note that this full reset does not affect regions and does not erase importaant data. In other words, you loose nothing. You still have to relaunch a backbone updater.
 
+### After initial configuration
+
+A backbone updater must be launched each time a new region is connected to the backbone, or disconnected, or a new path to the region is possible through a new ring 0.
+
+Backbone updaters must be launched from region 0, near the garbage collector.
+
 ## Reset updaters
 
 Updaters with type prefixed with reset (reset_region, reset_local and reset_backbone) will cancel all configuration done in the considered perimeter:
