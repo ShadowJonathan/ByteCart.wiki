@@ -40,4 +40,14 @@ Extending a region has some drawbacks: It extends the perimeter covered by the u
 
 Extending a region is like extending a suburban transit system: there is a point where suburban transit system is not relevant. This is the case if the distance between 2 routers becomes huge. It is difficult to give a rule, just look at the shape of the region: it must not be stretched or distorted.
 
-A case is when you have developped 2 different regions of the world: You must have 2 distinct regions, and connect them through a backbone.
+# Backbone network
+
+We will now change of scale and look at the design of a backbone network.
+
+Reconsider the comparison of the region with a suburban transit system area. In this model, the backbone would be a national or international airline transport system. It covers longer distance than in a region and makes connection between several cities or countries.
+
+In such a network, the location of airports is important. Airports will be located at ring 0, where each region has its current garbage collector. You can have several airports around a region (several rings 0).
+
+Routers in a backbone network are places where a decision about the best path to a region is made. You must put routers in places where taking such a decision is unavoidable. For example, to go to Rio de Janeiro from Paris, it is better to go there directly than have a transit in Miami. Adding a router near Paris allows direct connection. Sometimes shortening path does not worth it, and players will have to make longer trips to spare a router.
+
+A good practice is to have a backbone router next to each region router where it will be attached. Additional routers will be added to avoid multiplication of lines, as airline transit hubs prevent opening a regular line in each destination for everywhere in the world.
