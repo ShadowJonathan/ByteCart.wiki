@@ -44,7 +44,7 @@ ByteCart _does not_ provide:
 
 # Transit system project
 
-## Design
+* [Design](https://github.com/catageek/ByteCart/wiki/Design)
 
 # Tutorial
 
