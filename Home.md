@@ -46,6 +46,8 @@ ByteCart _does not_ provide:
 
 * [Design](https://github.com/catageek/ByteCart/wiki/Design)
 
+* [Construction](https://github.com/catageek/ByteCart/wiki/Construction)
+
 # Tutorial
 
 This step-by-step tutorial will guide you through the creation of your first ByteCart network.
