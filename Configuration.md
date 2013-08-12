@@ -12,12 +12,12 @@ Backbone level configuration must be done when all region level configurations a
 
 ### Dynmap
 
-ByteCart implements the support of Dynmap, and fills a specific layer with stations. It is an inestimable help when configuring a network. #It is strongly advised to use dynmap during configuration#.
+ByteCart implements the support of Dynmap, and fills a specific layer with stations. It is an inestimable help when configuring a network. **It is strongly advised to use dynmap during configuration**.
 
 Dynmap should be already installed before beginning configuration.
 
 ### BCProtect
-Configuration is a very sensitive operation that should not be interrupted by mobs, animals, carts or players on the network. BCProtect has a lot of features to protect the network. #Even if you don't plan to use BCProtect plugin, it is a good idea to install it during configuration.#
+Configuration is a very sensitive operation that should not be interrupted by mobs, animals, carts or players on the network. BCProtect has a lot of features to protect the network. **Even if you don't plan to use BCProtect plugin, it is a good idea to install it during configuration.**
 ### Tests
 You should have performed some visual tests with the command `/bcupdater reset_local` before configuring the network. The reset local updater is a cart that go randomly in rings, and visit all subrings. It should not stay in a loop or stop in a stations. If the reset local updater behaves normally, the network is ready for configuration.
 
