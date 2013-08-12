@@ -8,28 +8,24 @@ Region level configuration must be done first, then local level configuration.
 
 Backbone level configuration must be done when all region level configurations are done.
 
-## Before proceeding
+# Before proceeding
 
 ### Dynmap
 
-ByteCart implements the support of Dynmap, and fills a specific layer with stations. It is an inestimable help when configuring a network. *It is strongly advised to use dynmap during configuration*.
+ByteCart implements the support of Dynmap, and fills a specific layer with stations. It is an inestimable help when configuring a network. #It is strongly advised to use dynmap during configuration#.
 
 Dynmap should be already installed before beginning configuration.
 
 ### BCProtect
-
-Configuration is a very sensitive operation that should not be interrupted by mobs, animals, carts or players on the network. BCProtect has a lot of features to protect the network. *Even if you don't plan to use BCProtect plugin, it is a good idea to install it during configuration.*  
-
+Configuration is a very sensitive operation that should not be interrupted by mobs, animals, carts or players on the network. BCProtect has a lot of features to protect the network. #Even if you don't plan to use BCProtect plugin, it is a good idea to install it during configuration.#
 ### Tests
-
 You should have performed some visual tests with the command `/bcupdater reset_local` before configuring the network. The reset local updater is a cart that go randomly in rings, and visit all subrings. It should not stay in a loop or stop in a stations. If the reset local updater behaves normally, the network is ready for configuration.
 
 If the local updater has a abnormal behaviour, it is probably a construction problem. some console errors may appear.
 
-## First configuration
-
+# First configuration
 ### Before
-Take care that no one can disturb the configuration. All works must be finished or postponed.
+Take care that no one can disturb the configuration. All works must be finished or postponed. Mobs and animals should be disallowed if possible.
 
 ### Execution
 Go to the track near the garbage collector, face to the BC8010 sign. Put a storage cart on the track.
@@ -42,7 +38,7 @@ Let the cart cross the router. If it does a U-turn, there is a problem. Check er
 
 The cart should run in all the rings and update address on BC8010 signs. The same address will be set for the two BC8010's at each end of a track. Two distinct rings must not have the same address.
 
-when all BC8010 signs have been filled, the network is useable, but configuration is not finished.
+When all BC8010 signs have been filled, the network is useable, but configuration is not finished.
 
 The cart will run until an automatic timeout. Don't stop it before it has finished its job.
 
