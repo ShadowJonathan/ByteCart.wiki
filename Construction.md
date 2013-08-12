@@ -18,11 +18,19 @@ Before proceeding to configuration, cut the loop of a ring and build the garbage
 
 You can now make your first configuration of the region.
 
+### Subrings and stations
+
+Once a region has been successfully configured, you can build subrings and stations.
+
+You can safely extends the rings since distance does not matter.
+
+Basically, a ring with subrings will have a fishbone shape, where the ring is the central bone and the subrings are the bones. Each subring can have a fishbone shape too since we can nest subrings.
+
+Test the entire network with `/bcupdater reset_local n` where n is the number of the region. **It is strongly advised to follow the cart in fly mode.**
+
 ### Iteration
 
 After the first router and the first configuration, you can extend the network to other routers.
-
-You can safely extends the rings since distance does not matter.
 
 At each iteration:
 
@@ -33,3 +41,10 @@ At each iteration:
 * Test the network with `/bcupdater reset_local n` where n is the number of the region.
 
 * Configure the region
+
+* Build subrings and stations
+
+* Test the network with `/bcupdater reset_local n` where n is the number of the region.
+
+* Configure subrings and stations
+
