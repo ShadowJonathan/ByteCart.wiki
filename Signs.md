@@ -8,6 +8,8 @@ These signs are available to users to ease their usage in stations:
 
 [BC7003](https://github.com/catageek/ByteCart/wiki/BC7003) An empty section detector
 
+[BC7004](https://github.com/catageek/ByteCart/wiki/BC7004) A cart spawner
+
 [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
 
 [BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
