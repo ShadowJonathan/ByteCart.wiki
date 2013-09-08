@@ -12,6 +12,10 @@ These signs are available to users to ease their usage in stations:
 
 [BC7005](https://github.com/catageek/ByteCart/wiki/BC7005) An eject sign
 
+[BC7006](https://github.com/catageek/ByteCart/wiki/BC7006) A booster
+
+[BC7007](https://github.com/catageek/ByteCart/wiki/BC7007) An unbooster
+
 [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
 
 [BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
