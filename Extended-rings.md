@@ -28,6 +28,13 @@ If you want use station 1 in an ExtRing, then you must configure it manually. **
 
 Remember that a ring (including ExtRings) can not contain more than 255 stations (plus the unavailable station 0). ExtRing count for their respective amount of address available, even if there is no station built. If you have a 128-station ExtRing, you have only 128 address left in the main ring.
 
+### Additional intersection
+There are some cases where you want to access another ring from the current ExtRing without going through a router or getting out from the ExtRing by the main output. In this case, **you must not use another pair of BC9XXX signs** except if you do not use the bcupdater tool.
+
+The solution here is to mimic the behaviour of the BC9XXX sign with a BC9037 (to enter the ExtRing) and a BC9137 (to exit the ExtRing or make U turn). These signs are transparent for the configuration process and will route the updater cart as if the intersection did not exist.
+
+Remeber that a single pair of BC9XXX signs must be put at the main access of the ExtRing.
+
 ### Example
 Here is how a ring could look when you use extended rings. **bcupdater** command will attribute station and subnet numbers, so you don't have to manage them. There is still some address left for other stations, since we do not use all the 255 stations available in a single ring.
 
