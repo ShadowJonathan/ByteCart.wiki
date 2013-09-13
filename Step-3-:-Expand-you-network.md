@@ -22,7 +22,7 @@ Pick up an a destination address on BC9001 sign and test with a storage cart and
 
 ## Lesson
 
-Each time we want to add a new ring with up to 15 stations to an existing network we must:
+Each time we want to add a new ring with up to 255 stations to an existing network we must:
 * stop or destroy updaters cart
 * build a router (if needed) and attach it to an existing ring 
 * build and attach some new rings to the new router
