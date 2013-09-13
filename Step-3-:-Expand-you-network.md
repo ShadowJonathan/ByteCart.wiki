@@ -50,6 +50,6 @@ A little word about the **bcupdater** command: this command sets a cart as an _U
 
 A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0, the spot from where updaters carts are launched. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
 
-In this tutorial we learn how to have up to 795 stations connected by linking together up to 53 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
+In this tutorial we learn how to have up to 521.985 stations connected by linking together up to 2047 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
 
 In the next tutorial we will see how to connect several regions together.
