@@ -38,8 +38,7 @@ It is important to understand that you can build and plug a router safely on an 
 
 * each router can attach up to 4 rings
 * each ring of the network must be attached to one or more routers
-* there is a maximum of 53 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. **You can't have more than 53 rings** in a single region: to have more rings, you must build another region and connect the 2 regions together through a backbone network.
-* There is a maximum value for the diameter of a region (the longest route to cross the region) which is 15 routers crossed. You should avoid exceed this value.
+* there is a maximum of 2047 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. **You can't have more than 2047 rings** in a single region: to have more rings, you must build another region and connect the 2 regions together through a backbone network.
 
 From this we learn that we are not limited in quantity for routers, but we are limited to 53 rings, meaning that the last station address we can use is 1.53.15 (giving 795 possible stations).
 
