@@ -61,6 +61,10 @@ This step-by-step tutorial will guide you through the creation of your first Byt
 # Commands
 Check the [command page](https://github.com/catageek/ByteCart/wiki/Commands).
 
+# Signs
+See a page giving full details about signs available in ByteCart:
+[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
+
 # Permissions
 [See permission file dump](https://github.com/catageek/ByteCart/wiki/Permissions)
 
@@ -107,7 +111,3 @@ This howto will guide you to build a 5-cart train station:
 
 This howto is a step-by-step guide to build a router:
 [Build a router](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)
-
-# Signs
-See a page giving full details about signs available in ByteCart:
-[Signs](https://github.com/catageek/ByteCart/wiki/Signs)
