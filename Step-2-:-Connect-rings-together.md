@@ -18,7 +18,7 @@ From the same position as earlier, put an empty storage cart and type command **
 
 ## Test
 
-We have a router with 3 rings connected, each ring with up to 15 stations. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another ring, going through the router if needed. You can test with a storage cart and the command **/sendto** previously used. You need to to pick up address on the BC9001 signs to use them. If the 2 "updater" carts are still in the network, you can see that they never collide.
+We have a router with 3 rings connected, each ring with up to 255 stations. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another ring, going through the router if needed. You can test with a storage cart and the command **/sendto** previously used. You need to to pick up address on the BC9001 signs to use them. If the 2 "updater" carts are still in the network, you can see that they never collide.
 
 ## Lesson
 
