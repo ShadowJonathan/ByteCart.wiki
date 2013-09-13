@@ -40,13 +40,13 @@ It is important to understand that you can build and plug a router safely on an 
 * each ring of the network must be attached to one or more routers
 * there is a maximum of 2047 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. **You can't have more than 2047 rings** in a single region: to have more rings, you must build another region and connect the 2 regions together through a backbone network.
 
-From this we learn that we are not limited in quantity for routers, but we are limited to 53 rings, meaning that the last station address we can use is 1.53.15 (giving 795 possible stations).
+From this we learn that we are not limited in quantity for routers, but we are limited to 2047 rings, meaning that the last station address we can use is 1.2047.255 (giving 521.985 possible stations...).
 
-With this principles, we are able to build up to 53 rings and connect them together with any numbers of routers.
+With this principles, we are able to build up to 2047 rings and connect them together with any numbers of routers.
 
 Routers create connectivity between rings, so you must multiply routers to improve connectivity, optimize pathfinding algorithm and shorten trips.
 
-A little word about the **bcupdater** command: this command sets a cart as an _Updater_. An Updater is a special cart that configures permanently a region. It is safe to make it start from ring 0 and let it run until timeout. You can have as many updaters as you want in your network (at the price of small memory usage), but only one in each category (region 1, local 1, region 2, etc.). Updaters loose their property at restart of the server, or after a timeout of 1 hour.
+A little word about the **bcupdater** command: this command sets a cart as an _Updater_. An Updater is a special cart that configures permanently a region. It is safe to make it start from ring 0 and let it run until timeout. You can have as many updaters as you want in your network (at the price of small memory usage), but only one in each category (region 1, local 1, region 2, etc.). Updaters loose their property after a timeout depending on the size of the network.
 
 A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0, the spot from where updaters carts are launched. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
 
