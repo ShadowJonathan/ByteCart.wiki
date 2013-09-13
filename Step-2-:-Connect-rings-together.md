@@ -1,4 +1,4 @@
-In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-1-:-A-simple-circular-line) we saw how to design a network that can manage up to 15 stations in the same network (namely 1.1.0).
+In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-1-:-A-simple-circular-line) we saw how to design a network that can manage up to 255 stations in the same network (namely 1.1.0).
 
 We will see in this tutorial how to connect together up to 3 networks with a router.
 
