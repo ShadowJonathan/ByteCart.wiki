@@ -26,7 +26,7 @@ The blue line indicates the main loop. Carts must run clockwise in this loop. Th
 
 The main loop, in blue, is a **ring** from where carts will be extracted according to their destination address. This **ring** is the basic cell of a ByteCart network. We will later use the term **ring** to designate a loop from where carts can be extracted to go to their destination station.
 
-A ring can hold up to 15 stations, from number 1 to 15.
+A ring can hold up to 255 stations, from number 1 to 255.
 
 We designed a basic circular line : any cart entering the ring and turning clockwise will be routed to the right station.
 
