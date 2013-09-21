@@ -10,7 +10,7 @@ The team owning the station must defend it against the attack by putting suffici
 
 An attacker cart will pass over the station sign 64 times (default value), because of the TTL timeout. Each time the attack will be tried.
 
-If the attack is successful, the attacker will own the station.
+If the attack is successful, the attacker will become the owner of the station.
 
 #Defense
 
@@ -18,7 +18,7 @@ Each station can have a chest or a double chest next to it that will contain def
 
 When an attacker cart is passing over the BC9001 sign, its content is substracted to the content of the chest. In this operation, the items will disappear from the game, only the remaining is left. If the chest is empty, before or after the operation, the cart will enter the station if the busy line is off.
 
-The substraction will be performed even if the "busy line" is off, so successive attacks can empty the defensive chest, and the "busy line" can be broken in a second phase.
+The substraction will be performed even if the "busy line" is on, so a tactic may be to launch successive attacks to empty the defensive chest, and the "busy line" may be broken in a second phase.
 
 The "defense units", i.e the content of the chest, are made of blocks or items that must have been mined, crafted, or stolen.
 
