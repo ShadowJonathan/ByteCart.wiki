@@ -37,3 +37,10 @@ For example:
 * defense unit: 1 gold lingot
 
 * attack unit: nothing
+
+#Game rules
+
+* Players can not use their inventories to transport things except to carry weapons.
+* To transport blocks, food or items, teams must only use source and destination stations that the team owns.
+* It is forbidden to stop the carts, the tickets and more generally to disturb the network functionment. The only exception is the busy line of the stations that can be modified or broken at will.
+* The game mode must not be creative.
