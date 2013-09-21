@@ -10,6 +10,8 @@ A station of the battlefield can be conquered by any team by attacking it. To at
 
 The team owning the station must defend it against the attack by putting sufficient defense to control the attack, and preventing the cart to enter the station using the "busy line" as last chance.
 
+An attacker cart will pass over the station sign 64 times (default value), because of the TTL timeout. Each time the attack will be tried.
+
 If the attack is successful, the attacker will own the station.
 
 #Defense
@@ -44,14 +46,16 @@ For example:
 
 * Players can not use their inventories to transport things except to carry weapons.
 * To transport blocks, food or items, teams must only use source and destination stations that the team owns.
-* It is forbidden to stop the carts, the tickets, steal or modify the content and more generally to disturb the network functionment. The only exception is the busy line of the stations that can be modified or broken at will.
+* It is forbidden to stop the carts, the tickets, steal or modify the content and more generally to modify or disturb the network functionment. The only exception is the busy line of the stations that can be modified or broken at will.
 * The game mode must not be creative.
-* Opening defense units chest is forbidden for the attacker.
+* Everything is public in the game, except the defense units chest content that must not be viewed by the attacker.
 * Attacks are publicly announced as soon as they are initiated. The target address is publicly announced.
 * Attacks may be launched in parallel and at any time by any team. It is a real time game.
 
 #Playing
 
-Since teams are restricted in the usage of their inventories, they must conquer stations to store stuff for future attacks, and organize the movement of their stuff to the front line. Being closer from the enemy enables a surprise effect.
+Since teams are restricted in the usage of their inventories, they must conquer stations to store stuff for future attacks, and organize the movement of their stuff to the front line. Being closer from the enemy enables a surprise effect. A distant station is hard to defend.
 
 Defense strategy must be organize to actively defend each attacked stations by filling the defensive chest and protecting the busy line.
+
+The game will be designed to be a massive multiplayer game.
