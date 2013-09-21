@@ -29,9 +29,11 @@ For example:
 ####Before
 
 *defense unit: 1 diamond (= 5 gold lingots)
+
 *attack unit: 4 gold lingots
 
 ####After
 
 *defense unit: 1 gold lingot
+
 *attack unit: nothing
