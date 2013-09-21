@@ -1,10 +1,10 @@
-###Abstract
+#Abstract
 
 In this game, teams will fight to conquer the battle field. During the game, players must conquer the opponent stations to settle basement for next attacks.
 
 The winner is the one that owns all the stations of the battle field.
 
-###Station attack
+#Station attack
 
 A station of the battlefield can be conquered by any team by attacking it. To attack a station, a team must send a cart to the station: the cart must defeat the defense and enter the station for the attack to be successful.
 
@@ -12,7 +12,7 @@ The team owning the station must defend it against the attack by putting suffici
 
 If the attack is successful, the attacker will own the station.
 
-###Defense
+#Defense
 
 Each station can have a chest or a double chest next to it that will contain defense units.
 
@@ -26,12 +26,12 @@ The attacker cart will have the same set of units with the same values. The subs
 
 For example:
 
-#Before
+####Before
 
 *defense unit: 1 diamond (= 5 gold lingots)
 *attack unit: 4 gold lingots
 
-#After
+####After
 
 *defense unit: 1 gold lingot
 *attack unit: nothing
