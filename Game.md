@@ -1,8 +1,6 @@
-#Abstract
+In this massive multiplayer strategy game, teams will fight to conquer the battle field. During the game, players must conquer the opponent stations to settle basement for next attacks.
 
-In this strategy game, teams will fight to conquer the battle field. During the game, players must conquer the opponent stations to settle basement for next attacks.
-
-The winner is the one that owns all the stations of the battle field.
+The winner is the team that owns all the stations of the battle field. This goal may be altered in future versions of the game.
 
 #Station attack
 
@@ -42,11 +40,13 @@ For example:
 
 * attack unit: nothing
 
+A different version may be studied with hoppers that empty the defensive chest.
+
 #Game rules
 
-* Players can not use their inventories to transport things except to carry weapons.
-* To transport blocks, food or items, teams must only use source and destination stations that the team owns.
-* It is forbidden to stop the carts, the tickets, steal or modify the content and more generally to modify or disturb the network functionment. The only exception is the busy line of the stations that can be modified or broken at will.
+* Players can not use their inventories to transport things except carrying weapons.
+* To transport blocks, food or items, teams must only use source and destination stations that the team is owning at the time of the event.
+* It is forbidden to stop the carts, modifiy or steal the tickets, modify or steal the content of the carts and more generally to modify or disturb the network. The network is not part of the game. The only exception is the busy line of the stations that can be modified or broken at will.
 * The game mode must not be creative.
 * Everything is public in the game, except the defense units chest content that must not be viewed by the attacker.
 * Attacks are publicly announced as soon as they are initiated. The target address is publicly announced.
@@ -58,4 +58,4 @@ Since teams are restricted in the usage of their inventories, they must conquer 
 
 Defense strategy must be organize to actively defend each attacked stations by filling the defensive chest and protecting the busy line.
 
-The game will be designed to be a massive multiplayer game.
+Various strategies can be deployed to win attacks. These are to be discovered later.
