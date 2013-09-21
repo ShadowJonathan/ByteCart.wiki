@@ -8,7 +8,7 @@ The winner is the one that owns all the stations of the battle field.
 
 A station of the battlefield can be conquered by any team by attacking it. To attack a station, a team must send a cart to the station: the cart must defeat the defense and enter the station for the attack to be successful.
 
-The team owning the station must defend it against the attack by putting sufficient defense to control the attack, and preventing the cart to enter the station using the "busy line".
+The team owning the station must defend it against the attack by putting sufficient defense to control the attack, and preventing the cart to enter the station using the "busy line" as last chance.
 
 If the attack is successful, the attacker will own the station.
 
