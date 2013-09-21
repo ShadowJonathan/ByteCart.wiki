@@ -6,8 +6,16 @@ The winner is the one that owns all the stations of the battle field.
 
 ###Station attack
 
-A station of the battlefield can be conquered by any team by attacking it. To attack a station, a team must send a cart to the station: the cart must enter the station and defeat the defense for the attack to be successful.
+A station of the battlefield can be conquered by any team by attacking it. To attack a station, a team must send a cart to the station: the cart must defeat the defense and enter the station for the attack to be successful.
 
-The team owning the station must defend it against the attack by preventing the cart to enter the station using the "busy line", and put sufficient defense to control the attack.
+The team owning the station must defend it against the attack by putting sufficient defense to control the attack, and preventing the cart to enter the station using the "busy line".
 
 If the attack is successful, the attacker will own the station.
+
+###Defense
+
+Each station can have a chest or a double chest next to it that will contain defense units.
+
+When an attacker cart is passing over the BC9001 sign, its content is substracted to the content of the chest. In this operation, the items will disappear from the game, only the remaining is left. If the chest is empty, before or after the operation, the cart will enter the station if the busy line is off.
+
+The substraction will be performed even if the "busy line" is off, so successive attacks can empty the defensive chest, and the "busy line" can be broken in a second phase.
