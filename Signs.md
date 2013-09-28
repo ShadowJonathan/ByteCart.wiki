@@ -16,6 +16,8 @@ These signs are available to users to ease their usage in stations:
 
 [BC7007](https://github.com/catageek/ByteCart/wiki/BC7007) An unbooster
 
+[BC7008](https://github.com/catageek/ByteCart/wiki/BC7008) A cart remover
+
 [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
 
 [BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
@@ -33,6 +35,8 @@ These signs are available to users to ease their usage in stations:
 [BC7017](https://github.com/catageek/ByteCart/wiki/BC7017) Set return address as destination address
 
 [BC7018](https://github.com/catageek/ByteCart/wiki/BC7018) Remove tickets from inventory
+
+[BC7019](https://github.com/catageek/ByteCart/wiki/BC7019) A destination randomizer
 
 [BC7020](https://github.com/catageek/ByteCart/wiki/BC7020) A train detector
 
