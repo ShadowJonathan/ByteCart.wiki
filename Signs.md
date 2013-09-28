@@ -53,7 +53,7 @@ These signs are use to build the network.
 ***
 **Access signs**
 
-These signs are used at access levels, to deliver carts to their final destination.
+These signs are used to build the network at access levels, to deliver carts to their final destination.
 
 [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000) A simple anticollision sign
 
