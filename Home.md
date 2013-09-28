@@ -87,6 +87,36 @@ Here are a few definitions you should know before creating a network.
 
 ByteCart allow other plugins to hook its code through an event API and change its behaviour or add functionnalities.
 
+ByteCart use maven. To import ByteCart API as a dependency, put this in your pom.xml:
+
+	<repositories>
+		...
+		<repository>
+			<id>repobcapi-rel</id>
+			<name>bytecart.catageek.info API Releases</name>
+			<url>http://bytecart.catageek.info/mavenAPI/repositories/releases/</url>
+		</repository>
+		...
+	</repositories>
+	
+	<properties>
+		...
+		<bytecartapi.version>put the version number here</bytecartapi.version>
+		...
+	</properties>
+	
+	<dependencies>
+		...
+		<dependency>
+			<groupId>com.github.catageek</groupId>
+			<artifactId>ByteCartAPI</artifactId>
+			<version>${bytecartapi.version}</version>
+		</dependency>
+		...
+	</dependencies>
+
+Don't forget to set the variable _bytecartapi.version_ to the current API version.
+
 ByteCart events are just like Bukkit events and use the same event system. To listen an event, just put your methods in a class implementing Listener and register your Listener in Bukkit like any other Bukkit Listener:
 
 	public final class BCEventListener implements Listener {
