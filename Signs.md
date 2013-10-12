@@ -18,6 +18,8 @@ These signs are available to users to ease their usage in stations:
 
 [BC7008](https://github.com/catageek/ByteCart/wiki/BC7008) A cart remover
 
+[BC7009](https://github.com/catageek/ByteCart/wiki/BC7009) A load balancer
+
 [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) A destination setter for players
 
 [BC7011](https://github.com/catageek/ByteCart/wiki/BC7011) A universal destination setter
