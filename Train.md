@@ -18,7 +18,7 @@ BC7001 chains may be used to stop the train when needed, for example before ente
 Just use the features of Train Carts to build a train. Generally, use Train Carts for everything concerning train except pathfinding.
 
 ####Declaring trains
-The destination address must be contained in the first cart, and the **train parameter must be set**. You can use the commands **[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego)** or **[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto)** with the option "train" following the address to do this automatically. BC7010 and BC7011 sign accept also the "train" parameter.
+The destination address must be contained in the first cart, and the **train parameter must be set**. You can use the commands **[mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego)** or **[sendto](https://github.com/catageek/ByteCart/wiki/Command-:-sendto)** with the option "train" following the address to do this automatically. [BC7010](https://github.com/catageek/ByteCart/wiki/BC7010) and [BC7011](https://github.com/catageek/ByteCart/wiki/BC7017) signs accept also the "train" parameter.
 
 ###Train features
 ByteCart signs have full compatibility with trains:
