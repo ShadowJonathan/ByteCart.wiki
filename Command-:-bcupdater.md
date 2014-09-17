@@ -70,7 +70,7 @@ A local updater performs the following actions:
 
 * Discover the network, create station and subring numbers and write them on BC9XXX signs
 * Update dynmap layer with station data
-* If BCProtect is installed, creates the protection of subrings and stations.
+* If BCProtect is installed, creates the protection of main rings, subrings and stations.
 
 Note that the first action can be performed manually, provided that you have network skills.
 
