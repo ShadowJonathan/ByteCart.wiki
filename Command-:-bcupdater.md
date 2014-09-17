@@ -36,7 +36,7 @@ A region updater performs the following actions:
 * Create a route in the routing table of each router for the rings created
 * Replicate routes across all routers of the region
 * Measure time taken to cross each ring to be used as metric for pathfinding algorithm
-* If BCProtect is installed, creates the protection of the routers and the main rings.
+* If BCProtect is installed, creates the protection of the routers.
 
 Since region updater action is limited to a region, the command must be repeated for each region.
 
