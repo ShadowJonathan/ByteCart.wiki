@@ -24,6 +24,10 @@ Address sharing the same region numer and the same ring number are in the same s
 
 22.4.10 is an address in another subnet, and necessarily in another ring. 
 
+# Station names
+
+In many cases, an address can be replaced by the [station name](https://github.com/catageek/ByteCart/wiki/Station-name) recorded in the database. Address and names are interchangeable in many BC7XXX signs.
+
 # Tickets
 
 ByteCart use signed books as tickets. Parameters are written litteraly in books and are readable by anyone.
