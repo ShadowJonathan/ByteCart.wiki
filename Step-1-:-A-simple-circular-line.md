@@ -1,28 +1,36 @@
 Let's begin with the most simple system Bytecart can manage.
 
-Build a loop with rails, and put several [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) around it. For the purpose of this tutorial, I built a circle but you can shape it as you want. On the picture below, signs are under wood blocks to see their location.
+Build a loop with rails, and put several stations with a booster rail with a block at the end of rail.
 
-Since this network is too simple to use the autoconfiguration command, we will put address manually, but this is the last time we do it.
+![Station](http://catageek.free.fr/bytecart/pictures/2017-03-24_21.23.06.png)
 
-On one of the BC9001 signs, fill the 2nd line with [BC9001] and the 4th line with the following data : 1.1.1
-
-Repeat on the second one (the order is not meaningful) with data : 1.1.2
-
-And so on with other signs : 1.1.3, 1.1.4, etc.
-
-Please note that when levers are powered off, rails are "left-curved" (when the crossing is seen as a 'T', the track turns left). Stations are not built in this example, it is not the purpose of this tutorial to design stations. We'll see later a station model that can manage trains. For the moment, you can just put a booster rail with a block at the end of rail to figure stations.
+Please note that when levers (or buttons) opposite to the stations are powered off, rails are "left-curved" (when the crossing is seen as a 'T', the track turns left). For the purpose of this tutorial, I built a line but you can shape it as you want. On the picture below, Bytecart signs will be under wood blocks to see their location.
 
 You must have something like this example with 4 stations (order of stations in the ring is not meaningful):
 
-![Circular line](http://imageshack.us/a/img832/6552/20121028101150.png)
+![Circular line](http://catageek.free.fr/bytecart/pictures/2017-03-24_21.23.44.png)
+
+Since this network is too simple to use the autoconfiguration command, we will put address manually, but this is the last time we do it.
+
+We will put [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) signs.
+
+Under one of the wood block, put a sign with the 2nd line filled with [BC9001] string (with brackets) and the 4th line with the following address: 1.1.1. You should have a Bytecart notification on your screen.
+
+![BC9001](http://catageek.free.fr/bytecart/pictures/2017-03-24_21.24.16.png)
+
+Repeat on the second one (the order is not meaningful) with data: 1.1.2
+
+And so on with other signs: 1.1.3 and 1.1.4.
 
 ### Time to test it !
 
-Put a storage cart on the track, put a full stack of something in it and type command **/sendto 1.1.3**. right click on the cart and make it run clockwise. It will turn and exit at station 1.1.3.
+Put a storage cart on a station and type command **/sendto 1.1.3**. Right click on the cart and make it leave the station. It will exit at station 1.1.3.
 
 ### Lesson to learn
 
-The blue line indicates the main loop. Carts must run clockwise in this loop. The red arrows indicates _in_ and _out_ ways to the stations.
+The blue line indicates the main loop. Carts must run clockwise in this loop.
+
+![Simple ring](http://catageek.free.fr/bytecart/pictures/simple_ring.png)
 
 The main loop, in blue, is a **ring** from where carts will be extracted according to their destination address. This **ring** is the basic cell of a ByteCart network. We will later use the term **ring** to designate a loop from where carts can be extracted to go to their destination station.
 
