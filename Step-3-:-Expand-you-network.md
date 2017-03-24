@@ -40,6 +40,9 @@ From this we learn that we are not limited in quantity for routers, but we are l
 
 With this principles, we are able to build up to 2047 rings and connect them together with any numbers of routers.
 
+Here is an example of what we can do with several regions containing each several rings:
+
+![sample world](http://catageek.free.fr/bytecart/sample_world.jpeg)
 Routers create connectivity between rings, so you must multiply routers to improve connectivity, optimize pathfinding algorithm and shorten trips.
 
 A little word about the **bcupdater** command: this command sets a cart as an _Updater_. An Updater is a special cart that configures permanently a region. It is safe to make it start from ring 0 and let it run until timeout. You can have as many updaters as you want in your network (at the price of small memory usage), but only one in each category (region 1, local 1, region 2, etc.). Updaters loose their property after a timeout depending on the size of the network.
