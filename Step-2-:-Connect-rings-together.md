@@ -8,7 +8,7 @@ Download and paste this [schematic](http://bytecart.catageek.info/router.schemat
 
 Build 2 rings like at previous step around the router and plug the 3 rings in the router. Do not care of address on the 4th line of signs, and leave it empty. Leave a side of the router free.
 
-![step 2](http://imageshack.us/a/img580/983/20130112104058.png)
+![step 2](http://catageek.free.fr/bytecart/pictures/2017-03-24_21.53.05.png)
 
 ## Configuration
 
@@ -24,8 +24,8 @@ We have a router with 3 rings connected, each ring with up to 255 stations. Each
 
 A router can link up to 4 rings. the **bcupdater** command will setup your network automatically, updating signs with address to use as destination address. **bcupdater** needs at least one router to operate, that is why we did not use it previously. You can also note that the ring with address 1.1.0 we previously created may have changed of address. This is because **bcupdater** use information present in router chest to know which rings are already configured. Since the router was new, the chest was empty and **bcupdater** did not see address 1.1.0 as a valid used ring address, and performed a complete rewriting of signs. Of course, since the router is now configured, **bcupdater** will preserve address of existing rings if run again.
 
-There is room left for a 4th ring to be plugged in the router. Why don't we use it ? Because this room is left for the ring 0 (check address 1.0.0 on the BC8010 sign on this side) of the region. This special ring must be present somewhere in the region. Of course we could have use the room for an additional ring and 255 more stations, but the ring 0 must be built somewhere. This tutorial was the opportunity to tell you that you must have a ring 0. We will see this more precisely later.
+There is room left for a 4th ring to be plugged in the router. Why don't we use it ? Because this room is left for the ring 0 (check address 1.0.0 on the BC8010 sign on this side) of the region. This special ring must be present somewhere in the region and can't contain a station. Of course we could have use the room for an additional ring and 255 more stations, but the ring 0 must be built somewhere. This tutorial was the opportunity to tell you that you must have a ring 0. We will see this more precisely later.
 
-In this tutorial we saw how to build a network with 1020 stations (in this case, only 765) using 1 central router. We saw that the router and rings can be configured automatically with **bcupdater** command.
+In this tutorial we saw how to build a network with 1020 stations (in this case, only 765 since on side must be ring 0 and has no station) using 1 central router. We saw that the router and rings can be configured automatically with **bcupdater** command.
 
 In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Expand-you-network) we will generalize the concept to expand the network to millions of stations.
