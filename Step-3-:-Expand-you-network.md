@@ -51,4 +51,4 @@ A last thing to do is to build a recycling ring for the region where all garbage
 
 In this tutorial we learn how to have up to 521.985 stations connected by linking together up to 2047 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
 
-In the next tutorial we will see how to connect several regions together.
+In the next [tutorial](https://github.com/catageek/ByteCart/wiki/Step-4:-Put-everything-together) we will see how to connect several regions together.
