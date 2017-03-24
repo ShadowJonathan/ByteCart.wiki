@@ -6,7 +6,7 @@ Routers have visibility on the topology of the network, so they can "see" networ
 
 First check that "updaters" cart are destroyed or stopped. Let's build a new router in the West of the Westerly ring and plug it to the ring. Build some rings around the new router. On each sign, leave 4th line blank.
 
-![step 3](http://imageshack.us/a/img405/5303/20130112104655.png)
+![step 3](http://catageek.free.fr/bytecart/pictures/2017-03-24_22.10.43.png)
 
 ## Configure
 
@@ -30,17 +30,13 @@ Each time we want to add a new ring with up to 255 stations to an existing netwo
 
 When building an additional router to a network, we add the possibility to plug up to 3 new rings in it (up to 765 stations). We can expand the network by adding routers at the edge of the network, building 3 rings on each of it,  then building 3 routers and 9 rings, etc.
 
-A network with a dozen of rings (a line on the picture represents a 2-way track, a blue square is a router) could look like this:
-
-![network](http://img823.imageshack.us/img823/1263/networkstep4.png)
-
 It is important to understand that you can build and plug a router safely on an existing ring : It will not break anything. There are constraints on the creation of rings:
 
 * each router can attach up to 4 rings
 * each ring of the network must be attached to one or more routers
 * there is a maximum of 2047 rings a router can manage : this limit defines what is called a _region_ in ByteCart terminology. **You can't have more than 2047 rings** in a single region: to have more rings, you must build another region and connect the 2 regions together through a backbone network.
 
-From this we learn that we are not limited in quantity for routers, but we are limited to 2047 rings, meaning that the last station address we can use is 1.2047.255 (giving 521.985 possible stations...).
+From this we learn that we are not limited in quantity for routers, but we are limited to 2047 rings, meaning that the last station address we can use is 1.2047.255 (giving 521.985 possible stations in a single region...).
 
 With this principles, we are able to build up to 2047 rings and connect them together with any numbers of routers.
 
