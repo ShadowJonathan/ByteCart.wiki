@@ -43,7 +43,7 @@ Line #1 : Free
 
 Line #2 : [BC9001]
 
-Line #3 : Station name (will be used to make arrival annoucement)
+Line #3 : Station name
 
 Line #4 : the address of the station in the form XX.YY.ZZ
 
@@ -55,24 +55,42 @@ There must be redstone dust or a redstone torch on the block with the lever so t
 
 A simple station access without anti-collision or "busy" feature:
 
-![BC9001 usage example](http://imageshack.us/a/img600/8351/20121028101423.png)
+![BC9001 usage example](http://catageek.free.fr/bytecart/pictures/2017-03-30_11.08.49.png)
 
-Here is the same example with all blocks:
+Here is a different view of the same example:
 
-![BC9001 usage example](http://imageshack.us/a/img607/4628/20121028101454.png)
+![BC9001 usage example](http://catageek.free.fr/bytecart/pictures/2017-03-30_11.09.34.png)
 
-A general view of full access with all features, way in and way out:
+A general view of BC9001 with busy line added. When the lever on the left is on, no cart can enter the station:
 
-![BC9001 - full](http://imageshack.us/a/img844/7074/20121201140931.png)
+![BC9001 - full](http://catageek.free.fr/bytecart/pictures/2017-03-30_13.52.39.png)
 
-Here a view of all input and output. "direction" lever is on the other side:
+Now we add a BC7002 upstream and we link it to the BC9001:
 
-![BC9001 connectors](http://imageshack.us/a/img208/377/20121201140839.png)
+![BC9001 connectors](http://catageek.free.fr/bytecart/pictures/2017-03-30_13.57.39.png)
 
-View from oppsite side. From right to left:"red light" and "direction" output levers are visible, BC7001 sign is partially visible with BC7002 at a short distance:
+A more detailed view of the BC9001 with the redstone dust on the left to receive the signal from BC7002, and the new lever 2 blocks behind to give a red light signal:
 
-![BC9001 view](http://imageshack.us/a/img827/5222/20121201141011.png)
+![BC9001 connectors](http://catageek.free.fr/bytecart/pictures/2017-03-30_13.58.22.png)
 
-A general view of a 5-cart train station (tutorial [here](https://github.com/catageek/ByteCart/wiki/Howto-:-A-station-for-5-cart-trains)). you can see the long redstone wire going to a BC7002 sign upstream.
+The same thing with the track. The station is down left:
+
+![BC9001 view](http://catageek.free.fr/bytecart/pictures/2017-03-30_14.08.46.png)
+
+We can add a BC7001 sign to manage the entry on the network. It will react to the red light signal. In this example, we connected it to the busy line as well through a lever placed behind the BC7001:
+
+![BC9001 entry](http://catageek.free.fr/bytecart/pictures/2017-03-30_14.22.53.png)
+
+Another view from another orientation:
+
+![BC9001 entry](http://catageek.free.fr/bytecart/pictures/2017-03-30_14.22.37.png)
+
+The same with the track:
+
+![BC9001 entry](http://catageek.free.fr/bytecart/pictures/2017-03-30_14.21.26.png)
+
+If a cart comes from the right and has this station as destination, it will enter the station, stop on the BC7001, power on the busy light, wait about 15 seconds until the red light become green, and start again.
+
+A cart that does not have this station as destination will put the red light on for about 15 seconds to have the time to pass.
 
 ![Train station](http://imageshack.us/a/img819/3282/20130111112437bis.png)
