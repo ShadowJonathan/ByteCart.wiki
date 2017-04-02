@@ -2,7 +2,7 @@
 An extended ring, or ExtRing, is an extension of a [ring](https://github.com/catageek/ByteCart/wiki/Rings) leading to a group of [stations](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign). It allows an economy of time and material to build the railroad, since the main ring can be optimized to go straight from one router to another, leaving extended rings to manage local distribution.
 
 ### Definition
-An ExtRing is a subset of a ring or another ExtRing. An ExtRing can hold from 2 to 255 stations (taken from its parent ring or ExtRing). Traffic on an ExtRing is limited to traffic coming from or going to the stations in the ExtRing. A cart crossing a ring from a router to another router will not enter an ExtRing.
+An ExtRing is a subset of a ring or another ExtRing. An ExtRing can hold from 2 to 255 stations (taken from its parent ring or parent ExtRing). Traffic on an ExtRing is limited to traffic coming from or going to the stations in the ExtRing. A cart crossing a ring from a router to another router will not enter an ExtRing.
 
 ExtRings are rings that must be plugged in the main ring or in another ExtRing. ExtRings must not break the infinite loop rule that defines a ring, i.e. carts must still run in a infinite loop that includes the main ring.
 
@@ -38,7 +38,9 @@ Remember that a **single** pair of BC9XXX signs must be put at the main access o
 ### Example
 Here is how a ring could look when you use extended rings. **bcupdater** command will attribute station and subnet numbers, so you don't have to manage them. There is still some address left for other stations, since we do not use all the 255 stations available in a single ring.
 
-![track design example](http://img832.imageshack.us/img832/3639/networkstep5.png) 
+![track design example](http://catageek.free.fr/bytecart/pictures/subring.png)
+
+In this example there is a 2-station ExtRing, and a 4-station ExtRing with a 2-station nested ExtRing. Each intersection use anti-collision as described in [BC9000](https://github.com/catageek/ByteCart/wiki/BC9000)
 
 ### Best practice
 When designing you physical network, identify groups of stations that could be addressed together. Instead of having all theses stations directly plugged in your main ring, you can put an ExtRing sign to extract carts going to these stations to dispatch them locally.
