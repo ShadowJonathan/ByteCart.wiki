@@ -53,7 +53,7 @@ The blue line indicates the main track, the red line is the track to the station
 
 There must be redstone dust or a redstone torch on the block with the lever so that the rail changes position when the lever is ON. There is a redstone torch here, but it is not visible behind the block.
 
-A simple station access without anti-collision or "busy" feature:
+A simple station access without anti-collision or "busy" feature. The sign is under the wood block:
 
 ![BC9001 usage example](http://catageek.free.fr/bytecart/pictures/2017-03-30_11.08.49.png)
 
@@ -61,7 +61,7 @@ Here is a different view of the same example:
 
 ![BC9001 usage example](http://catageek.free.fr/bytecart/pictures/2017-03-30_11.09.34.png)
 
-A general view of BC9001 with busy line added. When the lever on the left is on, no cart can enter the station:
+A general view of BC9001 with busy line added. When the lever on the left is on, no cart can enter the station. The track was removed for better visibility:
 
 ![BC9001 - full](http://catageek.free.fr/bytecart/pictures/2017-03-30_13.52.39.png)
 
