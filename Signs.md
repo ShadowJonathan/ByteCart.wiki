@@ -49,8 +49,9 @@ These signs are available to users to ease their usage in stations:
 
 These signs are use to build the network.
 
-[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010) A sign to build region routers
+[BC8010](https://github.com/catageek/ByteCart/wiki/BC8010) A sign to build region routers (deprecated)
 
+[BC8011](https://github.com/catageek/ByteCart/wiki/BC8011) A sign to build region routers (new version)
 
 [BC8020](https://github.com/catageek/ByteCart/wiki/BC8020) A sign to build backbone routers
 ***
