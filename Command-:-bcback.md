@@ -2,10 +2,10 @@ This command sets the return address as destination address for a player. The pl
 
 This command is equivalent to right-clicking on a BC7017 sign or passing on it while riding a cart.
 
-###Usage
+### Usage
 
 `/bcback`
 
-###Permission
+### Permission
 
 bytecart.bcback
