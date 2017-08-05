@@ -1,6 +1,6 @@
 This command gives a ticket to a player. It can be used in a command block. for normal usage, see [mego](https://github.com/catageek/ByteCart/wiki/Command-:-mego).
 
-###Usage
+### Usage
 
 `/bcticket [player] x.y.z [train]`
 
@@ -10,7 +10,7 @@ If the parameter `player` is omitted, the ticket is given to the command sender 
 
 The optional `train` parameter will mark the owner of the ticket as the head of a train. All carts following the cart of the player closely will go to same destination, allowing the player to take storage carts with him.
 
-###Permission
+### Permission
 
 bytecart.bcticket
 
