@@ -1,9 +1,9 @@
 This command reloads the configuration file.
 
-###Usage
+### Usage
 
 `/bcreload`
 
-###Permission
+### Permission
 
 bytecart.bcreload
