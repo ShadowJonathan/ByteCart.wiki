@@ -11,3 +11,5 @@
 [bcreload](https://github.com/catageek/ByteCart/wiki/Command-:-bcreload)
 
 [bcdmapsync](https://github.com/catageek/ByteCart/wiki/Command-:-bcdmapsync)
+
+[bctracker](https://github.com/catageek/ByteCart/wiki/Command:-bctracker)
