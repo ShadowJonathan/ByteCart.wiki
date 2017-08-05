@@ -1,9 +1,9 @@
 This command displays the position of the updaters.
 
-###Usage
+### Usage
 
 `/bctracker`
 
-###Permission
+### Permission
 
 bytecart.bctracker
