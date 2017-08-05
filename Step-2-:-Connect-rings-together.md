@@ -12,13 +12,17 @@ Build 2 rings like at previous step around the router and plug the 3 rings in th
 
 ## Configuration
 
-Put an empty storage cart at the free entry of the router and type command **/bcupdater region 1 new**, then right-click the cart. Lauch the cart in the router and wait until all rings have been crossed by the cart. The router is now configured. You can delete the cart or let it run : it will eventually come back to the router and go out by the free side after a 1h timeout.
+Put an empty storage cart at the free entry of the router and type command `/bcupdater region 1 new`, then right-click the cart. Lauch the cart in the router and wait until all rings have been crossed by the cart. The router is now configured. You can delete the cart or let it run : it will eventually come back to the router and go out by the free side after a 1h timeout.
 
-From the same position as earlier, put an empty storage cart and type command **/bcupdater local 1**. Right-click the cart and launch it. After all rings have been crossed, stations are configured: You can check that all BC9001 signs were updated with an address. You can destroy it or let it run until timeout is reached.
+**Note 1** You can run the command `/bctracker` while the updater is in the network to see its position.
+
+**Note 2** You can run the command `/bcupdater remove` to transform the updater into a normal cart and to resume the configuration.
+
+From the same position as earlier, put an empty storage cart and type command `/bcupdater local 1`. Right-click the cart and launch it. After all rings have been crossed, stations are configured: You can check that all BC9001 signs were updated with an address. You can destroy it or let it run until timeout is reached.
 
 ## Test
 
-We have a router with 3 rings connected, each ring with up to 255 stations. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another ring, going through the router if needed. You can test with a storage cart and the command **/sendto** previously used. You need to to pick up address on the BC9001 signs to use them. If the 2 "updater" carts are still in the network, you can see that they never collide.
+We have a router with 3 rings connected, each ring with up to 255 stations. Each cart entering the network (clockwise) at any point will go to its destination target even if it is in another ring, going through the router if needed. You can test with a storage cart and the command `/sendto` previously used. You need to to pick up address on the BC9001 signs to use them. If the 2 "updater" carts are still in the network, you can see that they never collide.
 
 ## Lesson
 
