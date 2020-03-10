@@ -1,4 +1,4 @@
-A region is a group of [rings](https://github.com/catageek/ByteCart/wiki/Rings) plugged in routers and sharing the same **region number** (i.e. the first field of an [address](https://github.com/catageek/ByteCart/wiki/Address)). A region may contain 2047 rings.
+A region is a group of [rings](https://github.com/ShadowJonathan/ByteCart/wiki/Rings) plugged in routers and sharing the same **region number** (i.e. the first field of an [address](https://github.com/ShadowJonathan/ByteCart/wiki/Address)). A region may contain 2047 rings.
 
 There may be up to 2047 regions connected through a backbone in a world, numerotated from 1 to 2047.
 

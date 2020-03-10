@@ -1,4 +1,4 @@
-A subnet is the logical layer of a [ring](https://github.com/catageek/ByteCart/wiki/Rings) in the network.
+A subnet is the logical layer of a [ring](https://github.com/ShadowJonathan/ByteCart/wiki/Rings) in the network.
 
 While a ring is a physical implementation in game, a subnet is the representation of this ring in the network topology.
 

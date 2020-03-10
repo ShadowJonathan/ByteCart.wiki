@@ -14,7 +14,7 @@ You must have something like this example with 4 stations (order of stations in 
 
 Since this network is too simple to use the autoconfiguration command, we will put address manually, but this is the last time we do it.
 
-We will put [BC9001](https://github.com/catageek/ByteCart/wiki/BC9001-or-station-sign) signs.
+We will put [BC9001](https://github.com/ShadowJonathan/ByteCart/wiki/BC9001-or-station-sign) signs.
 
 Under one of the wood block, put a sign with the 2nd line filled with [BC9001] string (with brackets) and the 4th line with the following address: 1.1.1. You should have a Bytecart notification on your screen.
 
@@ -40,17 +40,17 @@ A ring can hold up to 255 stations, from number 1 to 255.
 
 We designed a basic circular line : any cart entering the ring and turning clockwise will be routed to the right station.
 
-We will see in the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together) how to extend this concept to improve our network.
+We will see in the [next tutorial](https://github.com/ShadowJonathan/ByteCart/wiki/Step-2-:-Connect-rings-together) how to extend this concept to improve our network.
 
 # Step 2: Connect rings together
 
-In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-1-:-A-simple-circular-line) we saw how to design a network that can manage up to 255 stations in the same network (namely 1.1.0).
+In the [previous tutorial](https://github.com/ShadowJonathan/ByteCart/wiki/Step-1-:-A-simple-circular-line) we saw how to design a network that can manage up to 255 stations in the same network (namely 1.1.0).
 
 We will see in this tutorial how to connect together up to 3 networks with a router.
 
 ## Build
 
-Download and paste this [schematic](http://bytecart.catageek.info/router.schematic) (or use this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-Build-a-router)) to build a router next to the ring we built at previous step. Don't put any address on the 4th line of BC8010 sign.
+Download and paste this [schematic](http://bytecart.catageek.info/router.schematic) (or use this [Howto](https://github.com/ShadowJonathan/ByteCart/wiki/Howto-:-Build-a-router)) to build a router next to the ring we built at previous step. Don't put any address on the 4th line of BC8010 sign.
 
 Build 2 rings like at previous step around the router and plug the 3 rings in the router. Do not care of address on the 4th line of signs, and leave it empty. Leave a side of the router free.
 
@@ -78,11 +78,11 @@ There is room left for a 4th ring to be plugged in the router. Why don't we use 
 
 In this tutorial we saw how to build a network with 1020 stations (in this case, only 765 since on side must be ring 0 and has no station) using 1 central router. We saw that the router and rings can be configured automatically with **bcupdater** command.
 
-In the [next tutorial](https://github.com/catageek/ByteCart/wiki/Step-3-:-Expand-you-network) we will generalize the concept to expand the network to millions of stations.
+In the [next tutorial](https://github.com/ShadowJonathan/ByteCart/wiki/Step-3-:-Expand-you-network) we will generalize the concept to expand the network to millions of stations.
 
 # Step 3: Expand your network
 
-In the [previous tutorial](https://github.com/catageek/ByteCart/wiki/Step-2-:-Connect-rings-together) we saw how to build a simple network around a central router.
+In the [previous tutorial](https://github.com/ShadowJonathan/ByteCart/wiki/Step-2-:-Connect-rings-together) we saw how to build a simple network around a central router.
 
 Routers have visibility on the topology of the network, so they can "see" networks that are not attached to them. We will use this feature to add rings.
 
@@ -131,19 +131,19 @@ Routers create connectivity between rings, so you must multiply routers to impro
 
 A little word about the **bcupdater** command: this command sets a cart as an _Updater_. An Updater is a special cart that configures permanently a region. It is safe to make it start from ring 0 and let it run until timeout. You can have as many updaters as you want in your network (at the price of small memory usage), but only one in each category (region 1, local 1, region 2, etc.). Updaters loose their property after a timeout depending on the size of the network.
 
-A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0, the spot from where updaters carts are launched. See this [Howto](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
+A last thing to do is to build a recycling ring for the region where all garbage carts will go. You already have heard about it: it's ring 0, the spot from where updaters carts are launched. See this [Howto](https://github.com/ShadowJonathan/ByteCart/wiki/Howto-:-The-recycling-ring) to put one or several recycling rings in place.
 
 In this tutorial we learn how to have up to 521.985 stations connected by linking together up to 2047 rings with routers in what is called a region and we set up one or several recycling rings. We learned how to use **bcupdater** to maintain the configuration of the network.
 
-In the next [tutorial](https://github.com/catageek/ByteCart/wiki/Step-4:-Put-everything-together) we will see how to connect several regions together.
+In the next [tutorial](https://github.com/ShadowJonathan/ByteCart/wiki/Step-4:-Put-everything-together) we will see how to connect several regions together.
 
 # Step 4: Put everything together
 
-We will now create several [regions](https://github.com/catageek/ByteCart/wiki/Regions) and join them with a [backbone](https://github.com/catageek/ByteCart/wiki/Backbone).
+We will now create several [regions](https://github.com/ShadowJonathan/ByteCart/wiki/Regions) and join them with a [backbone](https://github.com/ShadowJonathan/ByteCart/wiki/Backbone).
 
 ## Build
 
-Build some regions as explained in previous tutorials, but instead of leaving a free [ring 0](https://github.com/catageek/ByteCart/wiki/Howto-:-The-recycling-ring) with a garbage collector, build a backbone router on the ring 0. A backbone router is just a router where BC8010 signs are replaced with [BC8020](https://github.com/catageek/ByteCart/wiki/BC8020) signs. In each region, we can have as many ring 0 as we wish, and thus connect as many backbone routers we want.
+Build some regions as explained in previous tutorials, but instead of leaving a free [ring 0](https://github.com/ShadowJonathan/ByteCart/wiki/Howto-:-The-recycling-ring) with a garbage collector, build a backbone router on the ring 0. A backbone router is just a router where BC8010 signs are replaced with [BC8020](https://github.com/ShadowJonathan/ByteCart/wiki/BC8020) signs. In each region, we can have as many ring 0 as we wish, and thus connect as many backbone routers we want.
 
 Let say we have 3 regions, we can build 2 or 3 backbone routers at the edge of the regions and link these backbone routers together with some new rings with no stations:
 
@@ -155,7 +155,7 @@ There are no more garbage collectors in regions, they were replaced by a backbon
 
 Although the recycling ring, from where we used to start the updaters, are replaced by backbone routers, we will launch our updaters from the same location, i.e with a backbone router in our back and a region router in front of us. If there are several backbone routers connected to a single region, we must choose only one location.
 
-In each region, with a backbone router behind you, execute [**/bcupdater region n new**](https://github.com/catageek/ByteCart/wiki/Command-:-bcupdater) with n being the number of the region.
+In each region, with a backbone router behind you, execute [**/bcupdater region n new**](https://github.com/ShadowJonathan/ByteCart/wiki/Command-:-bcupdater) with n being the number of the region.
 
 When all the regions are configured, take place at the new recycling ring near a backbone router and execute **/bcupdater backbone**
 
